@@ -1,0 +1,24 @@
+{
+  "cancel": "취소",
+  "confirm": "확인",
+  "delete": "삭제",
+  "loading": "로딩 중...",
+  "irreversible": "이 작업은 되돌릴 수 없습니다",
+  "mcp": {
+    "serverFallback": "MCP 서버",
+    "authRequired": "{{server}}{{host}}에 OAuth 권한 부여가 필요합니다",
+    "resolveFailed": "MCP 요청 처리 실패",
+    "requestFrom": "{{server}}의 MCP 요청",
+    "needsInput": "MCP 서버에 입력이 필요합니다.",
+    "externalAuthorization": "외부 권한 부여",
+    "thisSite": "이 사이트",
+    "openSiteQuestion": "브라우저에서 {{host}}을(를) 열까요?",
+    "confirmRequest": "계속하려면 이 요청을 확인하세요.",
+    "decline": "거부",
+    "openBrowser": "브라우저 열기",
+    "submit": "제출",
+    "select": "선택",
+    "enabled": "활성화됨",
+    "disabled": "비활성화됨"
+  }
+}

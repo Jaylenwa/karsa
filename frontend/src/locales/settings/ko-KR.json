@@ -1,0 +1,575 @@
+{
+  "general": {
+    "title": "일반",
+    "description": "기본 앱 설정 구성"
+  },
+  "menu": {
+    "general": "일반",
+    "models": "모델",
+    "mcp": "MCP",
+    "personalization": "개인화",
+    "connectPhone": "휴대폰 연결",
+    "archive": "보관함"
+  },
+  "connectPhone": {
+    "title": "휴대폰 연결",
+    "description": "채팅 앱을 통해 휴대폰에서 karsa를 조작합니다.",
+    "telegram": {
+      "title": "Telegram 봇",
+      "description": "@BotFather에서 받은 Bot Token을 붙여넣으세요. karsa는 Telegram Bot API 롱 폴링으로 메시지를 받습니다.",
+      "enabledLabel": "Telegram 사용",
+      "enabledDescription": "Telegram에 연결하고 페어링된 사용자의 메시지를 받습니다.",
+      "pairingDescription": "일회용 페어링 코드를 생성한 뒤 Telegram에서 bot에게 DM으로 보내면 자신을 허용 목록에 추가할 수 있습니다.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Bot Token 입력",
+        "placeholderSet": "이미 설정됨 — 비워 두면 유지",
+        "help": "Telegram의 @BotFather에서 bot을 만들고 token을 여기에 붙여넣으세요."
+      },
+      "unbind": {
+        "button": "Telegram 연결 해제",
+        "title": "Telegram 연결 해제",
+        "description": "Telegram 채널 연결을 해제할까요? 저장된 Bot Token을 지우고 연결을 끊습니다."
+      }
+    },
+    "save": "저장 및 연결",
+    "saving": "저장 중…",
+    "status": {
+      "idle": "연결 안 됨",
+      "connecting": "연결 중…",
+      "connected": "연결됨",
+      "reconnecting": "재연결 중…",
+      "disconnected": "연결 끊김",
+      "error": "오류"
+    },
+    "pairing": {
+      "title": "페어링 코드",
+      "generate": "코드 생성",
+      "generating": "생성 중…",
+      "hint": "5분 동안 유효하며 한 번만 사용할 수 있습니다.",
+      "copy": "복사",
+      "copied": "복사됨"
+    },
+    "allowlist": {
+      "title": "페어링된 사용자",
+      "description": "karsa를 조작할 수 있는 사용자입니다. 페어링 코드로 추가하고 여기에서 취소합니다.",
+      "empty": "아직 페어링된 사용자가 없습니다. 코드를 생성해 추가하세요.",
+      "refresh": "새로고침",
+      "revoke": "취소"
+    },
+    "toast": {
+      "saved": "저장됨",
+      "saveFailed": "저장 실패",
+      "codeFailed": "코드 생성 실패",
+      "revoked": "취소됨",
+      "revokeFailed": "취소 실패",
+      "unbound": "연결 해제됨",
+      "unbindFailed": "연결 해제 실패"
+    }
+  },
+  "channels": {
+    "title": "채널",
+    "subtitle": "채팅 플랫폼을 연결해 휴대폰에서 karsa를 조작합니다.",
+    "back": "뒤로",
+    "configure": "설정",
+    "bind": "연결",
+    "comingSoon": "준비 중",
+    "status": {
+      "none": "연결 안 됨",
+      "unpaired": "페어링 필요",
+      "ready": "준비됨",
+      "connecting": "연결 중…",
+      "error": "연결 실패"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "보관된 채팅",
+    "description": "보관된 채팅을 확인합니다. 보관은 내용을 삭제하지 않으며 언제든 복원할 수 있습니다.",
+    "deleteAll": "모두 삭제",
+    "unarchive": "보관 해제",
+    "delete": "삭제",
+    "chat": "채팅",
+    "project": "프로젝트",
+    "untitled": "제목 없음",
+    "emptyTitle": "보관된 채팅이 없습니다",
+    "emptyDescription": "세션 메뉴에서 보관한 채팅이 여기에 표시됩니다.",
+    "deleteTitle": "보관된 채팅 삭제",
+    "deleteDescription": "“{{title}}”을(를) 영구 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
+    "deleteConfirm": "삭제",
+    "deleteAllTitle": "모든 보관된 채팅 삭제",
+    "deleteAllDescription": "보관된 채팅 {{count}}개를 영구 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.",
+    "deleteAllConfirm": "모두 삭제"
+  },
+  "common": {
+    "return": "채팅으로 돌아가기",
+    "saved": "설정이 저장되었습니다",
+    "saveFailed": "설정 저장 실패",
+    "networkError": "네트워크 오류"
+  },
+  "language": {
+    "label": "언어",
+    "description": "앱 UI 언어",
+    "autoDetect": "자동 감지"
+  },
+  "permissionProfile": {
+    "label": "권한 프로필",
+    "description": "도구 호출의 접근 프로필 선택",
+    "tooltip": "기본 권한: 작업 영역 안에서는 기본 파일 도구로 파일 생성, 편집, 삭제가 가능합니다. Shell은 읽기 전용 명령만 바로 실행하고, Shell 파일 변경 및 경계 관련 작업은 먼저 확인합니다. 자동 검토: 규칙은 기본 권한과 같고, 일반 확인 대상만 모델이 먼저 검토합니다. 전체 접근: 시스템 제한을 해제하지만 명시적 거부 규칙은 계속 차단합니다.",
+    "default": "기본 권한",
+    "autoReview": "자동 검토",
+    "fullAccess": "전체 접근"
+  },
+  "memory": {
+    "title": "메모리",
+    "description": "Karsa가 메모리를 수집, 보관, 통합하는 방식을 설정합니다.",
+    "autoExtract": {
+      "label": "자동 메모리 추출",
+      "description": "각 응답이 끝난 뒤 모델을 호출해 장기 메모리에 저장할지 판단합니다. 토큰 절약을 위해 기본값은 꺼짐입니다.",
+      "tooltip": "꺼져 있으면 추가 백그라운드 추출 호출은 실행하지 않습니다. 대화 중에는 모델이 장기 메모리 규칙에 따라 중요한 정보를 메모리 도구로 저장할 수 있습니다."
+    },
+    "reset": {
+      "label": "메모리 재설정",
+      "description": "전역 메모리와 프로젝트 메모리를 포함한 모든 Karsa 메모리를 삭제합니다.",
+      "button": "재설정",
+      "resetting": "재설정 중...",
+      "confirmTitle": "모든 메모리 재설정",
+      "confirmDescription": "모든 전역 메모리와 프로젝트 메모리를 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
+      "confirmButton": "재설정",
+      "success": "메모리가 재설정되었습니다",
+      "failed": "메모리 재설정에 실패했습니다"
+    }
+  },
+  "outputTokens": {
+    "label": "요청 출력 예산",
+    "description": "요청별 max_tokens를 제어합니다. 자동 모드는 큰 파일 생성 시 예산을 높이고 모델 한도 안으로 제한합니다.",
+    "auto": "자동",
+    "fixed": "고정",
+    "modelMax": "모델 한도",
+    "capPlaceholder": "선택 한도"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "백그라운드 이미지 요약",
+      "description": "활성화하면 새 이미지 첨부를 백그라운드에서 요약해 나중에 텍스트 전용 모델로 전환해도 이미지 맥락을 사용할 수 있게 합니다. 기본값은 꺼짐입니다."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Workspace Journal 무시 규칙",
+      "description": "한 줄에 하나의 패턴을 입력하세요. 워크스페이스 롤백 checkpoint 생성 시 해당 경로를 건너뜁니다.",
+      "save": "저장"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "외부 도구와 데이터 소스를 연결합니다.",
+    "servers": {
+      "title": "서버"
+    },
+    "importJson": "JSON 가져오기",
+    "addServer": "서버 추가",
+    "refresh": "새로고침",
+    "toolCount": "도구 {{count}}개",
+    "empty": {
+      "title": "아직 MCP 서버가 없습니다",
+      "description": "서버를 추가하거나 복사한 mcpServers JSON 조각을 가져와 시작하세요."
+    },
+    "actions": {
+      "authenticate": "인증",
+      "connect": "연결",
+      "disconnect": "연결 해제",
+      "settings": "설정"
+    },
+    "status": {
+      "disabled": "비활성화됨",
+      "connected": "연결됨",
+      "connecting": "연결 중",
+      "authRequired": "인증 필요",
+      "error": "오류",
+      "notConnected": "연결되지 않음"
+    },
+    "exposure": {
+      "deferred": "지연 노출",
+      "immediate": "즉시 노출",
+      "disabled": "비활성화"
+    },
+    "capabilities": {
+      "summary": "도구 {{tools}}개 · 리소스 {{resources}}개 · 프롬프트 {{prompts}}개",
+      "compactCounts": "도구 {{tools}} · 리소스 {{resources}} · 프롬프트 {{prompts}}",
+      "search": "기능 검색",
+      "refresh": "기능 새로고침",
+      "loadFailed": "MCP 기능을 불러오지 못했습니다",
+      "tabs": {
+        "tools": "도구",
+        "resources": "리소스",
+        "prompts": "프롬프트"
+      },
+      "noSelectionTitle": "MCP 서버 선택",
+      "noSelectionDescription": "왼쪽에서 서버를 선택하면 제공하는 도구, 리소스, 프롬프트 템플릿을 볼 수 있습니다.",
+      "disabledTitle": "서버가 비활성화됨",
+      "disabledDescription": "기능을 불러오려면 이 서버를 활성화하세요.",
+      "hiddenTitle": "기능이 비활성화됨",
+      "hiddenDescription": "이 서버는 노출 방식이 비활성화되어 기능을 불러오지 않습니다.",
+      "authTitle": "인증 필요",
+      "authDescription": "이 서버의 도구, 리소스, 프롬프트를 읽으려면 인증하세요.",
+      "loadingTitle": "기능 불러오는 중",
+      "loadingDescription": "MCP 서버에서 도구, 리소스, 프롬프트를 읽고 있습니다.",
+      "errorTitle": "기능을 불러오지 못했습니다",
+      "emptyToolsTitle": "도구 없음",
+      "emptyToolsDescription": "이 서버는 현재 도구를 노출하지 않습니다.",
+      "emptyResourcesTitle": "리소스 없음",
+      "emptyResourcesDescription": "이 서버는 현재 리소스를 노출하지 않습니다.",
+      "emptyPromptsTitle": "프롬프트 없음",
+      "emptyPromptsDescription": "이 서버는 현재 프롬프트 템플릿을 노출하지 않습니다.",
+      "emptySearch": "현재 검색과 일치하는 기능이 없습니다."
+    },
+    "fields": {
+      "name": "이름",
+      "transport": "전송 방식",
+      "command": "명령",
+      "args": "인수",
+      "cwd": "작업 디렉터리",
+      "url": "URL",
+      "timeoutMs": "타임아웃 ms",
+      "exposure": "노출 방식",
+      "headers": "Headers",
+      "env": "환경 변수",
+      "envHeaders": "환경 변수 Headers",
+      "readOnlyTools": "읽기 전용 도구",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "Redirect URL",
+      "authUrl": "Auth URL",
+      "tokenUrl": "Token URL"
+    },
+    "placeholders": {
+      "clientId": "DCR 지원 시 선택 사항",
+      "clientSecret": "공개 클라이언트는 비워둘 수 있음",
+      "redirectUrl": "자동 loopback 콜백",
+      "discoveryOverride": "선택적 discovery 재정의"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "보호된 원격 MCP 서버에 PKCE 브라우저 인증을 사용합니다."
+    },
+    "editor": {
+      "addTitle": "MCP 서버 추가",
+      "editTitle": "{{name}} 편집",
+      "serverFallback": "서버",
+      "description": "단일 MCP 서버의 전송 방식과 노출 방식을 설정합니다.",
+      "enabled": "활성화",
+      "trustReadOnlyHint": "readOnlyHint 신뢰",
+      "delete": "삭제",
+      "logout": "로그아웃",
+      "cancel": "취소",
+      "saving": "저장 중...",
+      "saveServer": "서버 저장"
+    },
+    "import": {
+      "title": "MCP JSON 가져오기",
+      "description": "복사한 mcpServers 객체를 붙여넣으세요. JSONC 주석과 trailing comma를 지원합니다.",
+      "ready": "서버 {{count}}개를 가져올 준비 완료: {{names}}",
+      "previewEmpty": "JSON 객체를 붙여넣으면 가져올 서버를 미리 볼 수 있습니다.",
+      "exampleComment": "// 예시:",
+      "clear": "지우기",
+      "trustHint": "신뢰하는 출처의 JSON만 저장하세요. 저장만으로는 stdio 명령이 실행되지 않으며, Save & Connect를 선택한 경우에만 실행됩니다.",
+      "cancel": "취소",
+      "save": "저장",
+      "saveAndConnect": "저장 및 연결",
+      "errors": {
+        "invalidJson": "유효하지 않은 MCP JSON입니다",
+        "pasteFirst": "먼저 mcpServers JSON 객체를 붙여넣으세요.",
+        "importFailed": "MCP JSON 가져오기 실패",
+        "nameRequired": "가져오는 모든 MCP 서버에는 이름이 필요합니다.",
+        "saveServerFailed": "MCP 서버 {{name}} 저장 실패",
+        "connectServerFailed": "MCP 서버 {{name}} 연결 실패",
+        "configObject": "MCP 구성은 JSON 객체여야 합니다.",
+        "missingServers": "mcpServers를 찾을 수 없습니다. { \"mcpServers\": { \"name\": { ... } } } 형태의 JSON을 붙여넣으세요.",
+        "serverObject": "서버 {{name}}은(는) JSON 객체여야 합니다.",
+        "emptyServers": "mcpServers가 비어 있습니다.",
+        "stdioNeedsCommand": "서버 {{name}}은(는) stdio를 사용하므로 명령이 필요합니다.",
+        "remoteNeedsUrl": "서버 {{name}}은(는) {{type}}을(를) 사용하므로 url이 필요합니다."
+      }
+    },
+    "validation": {
+      "nameRequired": "서버 이름은 필수입니다"
+    },
+    "toast": {
+      "loadFailed": "MCP 서버 불러오기 실패",
+      "saveFailed": "MCP 서버 저장 실패",
+      "saved": "MCP 서버가 저장되었습니다",
+      "deleteFailed": "MCP 서버 삭제 실패",
+      "deleted": "MCP 서버가 삭제되었습니다",
+      "connectFailed": "MCP 서버 연결 실패",
+      "disconnectFailed": "MCP 서버 연결 해제 실패",
+      "updateFailed": "MCP 서버 업데이트 실패",
+      "enabledConnectFailed": "MCP 서버가 활성화되었지만 연결에 실패했습니다",
+      "disabledDisconnectFailed": "MCP 서버가 비활성화되었지만 연결 해제에 실패했습니다",
+      "authenticated": "MCP 서버가 인증되었습니다",
+      "oauthStarted": "OAuth 권한 부여가 시작되었습니다",
+      "authStartFailed": "MCP 인증 시작 실패",
+      "loggedOut": "MCP 서버에서 로그아웃했습니다",
+      "logoutFailed": "MCP 서버 로그아웃 실패",
+      "importConnectFailed": "MCP 서버 {{count}}개를 저장했지만 연결에 실패했습니다: {{error}}",
+      "importedAndConnected": "MCP 서버 {{count}}개를 저장하고 연결했습니다",
+      "imported": "MCP 서버 {{count}}개를 가져왔습니다"
+    }
+  },
+  "models": {
+    "title": "공급자",
+    "addCustom": "사용자 지정 추가",
+    "addProvider": "공급자 추가",
+    "addModel": "모델 추가",
+    "refresh": "새로고침",
+    "refreshHint": "새 모델이 출시되면 오른쪽의 새로고침을 클릭해 Karsa에 동기화할 수 있습니다.",
+    "searchProviders": "공급자 검색",
+    "searchModels": "모델 검색",
+    "modelCount": "{{count}}개 모델",
+    "modelStats": "{{usable}} / {{total}}개 사용 가능",
+    "modelsTitle": "{{provider}} 모델",
+    "default": "기본값",
+    "use": "기본값으로 설정",
+    "defaultModel": {
+      "label": "기본 모델",
+      "empty": "선택된 기본 모델이 없습니다"
+    },
+    "sections": {
+      "custom": "사용자 지정",
+      "configured": "설정됨",
+      "environment": "환경 변수",
+      "available": "사용 가능"
+    },
+    "empty": {
+      "noProvidersFound": "공급자를 찾을 수 없습니다",
+      "noProvidersLoaded": "공급자를 불러오지 못했습니다",
+      "noModels": "이 공급자에는 아직 모델이 없습니다",
+      "noModelsFound": "모델을 찾을 수 없습니다"
+    },
+    "badges": {
+      "custom": "사용자 지정"
+    },
+    "capabilities": {
+      "tools": "도구",
+      "reasoning": "추론",
+      "vision": "비전",
+      "pdf": "PDF"
+    },
+    "tokens": {
+      "context": "{{value}} ctx",
+      "output": "{{value}} 출력"
+    },
+    "toast": {
+      "providerConnected": "공급자가 연결되었습니다",
+      "providerAuthFailed": "공급자 인증 저장 실패",
+      "providerDisconnected": "공급자 구성이 제거되었습니다",
+      "providerDisconnectFailed": "공급자 구성 제거 실패",
+      "catalogRefreshed": "카탈로그가 새로고침되었습니다",
+      "catalogRefreshFailed": "카탈로그 새로고침 실패",
+      "defaultModelUpdated": "기본 모델이 업데이트되었습니다",
+      "defaultModelFailed": "모델 전환 실패",
+      "customModelSaved": "사용자 지정 모델이 저장되었습니다",
+      "customModelSaveFailed": "사용자 지정 모델 저장 실패",
+      "customProviderSaved": "사용자 지정 공급자가 저장되었습니다",
+      "customProviderSaveFailed": "사용자 지정 공급자 저장 실패",
+      "customProviderDeleted": "사용자 지정 공급자가 삭제되었습니다",
+      "customProviderDeleteFailed": "사용자 지정 공급자 삭제 실패",
+      "customModelDeleted": "사용자 지정 모델이 삭제되었습니다",
+      "customModelDeleteFailed": "사용자 지정 모델 삭제 실패"
+    },
+    "delete": {
+      "title": "사용자 지정 모델 삭제",
+      "description": "{{provider}}/{{model}}을(를) 삭제할까요? 사용자 지정 모델 항목만 제거됩니다.",
+      "confirm": "삭제"
+    },
+    "deleteProvider": {
+      "title": "사용자 지정 공급자 삭제",
+      "description": "{{provider}}을(를) 삭제할까요? 하위 사용자 지정 모델 {{count}}개도 함께 제거됩니다.",
+      "confirm": "공급자 삭제"
+    },
+    "customDialog": {
+      "addTitle": "사용자 지정 모델 추가",
+      "editTitle": "사용자 지정 모델 편집",
+      "description": "{{provider}}에 추가",
+      "providerId": "공급자 ID",
+      "providerName": "공급자 이름",
+      "providerNamePlaceholder": "사용자 지정",
+      "endpointUrl": "Endpoint URL",
+      "endpointUrlHint": "모델 요청의 Base URL입니다. Karsa가 미리보기에 표시된 프로토콜 경로를 붙입니다.",
+      "modelId": "모델 ID",
+      "displayName": "표시 이름",
+      "displayNamePlaceholder": "내 사용자 지정 모델",
+      "apiKey": "API 키",
+      "apiKeyPlaceholder": "API 키 입력",
+      "apiKeyHint": "각 사용자 지정 모델은 자체 비밀 값을 저장합니다. 환경 변수를 대신 사용할 수도 있습니다.",
+      "envVar": "환경 변수",
+      "envVarHint": "런타임에 읽을 환경 변수 이름입니다. 예: CUSTOM_API_KEY.",
+      "contextTokens": "컨텍스트 tokens",
+      "outputTokens": "출력 tokens",
+      "cancel": "취소",
+      "saving": "저장 중...",
+      "saveChanges": "변경 사항 저장",
+      "saveModel": "모델 저장",
+      "requestPreviewLabel": "요청 URL 미리보기",
+      "openaiOptions": {
+        "title": "OpenAI 매개변수",
+        "description": "매개변수는 선택한 프로토콜에 맞게 변환됩니다. Responses는 reasoning/text를, Chat Completions 호환은 reasoning_effort/verbosity를 사용합니다.",
+        "reasoningEffort": "추론 강도",
+        "reasoningEffortHint": "reasoning.effort / reasoning_effort를 제어합니다. 기본값을 선택하면 Medium을 전송합니다.",
+        "reasoningSummary": "추론 요약",
+        "reasoningSummaryHint": "Responses API의 reasoning.summary를 제어합니다. 기본값을 선택하면 Auto를 전송합니다.",
+        "textVerbosity": "출력 상세도",
+        "textVerbosityHint": "text.verbosity / verbosity를 제어합니다. 기본값을 선택하면 Medium을 전송합니다.",
+        "values": {
+          "default": "기본값",
+          "none": "없음",
+          "minimal": "최소",
+          "low": "낮음",
+          "medium": "보통",
+          "high": "높음",
+          "xhigh": "매우 높음",
+          "auto": "자동",
+          "detailed": "상세"
+        }
+      },
+      "validation": {
+        "requiredFields": "* 표시가 있는 필수 항목을 입력하고 API 키 또는 환경 변수를 제공하세요.",
+        "noProvider": "먼저 사용자 지정 공급자를 선택하세요."
+      },
+      "footerHint": "사용자 지정 모델은 구조화된 프로토콜 옵션만 저장합니다. Karsa가 런타임에 provider별 request body로 변환합니다.",
+      "anthropicOptions": {
+        "title": "Claude 매개변수",
+        "description": "매개변수는 Anthropic Messages API의 thinking 및 output_config 설정으로 변환됩니다. 새 Claude 모델은 보통 Adaptive와 Effort를 사용하고, 이전 thinking 모델은 Enabled와 예산을 사용할 수 있습니다.",
+        "thinkingType": "사고 모드",
+        "thinkingTypeHint": "thinking.type을 제어합니다. 기본값이고 추론이 켜져 있으면 Karsa가 Adaptive를 사용합니다.",
+        "thinkingDisplay": "사고 표시",
+        "thinkingDisplayHint": "adaptive thinking의 display를 제어합니다. Summarized는 표시 가능한 추론 요약을 요청합니다.",
+        "effort": "출력 effort",
+        "effortHint": "output_config.effort를 제어합니다. 기본값이고 추론이 켜져 있으면 Karsa가 Claude에 High를 사용합니다.",
+        "thinkingBudgetTokens": "사고 예산",
+        "thinkingBudgetTokensHint": "enabled thinking의 budget_tokens를 제어합니다. 권장 최소값은 1024입니다.",
+        "values": {
+          "default": "기본값",
+          "adaptive": "적응형",
+          "enabled": "사용",
+          "disabled": "사용 안 함",
+          "summarized": "요약",
+          "omitted": "생략",
+          "low": "낮음",
+          "medium": "보통",
+          "high": "높음",
+          "xhigh": "매우 높음",
+          "max": "최대"
+        }
+      },
+      "providerAdapter": "프로토콜 어댑터",
+      "providerAdapterHint": "Karsa가 사용할 실제 요청 프로토콜을 선택합니다.",
+      "toggle": {
+        "on": "켜짐",
+        "off": "꺼짐"
+      },
+      "googleOptions": {
+        "title": "Google 매개변수",
+        "description": "매개변수는 Google generationConfig 설정으로 변환됩니다.",
+        "thinkingLevel": "사고 수준",
+        "thinkingLevelHint": "generationConfig.thinkingConfig.thinkingLevel을 제어합니다.",
+        "includeThoughts": "사고 포함",
+        "includeThoughtsHint": "generationConfig.thinkingConfig.includeThoughts를 제어합니다.",
+        "values": {
+          "default": "기본값",
+          "low": "낮음",
+          "medium": "보통",
+          "high": "높음"
+        }
+      },
+      "openrouterOptions": {
+        "title": "OpenRouter 매개변수",
+        "description": "매개변수는 OpenRouter reasoning 설정으로 변환됩니다.",
+        "reasoningEffort": "추론 강도",
+        "reasoningEffortHint": "reasoning.effort를 제어합니다.",
+        "values": {
+          "default": "기본값",
+          "low": "낮음",
+          "medium": "보통",
+          "high": "높음"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "사용자 지정 공급자",
+      "summary": "비밀 값은 모델별로 설정되며 {{usable}} / {{total}}개 사용 가능"
+    },
+    "customProviderDialog": {
+      "title": "사용자 지정 공급자 추가",
+      "description": "여기에는 공급자 ID와 이름만 저장합니다. 모델 구성은 다음 단계에서 입력합니다.",
+      "providerId": "공급자 ID",
+      "providerName": "공급자 이름",
+      "providerNamePlaceholder": "내 공급자",
+      "save": "공급자 저장",
+      "validation": {
+        "requiredFields": "공급자 ID와 이름을 입력하세요."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "사용자 지정 공급자 옵션 지원",
+      "oauthLater": "OAuth는 추후 지원",
+      "usingEnv": "환경 변수 사용 중",
+      "usingEnvName": "{{env}} 사용 중",
+      "connected": "연결됨",
+      "missingKey": "키 없음",
+      "loadingSavedKey": "저장된 키 불러오는 중...",
+      "apiKey": "API 키",
+      "apiKeyOrUseEnv": "API 키 또는 {{env}} 사용",
+      "showKey": "키 표시",
+      "hideKey": "키 숨기기",
+      "change": "변경",
+      "save": "저장",
+      "disconnect": "구성 제거",
+      "disconnectTitle": "공급자 구성 제거",
+      "disconnectDescription": "{{provider}}의 로컬 저장 API 키 구성을 제거할까요? 공급자나 모델은 삭제되지 않습니다. 같은 이름의 환경 변수가 남아 있으면 계속 사용 가능으로 표시됩니다.",
+      "disconnectConfirm": "제거"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (OpenAI 호환)",
+        "hint": "타사 OpenAI-compatible 게이트웨이에 적합합니다. 실제 요청은 <baseURL>/chat/completions이고 body는 messages, max_tokens, reasoning_effort, verbosity를 사용합니다."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Claude / Anthropic Messages API에 적합합니다. 실제 요청은 <baseURL>/messages이고 body는 messages, max_tokens, thinking, output_config를 사용합니다."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "공식 OpenAI Responses API에 적합합니다. 실제 요청은 <baseURL>/responses이고 body는 input, max_output_tokens, reasoning, text를 사용합니다."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Google Generative AI에 적합합니다. 실제 요청은 <baseURL>/models/{model}:streamGenerateContent이고 body는 contents, generationConfig.thinkingConfig를 사용합니다."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "OpenRouter에 적합합니다. 실제 요청은 <baseURL>/chat/completions이고 body는 messages, max_tokens, reasoning을 사용합니다."
+      }
+    }
+  },
+  "personalization": {
+    "title": "개인화",
+    "description": "Karsa의 개인화 기본 설정과 작업 전반에서 사용할 컨텍스트를 관리합니다."
+  },
+  "instructions": {
+    "title": "사용자 지정 지침",
+    "description": "모든 채팅과 프로젝트에서 사용할 추가 지침과 컨텍스트를 Karsa에 제공합니다.",
+    "loading": "지침 불러오는 중...",
+    "save": "저장",
+    "saving": "저장 중...",
+    "saved": "사용자 지정 지침이 저장되었습니다",
+    "pathTooltip": "지침 파일 경로 보기",
+    "loadFailed": "사용자 지정 지침을 불러오지 못했습니다",
+    "saveFailed": "사용자 지정 지침을 저장하지 못했습니다"
+  }
+}

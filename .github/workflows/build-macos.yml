@@ -1,0 +1,59 @@
+name: build-macos
+
+# Builds self-contained macOS .dmg installers (Karsa + bundled Node + LLM sidecar)
+# for amd64 (Intel) and arm64 (Apple Silicon) via scripts/build-macos.sh. Each arch
+# builds natively on a matching runner to avoid cgo cross-compilation issues with
+# the Cocoa window-controls code. Uses plain hdiutil (no Finder/AppleScript styling,
+# which does not work headless).
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write # needed by the release step on tag builds
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: macos-13 # Intel
+          - arch: arm64
+            runner: macos-14 # Apple Silicon
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.25"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Wails CLI
+        run: go install github.com/wailsapp/wails/v2/cmd/wails@v2.10.1
+
+      - name: Build macOS dmg (${{ matrix.arch }})
+        run: ./scripts/build-macos.sh ${{ matrix.arch }}
+
+      - name: Upload dmg artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Karsa-macos-${{ matrix.arch }}-dmg
+          path: build/bin/Karsa-${{ matrix.arch }}.dmg
+          if-no-files-found: error
+
+      - name: Attach dmg to release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/bin/Karsa-${{ matrix.arch }}.dmg

@@ -1,0 +1,24 @@
+{
+  "cancel": "取消",
+  "confirm": "確認",
+  "delete": "刪除",
+  "loading": "載入中...",
+  "irreversible": "此操作無法撤銷",
+  "mcp": {
+    "serverFallback": "MCP 伺服器",
+    "authRequired": "{{server}}{{host}} 需要 OAuth 授權",
+    "resolveFailed": "處理 MCP 請求失敗",
+    "requestFrom": "來自 {{server}} 的 MCP 請求",
+    "needsInput": "MCP 伺服器需要你的輸入。",
+    "externalAuthorization": "外部授權",
+    "thisSite": "此站台",
+    "openSiteQuestion": "在瀏覽器中開啟 {{host}}？",
+    "confirmRequest": "確認此請求以繼續。",
+    "decline": "拒絕",
+    "openBrowser": "開啟瀏覽器",
+    "submit": "提交",
+    "select": "請選擇",
+    "enabled": "已啟用",
+    "disabled": "已停用"
+  }
+}

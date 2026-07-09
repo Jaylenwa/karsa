@@ -1,0 +1,10 @@
+{
+  "title": "Sub-agents",
+  "toggle": "View running sub-agents",
+  "running": "{{count}} running",
+  "empty": "No running sub-agents",
+  "messagePlaceholder": "Send a message…",
+  "send": "Send message",
+  "shutdown": "Request shutdown",
+  "shutdownReason": "Requested by user from swarm panel"
+}

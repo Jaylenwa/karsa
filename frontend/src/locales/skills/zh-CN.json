@@ -1,0 +1,20 @@
+{
+  "installed": "已安装",
+  "shared": "共享",
+  "createSkill": "创建技能",
+  "discoverTitle": "探索技能",
+  "discoverSubtitle": "探索强大的技能，让 Karsa 更智能",
+  "searchPlaceholder": "搜索技能...",
+  "skillCount": "{{count}} 个技能",
+  "sectionInstalled": "已安装技能",
+  "sectionShared": "共享技能",
+  "sectionBuiltIn": "内置技能",
+  "emptyTitle": "暂无技能",
+  "emptySubtitle": "尝试搜索其他关键词或上传新技能",
+  "uninstall": "卸载",
+  "install": "安装",
+  "enableSkill": "启用技能",
+  "disableSkill": "禁用技能",
+  "enabled": "已启用",
+  "disabled": "已禁用"
+}

@@ -1,0 +1,575 @@
+{
+  "general": {
+    "title": "一般",
+    "description": "アプリケーションの基本設定を構成"
+  },
+  "menu": {
+    "general": "一般",
+    "models": "モデル",
+    "mcp": "MCP",
+    "personalization": "パーソナライズ",
+    "connectPhone": "スマホ連携",
+    "archive": "アーカイブ"
+  },
+  "connectPhone": {
+    "title": "スマホ連携",
+    "description": "チャットアプリからスマホで karsa を操作します。",
+    "telegram": {
+      "title": "Telegram ボット",
+      "description": "@BotFather で取得した Bot Token を貼り付けます。karsa は Telegram Bot API のロングポーリングでメッセージを受信します。",
+      "enabledLabel": "Telegram を有効化",
+      "enabledDescription": "Telegram に接続し、ペアリング済みユーザーのメッセージを受け付けます。",
+      "pairingDescription": "一度限りのペアリングコードを生成し、Telegram で bot に DM すると、自分を許可リストに追加できます。",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Bot Token を入力",
+        "placeholderSet": "設定済み — 空欄なら維持",
+        "help": "Telegram の @BotFather で bot を作成し、token をここに貼り付けます。"
+      },
+      "unbind": {
+        "button": "Telegram を解除",
+        "title": "Telegram を解除",
+        "description": "Telegram チャンネルを解除しますか？保存済みの Bot Token を削除し、接続を切断します。"
+      }
+    },
+    "save": "保存して接続",
+    "saving": "保存中…",
+    "status": {
+      "idle": "未接続",
+      "connecting": "接続中…",
+      "connected": "接続済み",
+      "reconnecting": "再接続中…",
+      "disconnected": "切断済み",
+      "error": "エラー"
+    },
+    "pairing": {
+      "title": "ペアリングコード",
+      "generate": "コードを生成",
+      "generating": "生成中…",
+      "hint": "5 分間有効、1 回のみ使用できます。",
+      "copy": "コピー",
+      "copied": "コピーしました"
+    },
+    "allowlist": {
+      "title": "ペアリング済みユーザー",
+      "description": "karsa を操作できるユーザーです。ペアリングコードで追加し、ここで取り消せます。",
+      "empty": "ペアリング済みユーザーはまだいません。コードを生成して追加してください。",
+      "refresh": "更新",
+      "revoke": "取り消し"
+    },
+    "toast": {
+      "saved": "保存しました",
+      "saveFailed": "保存に失敗しました",
+      "codeFailed": "コード生成に失敗しました",
+      "revoked": "取り消しました",
+      "revokeFailed": "取り消しに失敗しました",
+      "unbound": "解除しました",
+      "unbindFailed": "解除に失敗しました"
+    }
+  },
+  "channels": {
+    "title": "チャンネル",
+    "subtitle": "チャットプラットフォームを接続して、スマホから karsa を操作します。",
+    "back": "戻る",
+    "configure": "設定",
+    "bind": "連携",
+    "comingSoon": "近日対応",
+    "status": {
+      "none": "未接続",
+      "unpaired": "ペアリング待ち",
+      "ready": "準備完了",
+      "connecting": "接続中…",
+      "error": "接続失敗"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "アーカイブ済みチャット",
+    "description": "アーカイブしたチャットを表示します。内容は削除されず、いつでも復元できます。",
+    "deleteAll": "すべて削除",
+    "unarchive": "アーカイブ解除",
+    "delete": "削除",
+    "chat": "チャット",
+    "project": "プロジェクト",
+    "untitled": "無題",
+    "emptyTitle": "アーカイブ済みチャットはありません",
+    "emptyDescription": "セッションメニューからアーカイブしたチャットがここに表示されます。",
+    "deleteTitle": "アーカイブ済みチャットを削除",
+    "deleteDescription": "「{{title}}」を完全に削除しますか？この操作は元に戻せません。",
+    "deleteConfirm": "削除",
+    "deleteAllTitle": "すべてのアーカイブ済みチャットを削除",
+    "deleteAllDescription": "{{count}} 件のアーカイブ済みチャットを完全に削除しますか？この操作は元に戻せません。",
+    "deleteAllConfirm": "すべて削除"
+  },
+  "common": {
+    "return": "チャットに戻る",
+    "saved": "設定を保存しました",
+    "saveFailed": "設定の保存に失敗しました",
+    "networkError": "ネットワークエラー"
+  },
+  "language": {
+    "label": "言語",
+    "description": "アプリの UI 言語",
+    "autoDetect": "自動検出"
+  },
+  "permissionProfile": {
+    "label": "権限プロファイル",
+    "description": "ツール呼び出しのアクセスプロファイルを選択",
+    "tooltip": "デフォルト権限：ワークスペース内では組み込みファイルツールで作成、編集、削除できます。Shell は読み取り専用コマンドのみ直接実行し、Shell によるファイル変更や境界に関わる操作は確認します。自動レビュー：ルールはデフォルト権限と同じで、通常の確認対象だけモデルが先にレビューします。フルアクセス：システム制限を解除しますが、明示的な拒否ルールは引き続きブロックします。",
+    "default": "デフォルト権限",
+    "autoReview": "自動レビュー",
+    "fullAccess": "フルアクセス"
+  },
+  "memory": {
+    "title": "メモリ",
+    "description": "Karsa がメモリを収集、保持、統合する方法を設定します。",
+    "autoExtract": {
+      "label": "メモリの自動抽出",
+      "description": "各返信後にモデルを呼び出し、長期メモリへ保存するか判断します。トークン節約のため既定ではオフです。",
+      "tooltip": "オフの場合、追加のバックグラウンド抽出呼び出しは実行されません。会話中は、モデルが長期メモリのルールに従い、重要な情報をメモリツールで保存する場合があります。"
+    },
+    "reset": {
+      "label": "メモリをリセット",
+      "description": "グローバルメモリとプロジェクトメモリを含む、すべての Karsa メモリを削除します。",
+      "button": "リセット",
+      "resetting": "リセット中...",
+      "confirmTitle": "すべてのメモリをリセット",
+      "confirmDescription": "すべてのグローバルメモリとプロジェクトメモリを削除しますか？この操作は元に戻せません。",
+      "confirmButton": "リセット",
+      "success": "メモリをリセットしました",
+      "failed": "メモリのリセットに失敗しました"
+    }
+  },
+  "outputTokens": {
+    "label": "リクエスト出力予算",
+    "description": "リクエストごとの max_tokens を制御します。自動は大きなファイル生成時に予算を引き上げ、モデル上限内に収めます。",
+    "auto": "自動",
+    "fixed": "固定",
+    "modelMax": "モデル上限",
+    "capPlaceholder": "任意の上限"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "バックグラウンド画像要約",
+      "description": "有効にすると、新しい画像添付の要約をバックグラウンドで生成し、後でテキスト専用モデルへ切り替えても画像の文脈を使えるようにします。既定ではオフです。"
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Workspace Journal 除外ルール",
+      "description": "1 行に 1 つのパターン。ワークスペースのロールバック checkpoint 作成時にスキップされます。",
+      "save": "保存"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "外部ツールやデータソースに接続します。",
+    "servers": {
+      "title": "サーバー"
+    },
+    "importJson": "JSON をインポート",
+    "addServer": "サーバーを追加",
+    "refresh": "更新",
+    "toolCount": "{{count}} 個のツール",
+    "empty": {
+      "title": "MCP サーバーはまだありません",
+      "description": "サーバーを追加するか、コピーした mcpServers JSON スニペットをインポートして開始します。"
+    },
+    "actions": {
+      "authenticate": "認証",
+      "connect": "接続",
+      "disconnect": "切断",
+      "settings": "設定"
+    },
+    "status": {
+      "disabled": "無効",
+      "connected": "接続済み",
+      "connecting": "接続中",
+      "authRequired": "認証が必要",
+      "error": "エラー",
+      "notConnected": "未接続"
+    },
+    "exposure": {
+      "deferred": "遅延公開",
+      "immediate": "即時公開",
+      "disabled": "無効"
+    },
+    "capabilities": {
+      "summary": "ツール {{tools}} 件 · リソース {{resources}} 件 · プロンプト {{prompts}} 件",
+      "compactCounts": "{{tools}} ツール · {{resources}} リソース · {{prompts}} プロンプト",
+      "search": "機能を検索",
+      "refresh": "機能を更新",
+      "loadFailed": "MCP 機能の読み込みに失敗しました",
+      "tabs": {
+        "tools": "ツール",
+        "resources": "リソース",
+        "prompts": "プロンプト"
+      },
+      "noSelectionTitle": "MCP サーバーを選択",
+      "noSelectionDescription": "左側でサーバーを選ぶと、そのツール、リソース、プロンプトテンプレートを確認できます。",
+      "disabledTitle": "サーバーは無効です",
+      "disabledDescription": "機能を読み込むには、このサーバーを有効にしてください。",
+      "hiddenTitle": "機能は無効です",
+      "hiddenDescription": "このサーバーの公開方法は無効のため、機能は読み込まれません。",
+      "authTitle": "認証が必要です",
+      "authDescription": "このサーバーのツール、リソース、プロンプトを読むには認証してください。",
+      "loadingTitle": "機能を読み込み中",
+      "loadingDescription": "MCP サーバーからツール、リソース、プロンプトを読み込んでいます。",
+      "errorTitle": "機能の読み込みに失敗しました",
+      "emptyToolsTitle": "ツールはありません",
+      "emptyToolsDescription": "このサーバーは現在ツールを公開していません。",
+      "emptyResourcesTitle": "リソースはありません",
+      "emptyResourcesDescription": "このサーバーは現在リソースを公開していません。",
+      "emptyPromptsTitle": "プロンプトはありません",
+      "emptyPromptsDescription": "このサーバーは現在プロンプトテンプレートを公開していません。",
+      "emptySearch": "現在の検索に一致する機能はありません。"
+    },
+    "fields": {
+      "name": "名前",
+      "transport": "トランスポート",
+      "command": "コマンド",
+      "args": "引数",
+      "cwd": "作業ディレクトリ",
+      "url": "URL",
+      "timeoutMs": "タイムアウト ms",
+      "exposure": "公開方法",
+      "headers": "Headers",
+      "env": "環境変数",
+      "envHeaders": "環境変数 Headers",
+      "readOnlyTools": "読み取り専用ツール",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "Redirect URL",
+      "authUrl": "Auth URL",
+      "tokenUrl": "Token URL"
+    },
+    "placeholders": {
+      "clientId": "DCR 対応時は省略可能",
+      "clientSecret": "公開クライアントなら空で可",
+      "redirectUrl": "自動 loopback コールバック",
+      "discoveryOverride": "任意の discovery 上書き"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "保護されたリモート MCP サーバーに PKCE ブラウザー認証を使います。"
+    },
+    "editor": {
+      "addTitle": "MCP サーバーを追加",
+      "editTitle": "{{name}} を編集",
+      "serverFallback": "サーバー",
+      "description": "単一の MCP サーバーのトランスポートと公開方法を設定します。",
+      "enabled": "有効",
+      "trustReadOnlyHint": "readOnlyHint を信頼",
+      "delete": "削除",
+      "logout": "ログアウト",
+      "cancel": "キャンセル",
+      "saving": "保存中...",
+      "saveServer": "サーバーを保存"
+    },
+    "import": {
+      "title": "MCP JSON をインポート",
+      "description": "コピーした mcpServers オブジェクトを貼り付けます。JSONC コメントと末尾カンマに対応しています。",
+      "ready": "{{count}} 個のサーバーをインポートできます: {{names}}",
+      "previewEmpty": "JSON オブジェクトを貼り付けると、インポート対象のサーバーをプレビューできます。",
+      "exampleComment": "// 例:",
+      "clear": "クリア",
+      "trustHint": "信頼できるソースの JSON だけを保存してください。「保存して接続」を選ばない限り、保存だけでは stdio コマンドは実行されません。",
+      "cancel": "キャンセル",
+      "save": "保存",
+      "saveAndConnect": "保存して接続",
+      "errors": {
+        "invalidJson": "無効な MCP JSON です",
+        "pasteFirst": "まず mcpServers JSON オブジェクトを貼り付けてください。",
+        "importFailed": "MCP JSON のインポートに失敗しました",
+        "nameRequired": "インポートする各 MCP サーバーには名前が必要です。",
+        "saveServerFailed": "MCP サーバー {{name}} の保存に失敗しました",
+        "connectServerFailed": "MCP サーバー {{name}} の接続に失敗しました",
+        "configObject": "MCP 設定は JSON オブジェクトである必要があります。",
+        "missingServers": "mcpServers が見つかりません。{ \"mcpServers\": { \"name\": { ... } } } のような JSON を貼り付けてください。",
+        "serverObject": "サーバー {{name}} は JSON オブジェクトである必要があります。",
+        "emptyServers": "mcpServers が空です。",
+        "stdioNeedsCommand": "サーバー {{name}} は stdio を使うため、コマンドが必要です。",
+        "remoteNeedsUrl": "サーバー {{name}} は {{type}} を使うため、url が必要です。"
+      }
+    },
+    "validation": {
+      "nameRequired": "サーバー名は必須です"
+    },
+    "toast": {
+      "loadFailed": "MCP サーバーの読み込みに失敗しました",
+      "saveFailed": "MCP サーバーの保存に失敗しました",
+      "saved": "MCP サーバーを保存しました",
+      "deleteFailed": "MCP サーバーの削除に失敗しました",
+      "deleted": "MCP サーバーを削除しました",
+      "connectFailed": "MCP サーバーの接続に失敗しました",
+      "disconnectFailed": "MCP サーバーの切断に失敗しました",
+      "updateFailed": "MCP サーバーの更新に失敗しました",
+      "enabledConnectFailed": "MCP サーバーは有効になりましたが、接続に失敗しました",
+      "disabledDisconnectFailed": "MCP サーバーは無効になりましたが、切断に失敗しました",
+      "authenticated": "MCP サーバーを認証しました",
+      "oauthStarted": "OAuth 認可を開始しました",
+      "authStartFailed": "MCP 認証の開始に失敗しました",
+      "loggedOut": "MCP サーバーからログアウトしました",
+      "logoutFailed": "MCP サーバーからのログアウトに失敗しました",
+      "importConnectFailed": "{{count}} 個の MCP サーバーを保存しましたが、接続に失敗しました: {{error}}",
+      "importedAndConnected": "{{count}} 個の MCP サーバーを保存して接続しました",
+      "imported": "{{count}} 個の MCP サーバーをインポートしました"
+    }
+  },
+  "models": {
+    "title": "プロバイダー",
+    "addCustom": "カスタムを追加",
+    "addProvider": "プロバイダーを追加",
+    "addModel": "モデルを追加",
+    "refresh": "更新",
+    "refreshHint": "新しいモデルが公開されたら、右側の更新をクリックして Karsa に同期できます。",
+    "searchProviders": "プロバイダーを検索",
+    "searchModels": "モデルを検索",
+    "modelCount": "{{count}} モデル",
+    "modelStats": "{{usable}} / {{total}} 件が使用可能",
+    "modelsTitle": "{{provider}} モデル",
+    "default": "デフォルト",
+    "use": "デフォルトに設定",
+    "defaultModel": {
+      "label": "デフォルトモデル",
+      "empty": "デフォルトモデルが選択されていません"
+    },
+    "sections": {
+      "custom": "カスタム",
+      "configured": "設定済み",
+      "environment": "環境変数",
+      "available": "利用可能"
+    },
+    "empty": {
+      "noProvidersFound": "プロバイダーが見つかりません",
+      "noProvidersLoaded": "プロバイダーが読み込まれていません",
+      "noModels": "このプロバイダーにはまだモデルがありません",
+      "noModelsFound": "モデルが見つかりません"
+    },
+    "badges": {
+      "custom": "カスタム"
+    },
+    "capabilities": {
+      "tools": "ツール",
+      "reasoning": "推論",
+      "vision": "ビジョン",
+      "pdf": "PDF"
+    },
+    "tokens": {
+      "context": "{{value}} ctx",
+      "output": "{{value}} 出力"
+    },
+    "toast": {
+      "providerConnected": "プロバイダーを接続しました",
+      "providerAuthFailed": "プロバイダー認証の保存に失敗しました",
+      "providerDisconnected": "プロバイダー設定を削除しました",
+      "providerDisconnectFailed": "プロバイダー設定の削除に失敗しました",
+      "catalogRefreshed": "カタログを更新しました",
+      "catalogRefreshFailed": "カタログの更新に失敗しました",
+      "defaultModelUpdated": "デフォルトモデルを更新しました",
+      "defaultModelFailed": "モデルの切り替えに失敗しました",
+      "customModelSaved": "カスタムモデルを保存しました",
+      "customModelSaveFailed": "カスタムモデルの保存に失敗しました",
+      "customProviderSaved": "カスタムプロバイダーを保存しました",
+      "customProviderSaveFailed": "カスタムプロバイダーの保存に失敗しました",
+      "customProviderDeleted": "カスタムプロバイダーを削除しました",
+      "customProviderDeleteFailed": "カスタムプロバイダーの削除に失敗しました",
+      "customModelDeleted": "カスタムモデルを削除しました",
+      "customModelDeleteFailed": "カスタムモデルの削除に失敗しました"
+    },
+    "delete": {
+      "title": "カスタムモデルを削除",
+      "description": "{{provider}}/{{model}} を削除しますか？カスタムモデル項目のみ削除されます。",
+      "confirm": "削除"
+    },
+    "deleteProvider": {
+      "title": "カスタムプロバイダーを削除",
+      "description": "{{provider}} を削除しますか？配下の {{count}} 件のカスタムモデルも削除されます。",
+      "confirm": "プロバイダーを削除"
+    },
+    "customDialog": {
+      "addTitle": "カスタムモデルを追加",
+      "editTitle": "カスタムモデルを編集",
+      "description": "{{provider}} に追加",
+      "providerId": "プロバイダー ID",
+      "providerName": "プロバイダー名",
+      "providerNamePlaceholder": "カスタム",
+      "endpointUrl": "Endpoint URL",
+      "endpointUrlHint": "モデルリクエストのベース URL です。Karsa はプレビューに表示されるプロトコルパスを付与します。",
+      "modelId": "モデル ID",
+      "displayName": "表示名",
+      "displayNamePlaceholder": "My Custom Model",
+      "apiKey": "API キー",
+      "apiKeyPlaceholder": "API キーを入力",
+      "apiKeyHint": "カスタムモデルごとに個別のシークレットを保存します。環境変数も使えます。",
+      "envVar": "環境変数",
+      "envVarHint": "実行時に読み取る環境変数名です。例: CUSTOM_API_KEY。",
+      "contextTokens": "コンテキスト tokens",
+      "outputTokens": "出力 tokens",
+      "cancel": "キャンセル",
+      "saving": "保存中...",
+      "saveChanges": "変更を保存",
+      "saveModel": "モデルを保存",
+      "requestPreviewLabel": "リクエスト URL プレビュー",
+      "openaiOptions": {
+        "title": "OpenAI パラメーター",
+        "description": "パラメーターはプロトコルごとに変換されます。Responses は reasoning/text、Chat Completions 互換は reasoning_effort/verbosity を使います。",
+        "reasoningEffort": "推論強度",
+        "reasoningEffortHint": "reasoning.effort / reasoning_effort を制御します。「既定」を選ぶと Medium を送信します。",
+        "reasoningSummary": "推論サマリー",
+        "reasoningSummaryHint": "Responses API の reasoning.summary を制御します。「既定」を選ぶと Auto を送信します。",
+        "textVerbosity": "出力の詳しさ",
+        "textVerbosityHint": "text.verbosity / verbosity を制御します。「既定」を選ぶと Medium を送信します。",
+        "values": {
+          "default": "既定",
+          "none": "なし",
+          "minimal": "最小",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "xhigh": "超高",
+          "auto": "自動",
+          "detailed": "詳細"
+        }
+      },
+      "validation": {
+        "requiredFields": "* が付いた必須項目を入力し、API キーまたは環境変数を指定してください。",
+        "noProvider": "先にカスタムプロバイダーを選択してください。"
+      },
+      "footerHint": "カスタムモデルは構造化されたプロトコル設定のみ保存します。Karsa が実行時に provider 固有の request body へ変換します。",
+      "anthropicOptions": {
+        "title": "Claude パラメーター",
+        "description": "パラメーターは Anthropic Messages API の thinking と output_config 設定に変換されます。新しい Claude モデルは通常 Adaptive と Effort、古い thinking モデルは Enabled と予算を使えます。",
+        "thinkingType": "思考モード",
+        "thinkingTypeHint": "thinking.type を制御します。既定のまま推論が有効なら、Karsa は Adaptive を使います。",
+        "thinkingDisplay": "思考表示",
+        "thinkingDisplayHint": "adaptive thinking の display を制御します。Summarized は表示可能な推論サマリーを要求します。",
+        "effort": "出力 effort",
+        "effortHint": "output_config.effort を制御します。既定のまま推論が有効なら、Karsa は Claude に High を使います。",
+        "thinkingBudgetTokens": "思考予算",
+        "thinkingBudgetTokensHint": "enabled thinking の budget_tokens を制御します。推奨最小値は 1024 です。",
+        "values": {
+          "default": "既定",
+          "adaptive": "適応",
+          "enabled": "有効",
+          "disabled": "無効",
+          "summarized": "要約",
+          "omitted": "省略",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "xhigh": "超高",
+          "max": "最大"
+        }
+      },
+      "providerAdapter": "プロトコルアダプター",
+      "providerAdapterHint": "Karsa が使う実際のリクエストプロトコルを選択します。",
+      "toggle": {
+        "on": "オン",
+        "off": "オフ"
+      },
+      "googleOptions": {
+        "title": "Google パラメーター",
+        "description": "パラメーターは Google generationConfig 設定に変換されます。",
+        "thinkingLevel": "思考レベル",
+        "thinkingLevelHint": "generationConfig.thinkingConfig.thinkingLevel を制御します。",
+        "includeThoughts": "Thoughts を含める",
+        "includeThoughtsHint": "generationConfig.thinkingConfig.includeThoughts を制御します。",
+        "values": {
+          "default": "既定",
+          "low": "低",
+          "medium": "中",
+          "high": "高"
+        }
+      },
+      "openrouterOptions": {
+        "title": "OpenRouter パラメーター",
+        "description": "パラメーターは OpenRouter reasoning 設定に変換されます。",
+        "reasoningEffort": "推論強度",
+        "reasoningEffortHint": "reasoning.effort を制御します。",
+        "values": {
+          "default": "既定",
+          "low": "低",
+          "medium": "中",
+          "high": "高"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "カスタムプロバイダー",
+      "summary": "シークレットはモデルごとに設定します。{{usable}} / {{total}} 件が使用可能"
+    },
+    "customProviderDialog": {
+      "title": "カスタムプロバイダーを追加",
+      "description": "ここではプロバイダー ID と名前だけを保存します。モデル設定は次に入力します。",
+      "providerId": "プロバイダー ID",
+      "providerName": "プロバイダー名",
+      "providerNamePlaceholder": "My provider",
+      "save": "プロバイダーを保存",
+      "validation": {
+        "requiredFields": "プロバイダー ID と名前を入力してください。"
+      }
+    },
+    "auth": {
+      "customProviderOptions": "カスタムプロバイダーオプションに対応",
+      "oauthLater": "OAuth は後で対応",
+      "usingEnv": "環境変数を使用中",
+      "usingEnvName": "{{env}} を使用中",
+      "connected": "接続済み",
+      "missingKey": "キーがありません",
+      "loadingSavedKey": "保存済みキーを読み込み中...",
+      "apiKey": "API キー",
+      "apiKeyOrUseEnv": "API キー、または {{env}} を使用",
+      "showKey": "キーを表示",
+      "hideKey": "キーを隠す",
+      "change": "変更",
+      "save": "保存",
+      "disconnect": "設定を削除",
+      "disconnectTitle": "プロバイダー設定を削除",
+      "disconnectDescription": "{{provider}} のローカル保存 API キーを削除しますか？プロバイダーやモデルは削除されません。同名の環境変数が存在する場合は、引き続き利用可能として表示されます。",
+      "disconnectConfirm": "削除"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions（OpenAI 互換）",
+        "hint": "サードパーティーの OpenAI-compatible ゲートウェイ向けです。実際のリクエストは <baseURL>/chat/completions で、body は messages、max_tokens、reasoning_effort、verbosity を使います。"
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages（Anthropic）",
+        "hint": "Claude / Anthropic Messages API 向けです。実際のリクエストは <baseURL>/messages で、body は messages、max_tokens、thinking、output_config を使います。"
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "公式 OpenAI Responses API 向けです。実際のリクエストは <baseURL>/responses で、body は input、max_output_tokens、reasoning、text を使います。"
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Google Generative AI 向けです。実際のリクエストは <baseURL>/models/{model}:streamGenerateContent で、body は contents、generationConfig.thinkingConfig を使います。"
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "OpenRouter 向けです。実際のリクエストは <baseURL>/chat/completions で、body は messages、max_tokens、reasoning を使います。"
+      }
+    }
+  },
+  "personalization": {
+    "title": "パーソナライズ",
+    "description": "Karsa のパーソナライズ設定と、作業全体で使うコンテキストを管理します。"
+  },
+  "instructions": {
+    "title": "カスタム指示",
+    "description": "すべてのチャットとプロジェクトで使う追加の指示とコンテキストを Karsa に提供します。",
+    "loading": "指示を読み込み中...",
+    "save": "保存",
+    "saving": "保存中...",
+    "saved": "カスタム指示を保存しました",
+    "pathTooltip": "指示ファイルのパスを表示",
+    "loadFailed": "カスタム指示の読み込みに失敗しました",
+    "saveFailed": "カスタム指示の保存に失敗しました"
+  }
+}

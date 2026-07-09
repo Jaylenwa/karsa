@@ -1,0 +1,59 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Build artifacts
+dist/
+.cache/
+build/
+!build/
+build/*
+!build/appicon.png
+!build/darwin/
+build/darwin/*
+!build/darwin/Info.plist
+!build/darwin/Info.dev.plist
+!build/windows/
+build/windows/*
+!build/windows/installer/
+build/windows/installer/*
+!build/windows/installer/project.nsi
+
+# Test files
+*.test
+coverage.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Configuration
+config.json
+
+# Dependencies
+vendor/
+go.sum.bak
+
+# Logs
+*.log
+logs/
+
+.claude/
+__debug_bin*
+.karsa/
+index/

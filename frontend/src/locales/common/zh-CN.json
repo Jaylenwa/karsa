@@ -1,0 +1,24 @@
+{
+  "cancel": "取消",
+  "confirm": "确认",
+  "delete": "删除",
+  "loading": "加载中...",
+  "irreversible": "此操作不可撤销",
+  "mcp": {
+    "serverFallback": "MCP 服务器",
+    "authRequired": "{{server}}{{host}} 需要 OAuth 授权",
+    "resolveFailed": "处理 MCP 请求失败",
+    "requestFrom": "来自 {{server}} 的 MCP 请求",
+    "needsInput": "MCP 服务器需要你的输入。",
+    "externalAuthorization": "外部授权",
+    "thisSite": "此站点",
+    "openSiteQuestion": "在浏览器中打开 {{host}}？",
+    "confirmRequest": "确认此请求以继续。",
+    "decline": "拒绝",
+    "openBrowser": "打开浏览器",
+    "submit": "提交",
+    "select": "请选择",
+    "enabled": "已启用",
+    "disabled": "已禁用"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "installed": "インストール済み",
+  "shared": "共有",
+  "createSkill": "スキルを作成",
+  "discoverTitle": "スキルを探索",
+  "discoverSubtitle": "Karsa をよりスマートにする強力なスキルを探索",
+  "searchPlaceholder": "スキルを検索...",
+  "skillCount": "{{count}} 個のスキル",
+  "sectionInstalled": "インストール済みスキル",
+  "sectionShared": "共有スキル",
+  "sectionBuiltIn": "組み込みスキル",
+  "emptyTitle": "スキルがありません",
+  "emptySubtitle": "他のキーワードで検索するか、新しいスキルをアップロードしてください",
+  "uninstall": "アンインストール",
+  "install": "インストール",
+  "enableSkill": "スキルを有効化",
+  "disableSkill": "スキルを無効化",
+  "enabled": "有効",
+  "disabled": "無効"
+}

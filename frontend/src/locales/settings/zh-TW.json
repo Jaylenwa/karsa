@@ -1,0 +1,575 @@
+{
+  "general": {
+    "title": "一般",
+    "description": "設定應用程式的基本設定"
+  },
+  "menu": {
+    "general": "一般",
+    "models": "模型設定",
+    "mcp": "MCP",
+    "personalization": "個人化",
+    "connectPhone": "連接手機",
+    "archive": "歸檔"
+  },
+  "connectPhone": {
+    "title": "連接手機",
+    "description": "透過聊天軟體，在手機上驅動 karsa。",
+    "telegram": {
+      "title": "Telegram 機器人",
+      "description": "貼上從 @BotFather 取得的 Bot Token；karsa 會透過 Telegram Bot API 長輪詢接收訊息。",
+      "enabledLabel": "啟用 Telegram",
+      "enabledDescription": "連接 Telegram 並接收已配對使用者的訊息。",
+      "pairingDescription": "產生一次性配對碼，然後在 Telegram 私訊傳給 bot，即可把自己加入允許名單。",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "輸入 Bot Token",
+        "placeholderSet": "已設定 — 留空則保持不變",
+        "help": "在 Telegram 的 @BotFather 建立 bot 後取得 token。"
+      },
+      "unbind": {
+        "button": "解除綁定 Telegram",
+        "title": "解除綁定 Telegram",
+        "description": "確定要解除綁定 Telegram 頻道嗎？將清除已儲存的 Bot Token 並中斷連線。"
+      }
+    },
+    "save": "儲存並連線",
+    "saving": "儲存中…",
+    "status": {
+      "idle": "未連線",
+      "connecting": "連線中…",
+      "connected": "已連線",
+      "reconnecting": "重新連線中…",
+      "disconnected": "已中斷",
+      "error": "錯誤"
+    },
+    "pairing": {
+      "title": "配對碼",
+      "generate": "產生配對碼",
+      "generating": "產生中…",
+      "hint": "5 分鐘內有效，僅能使用一次。",
+      "copy": "複製",
+      "copied": "已複製"
+    },
+    "allowlist": {
+      "title": "已配對使用者",
+      "description": "允許驅動 karsa 的使用者。透過配對碼新增；可在此撤銷。",
+      "empty": "尚無已配對使用者。產生配對碼來新增。",
+      "refresh": "重新整理",
+      "revoke": "撤銷"
+    },
+    "toast": {
+      "saved": "已儲存",
+      "saveFailed": "儲存失敗",
+      "codeFailed": "產生配對碼失敗",
+      "revoked": "已撤銷",
+      "revokeFailed": "撤銷失敗",
+      "unbound": "已解除綁定",
+      "unbindFailed": "解除綁定失敗"
+    }
+  },
+  "channels": {
+    "title": "頻道",
+    "subtitle": "連接聊天平台，在手機上驅動 karsa。",
+    "back": "返回",
+    "configure": "設定",
+    "bind": "綁定",
+    "comingSoon": "敬請期待",
+    "status": {
+      "none": "未連線",
+      "unpaired": "待配對",
+      "ready": "已就緒",
+      "connecting": "連線中…",
+      "error": "連線失敗"
+    },
+    "platforms": {
+      "feishu": "飛書",
+      "wechat": "微信",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "已歸檔對話",
+    "description": "查看已歸檔的對話。歸檔不會刪除內容，可以隨時取消歸檔。",
+    "deleteAll": "全部刪除",
+    "unarchive": "取消歸檔",
+    "delete": "刪除",
+    "chat": "對話",
+    "project": "專案",
+    "untitled": "無標題",
+    "emptyTitle": "尚無歸檔對話",
+    "emptyDescription": "從會話選單歸檔後，它們會顯示在這裡。",
+    "deleteTitle": "刪除歸檔對話",
+    "deleteDescription": "確定要永久刪除「{{title}}」嗎？此操作無法復原。",
+    "deleteConfirm": "刪除",
+    "deleteAllTitle": "刪除全部歸檔對話",
+    "deleteAllDescription": "確定要永久刪除 {{count}} 個歸檔對話嗎？此操作無法復原。",
+    "deleteAllConfirm": "全部刪除"
+  },
+  "common": {
+    "return": "返回對話",
+    "saved": "設定已儲存",
+    "saveFailed": "儲存設定失敗",
+    "networkError": "網路錯誤"
+  },
+  "language": {
+    "label": "語言",
+    "description": "應用程式 UI 語言",
+    "autoDetect": "自動偵測"
+  },
+  "permissionProfile": {
+    "label": "權限檔位",
+    "description": "選擇工具呼叫的存取檔位",
+    "tooltip": "預設權限：工作區內可用內建檔案工具建立、編輯、刪除檔案；Shell 只直接允許唯讀命令，Shell 檔案變更和邊界類操作會先確認。自動審查：規則同預設權限，但一般待確認呼叫會先由模型審查。完全存取：解除系統限制，但明確拒絕規則仍會攔截。",
+    "default": "預設權限",
+    "autoReview": "自動審查",
+    "fullAccess": "完全存取"
+  },
+  "memory": {
+    "title": "記憶",
+    "description": "設定 Karsa 如何收集、保留和整合記憶。",
+    "autoExtract": {
+      "label": "自動提取記憶",
+      "description": "每輪回覆結束後呼叫模型判斷是否寫入長期記憶。預設關閉以節省 token。",
+      "tooltip": "關閉後不會執行額外的背景提取呼叫；對話過程中，模型仍會依照長期記憶規則判斷是否透過記憶工具保存重要資訊。"
+    },
+    "reset": {
+      "label": "重置記憶",
+      "description": "刪除所有 Karsa 記憶，包括全域記憶和專案記憶。",
+      "button": "重置",
+      "resetting": "重置中...",
+      "confirmTitle": "重置所有記憶",
+      "confirmDescription": "確定要刪除所有全域記憶和專案記憶嗎？此操作無法復原。",
+      "confirmButton": "重置",
+      "success": "記憶已重置",
+      "failed": "重置記憶失敗"
+    }
+  },
+  "outputTokens": {
+    "label": "請求輸出預算",
+    "description": "控制每次請求的 max_tokens。自動模式會在生成大型檔案時提高預算，並受模型輸出上限限制。",
+    "auto": "自動",
+    "fixed": "固定",
+    "modelMax": "模型上限",
+    "capPlaceholder": "可選上限"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "背景圖片摘要",
+      "description": "啟用後，Karsa 會在背景為新上傳的圖片生成摘要，方便之後切到純文字模型時繼續使用圖片上下文。預設關閉。"
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Workspace Journal 忽略規則",
+      "description": "每行一個規則。建立工作區回滾 checkpoint 時會略過這些路徑。",
+      "save": "儲存"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "連接外部工具和資料來源。",
+    "servers": {
+      "title": "伺服器"
+    },
+    "importJson": "匯入 JSON",
+    "addServer": "新增伺服器",
+    "refresh": "重新整理",
+    "toolCount": "{{count}} 個工具",
+    "empty": {
+      "title": "尚未設定 MCP 伺服器",
+      "description": "新增伺服器，或匯入複製來的 mcpServers JSON 片段即可開始。"
+    },
+    "actions": {
+      "authenticate": "驗證",
+      "connect": "連線",
+      "disconnect": "中斷連線",
+      "settings": "設定"
+    },
+    "status": {
+      "disabled": "已停用",
+      "connected": "已連線",
+      "connecting": "連線中",
+      "authRequired": "需要驗證",
+      "error": "錯誤",
+      "notConnected": "未連線"
+    },
+    "exposure": {
+      "deferred": "延遲暴露",
+      "immediate": "立即暴露",
+      "disabled": "停用"
+    },
+    "capabilities": {
+      "summary": "{{tools}} 個工具 · {{resources}} 個資源 · {{prompts}} 個提示",
+      "compactCounts": "{{tools}} 工具 · {{resources}} 資源 · {{prompts}} 提示",
+      "search": "搜尋能力",
+      "refresh": "重新整理能力",
+      "loadFailed": "載入 MCP 能力失敗",
+      "tabs": {
+        "tools": "工具",
+        "resources": "資源",
+        "prompts": "提示"
+      },
+      "noSelectionTitle": "選擇 MCP 伺服器",
+      "noSelectionDescription": "在左側選擇伺服器後，可以查看它暴露的工具、資源與提示模板。",
+      "disabledTitle": "伺服器已停用",
+      "disabledDescription": "啟用伺服器後才能載入它提供的能力。",
+      "hiddenTitle": "能力已停用",
+      "hiddenDescription": "此伺服器的暴露方式為停用，因此不會載入能力。",
+      "authTitle": "需要驗證",
+      "authDescription": "完成驗證後才能讀取此伺服器提供的工具、資源與提示。",
+      "loadingTitle": "正在載入能力",
+      "loadingDescription": "正在從 MCP 伺服器讀取工具、資源與提示。",
+      "errorTitle": "能力載入失敗",
+      "emptyToolsTitle": "沒有工具",
+      "emptyToolsDescription": "此伺服器目前沒有暴露工具。",
+      "emptyResourcesTitle": "沒有資源",
+      "emptyResourcesDescription": "此伺服器目前沒有暴露資源。",
+      "emptyPromptsTitle": "沒有提示",
+      "emptyPromptsDescription": "此伺服器目前沒有暴露提示模板。",
+      "emptySearch": "沒有符合目前搜尋的能力。"
+    },
+    "fields": {
+      "name": "名稱",
+      "transport": "傳輸方式",
+      "command": "命令",
+      "args": "參數",
+      "cwd": "工作目錄",
+      "url": "URL",
+      "timeoutMs": "逾時毫秒",
+      "exposure": "暴露方式",
+      "headers": "Headers",
+      "env": "環境變數",
+      "envHeaders": "環境變數 Headers",
+      "readOnlyTools": "唯讀工具",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "Redirect URL",
+      "authUrl": "Auth URL",
+      "tokenUrl": "Token URL"
+    },
+    "placeholders": {
+      "clientId": "支援 DCR 時可留空",
+      "clientSecret": "公開用戶端可留空",
+      "redirectUrl": "自動 loopback 回呼",
+      "discoveryOverride": "可選的 discovery 覆寫"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "為受保護的遠端 MCP 伺服器使用 PKCE 瀏覽器驗證。"
+    },
+    "editor": {
+      "addTitle": "新增 MCP 伺服器",
+      "editTitle": "編輯 {{name}}",
+      "serverFallback": "伺服器",
+      "description": "設定單一 MCP 伺服器的傳輸方式與暴露方式。",
+      "enabled": "啟用",
+      "trustReadOnlyHint": "信任 readOnlyHint",
+      "delete": "刪除",
+      "logout": "登出",
+      "cancel": "取消",
+      "saving": "儲存中...",
+      "saveServer": "儲存伺服器"
+    },
+    "import": {
+      "title": "匯入 MCP JSON",
+      "description": "貼上複製來的 mcpServers 物件。支援 JSONC 註解與尾隨逗號。",
+      "ready": "準備匯入 {{count}} 個伺服器：{{names}}",
+      "previewEmpty": "貼上 JSON 物件後可預覽將匯入的伺服器。",
+      "exampleComment": "// 範例:",
+      "clear": "清空",
+      "trustHint": "只儲存來自可信來源的 JSON。除非選擇「儲存並連線」，否則儲存不會執行 stdio 命令。",
+      "cancel": "取消",
+      "save": "儲存",
+      "saveAndConnect": "儲存並連線",
+      "errors": {
+        "invalidJson": "無效的 MCP JSON",
+        "pasteFirst": "請先貼上 mcpServers JSON 物件。",
+        "importFailed": "匯入 MCP JSON 失敗",
+        "nameRequired": "每個匯入的 MCP 伺服器都需要名稱。",
+        "saveServerFailed": "儲存 MCP 伺服器 {{name}} 失敗",
+        "connectServerFailed": "連線 MCP 伺服器 {{name}} 失敗",
+        "configObject": "MCP 設定必須是 JSON 物件。",
+        "missingServers": "找不到 mcpServers。請貼上類似 { \"mcpServers\": { \"name\": { ... } } } 的 JSON。",
+        "serverObject": "伺服器 {{name}} 必須是 JSON 物件。",
+        "emptyServers": "mcpServers 為空。",
+        "stdioNeedsCommand": "伺服器 {{name}} 使用 stdio，需要填寫命令。",
+        "remoteNeedsUrl": "伺服器 {{name}} 使用 {{type}}，需要填寫 url。"
+      }
+    },
+    "validation": {
+      "nameRequired": "伺服器名稱不能為空"
+    },
+    "toast": {
+      "loadFailed": "載入 MCP 伺服器失敗",
+      "saveFailed": "儲存 MCP 伺服器失敗",
+      "saved": "MCP 伺服器已儲存",
+      "deleteFailed": "刪除 MCP 伺服器失敗",
+      "deleted": "MCP 伺服器已刪除",
+      "connectFailed": "連線 MCP 伺服器失敗",
+      "disconnectFailed": "中斷 MCP 伺服器連線失敗",
+      "updateFailed": "更新 MCP 伺服器失敗",
+      "enabledConnectFailed": "MCP 伺服器已啟用，但連線失敗",
+      "disabledDisconnectFailed": "MCP 伺服器已停用，但中斷連線失敗",
+      "authenticated": "MCP 伺服器已驗證",
+      "oauthStarted": "OAuth 授權已開始",
+      "authStartFailed": "啟動 MCP 驗證失敗",
+      "loggedOut": "MCP 伺服器已登出",
+      "logoutFailed": "登出 MCP 伺服器失敗",
+      "importConnectFailed": "已儲存 {{count}} 個 MCP 伺服器，但連線失敗：{{error}}",
+      "importedAndConnected": "已儲存並連線 {{count}} 個 MCP 伺服器",
+      "imported": "已匯入 {{count}} 個 MCP 伺服器"
+    }
+  },
+  "models": {
+    "title": "模型設定",
+    "addCustom": "新增自訂",
+    "addProvider": "新增供應商",
+    "addModel": "新增模型",
+    "refresh": "重新整理",
+    "refreshHint": "如果有新模型發布，可以點擊右側的重新整理同步到 Karsa。",
+    "searchProviders": "搜尋提供者",
+    "searchModels": "搜尋模型",
+    "modelCount": "{{count}} 個模型",
+    "modelStats": "{{usable}} / {{total}} 個模型可用",
+    "modelsTitle": "{{provider}} 模型",
+    "default": "預設",
+    "use": "設為預設",
+    "defaultModel": {
+      "label": "預設模型",
+      "empty": "尚未選擇預設模型"
+    },
+    "sections": {
+      "custom": "自訂",
+      "configured": "已設定",
+      "environment": "環境變數",
+      "available": "可用"
+    },
+    "empty": {
+      "noProvidersFound": "找不到提供者",
+      "noProvidersLoaded": "尚未載入提供者",
+      "noModels": "此供應商尚未新增模型",
+      "noModelsFound": "找不到模型"
+    },
+    "badges": {
+      "custom": "自訂"
+    },
+    "capabilities": {
+      "tools": "工具",
+      "reasoning": "推理",
+      "vision": "視覺",
+      "pdf": "PDF"
+    },
+    "tokens": {
+      "context": "{{value}} 上下文",
+      "output": "{{value}} 輸出"
+    },
+    "toast": {
+      "providerConnected": "提供者已連線",
+      "providerAuthFailed": "儲存提供者驗證失敗",
+      "providerDisconnected": "提供者設定已移除",
+      "providerDisconnectFailed": "移除提供者設定失敗",
+      "catalogRefreshed": "目錄已重新整理",
+      "catalogRefreshFailed": "重新整理目錄失敗",
+      "defaultModelUpdated": "預設模型已更新",
+      "defaultModelFailed": "切換模型失敗",
+      "customModelSaved": "自訂模型已儲存",
+      "customModelSaveFailed": "儲存自訂模型失敗",
+      "customProviderSaved": "自訂供應商已儲存",
+      "customProviderSaveFailed": "儲存自訂供應商失敗",
+      "customProviderDeleted": "自訂供應商已刪除",
+      "customProviderDeleteFailed": "刪除自訂供應商失敗",
+      "customModelDeleted": "自訂模型已刪除",
+      "customModelDeleteFailed": "刪除自訂模型失敗"
+    },
+    "delete": {
+      "title": "刪除自訂模型",
+      "description": "刪除 {{provider}}/{{model}}？這只會移除你的自訂模型項目。",
+      "confirm": "刪除"
+    },
+    "deleteProvider": {
+      "title": "刪除自訂供應商",
+      "description": "刪除 {{provider}}？其下 {{count}} 個自訂模型也會一併移除。",
+      "confirm": "刪除供應商"
+    },
+    "customDialog": {
+      "addTitle": "新增自訂模型",
+      "editTitle": "編輯自訂模型",
+      "description": "新增到 {{provider}}",
+      "providerId": "提供者 ID",
+      "providerName": "提供者名稱",
+      "providerNamePlaceholder": "自訂",
+      "endpointUrl": "Endpoint URL",
+      "endpointUrlHint": "模型請求的基礎地址。Karsa 會拼接預覽中顯示的協定路徑。",
+      "modelId": "模型 ID",
+      "displayName": "顯示名稱",
+      "displayNamePlaceholder": "我的自訂模型",
+      "apiKey": "API 金鑰",
+      "apiKeyPlaceholder": "請輸入 API 金鑰",
+      "apiKeyHint": "每個自訂模型會獨立保存金鑰，也可以改用環境變數。",
+      "envVar": "環境變數",
+      "envVarHint": "執行時讀取的環境變數名稱，例如 CUSTOM_API_KEY。",
+      "contextTokens": "上下文 tokens",
+      "outputTokens": "輸出 tokens",
+      "cancel": "取消",
+      "saving": "儲存中...",
+      "saveChanges": "儲存變更",
+      "saveModel": "儲存模型",
+      "requestPreviewLabel": "請求地址預覽",
+      "openaiOptions": {
+        "title": "OpenAI 參數",
+        "description": "參數會依所選協定轉換：Responses 使用 reasoning/text；Chat Completions 相容使用 reasoning_effort/verbosity。",
+        "reasoningEffort": "推理強度",
+        "reasoningEffortHint": "控制 reasoning.effort / reasoning_effort。選擇「預設」時實際使用 Medium。",
+        "reasoningSummary": "推理摘要",
+        "reasoningSummaryHint": "控制 Responses API 的 reasoning.summary。選擇「預設」時實際使用 Auto。",
+        "textVerbosity": "輸出詳細度",
+        "textVerbosityHint": "控制 text.verbosity / verbosity。選擇「預設」時實際使用 Medium。",
+        "values": {
+          "default": "預設",
+          "none": "無",
+          "minimal": "最小",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "xhigh": "極高",
+          "auto": "自動",
+          "detailed": "詳細"
+        }
+      },
+      "validation": {
+        "requiredFields": "請填寫所有標有 * 的必填項，並提供 API 金鑰或環境變數。",
+        "noProvider": "請先選擇一個自訂供應商。"
+      },
+      "footerHint": "自訂模型只儲存結構化協定參數，Karsa 會在執行時轉換成對應 provider 的 request body。",
+      "anthropicOptions": {
+        "title": "Claude 參數",
+        "description": "參數會轉換為 Anthropic Messages API 的 thinking 與 output_config 設定。新的 Claude 模型通常使用 Adaptive 加 Effort；舊 thinking 模型可使用 Enabled 加預算。",
+        "thinkingType": "思考模式",
+        "thinkingTypeHint": "控制 thinking.type。保留預設且推理開關開啟時，Karsa 會使用 Adaptive。",
+        "thinkingDisplay": "思考顯示",
+        "thinkingDisplayHint": "控制 adaptive thinking 的 display。Summarized 會盡量返回可顯示摘要。",
+        "effort": "輸出強度",
+        "effortHint": "控制 output_config.effort。保留預設且推理開關開啟時，Karsa 對 Claude 使用 High。",
+        "thinkingBudgetTokens": "思考預算",
+        "thinkingBudgetTokensHint": "控制 enabled thinking 的 budget_tokens，最小建議 1024。",
+        "values": {
+          "default": "預設",
+          "adaptive": "自適應",
+          "enabled": "啟用",
+          "disabled": "停用",
+          "summarized": "摘要",
+          "omitted": "省略",
+          "low": "低",
+          "medium": "中",
+          "high": "高",
+          "xhigh": "極高",
+          "max": "最大"
+        }
+      },
+      "providerAdapter": "協定適配器",
+      "providerAdapterHint": "選擇 Karsa 應該使用的真實請求協定。",
+      "toggle": {
+        "on": "開啟",
+        "off": "關閉"
+      },
+      "googleOptions": {
+        "title": "Google 參數",
+        "description": "參數會轉換為 Google generationConfig 設定。",
+        "thinkingLevel": "思考強度",
+        "thinkingLevelHint": "控制 generationConfig.thinkingConfig.thinkingLevel。",
+        "includeThoughts": "包含思考",
+        "includeThoughtsHint": "控制 generationConfig.thinkingConfig.includeThoughts。",
+        "values": {
+          "default": "預設",
+          "low": "低",
+          "medium": "中",
+          "high": "高"
+        }
+      },
+      "openrouterOptions": {
+        "title": "OpenRouter 參數",
+        "description": "參數會轉換為 OpenRouter reasoning 設定。",
+        "reasoningEffort": "推理強度",
+        "reasoningEffortHint": "控制 reasoning.effort。",
+        "values": {
+          "default": "預設",
+          "low": "低",
+          "medium": "中",
+          "high": "高"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "自訂供應商",
+      "summary": "金鑰在各模型中單獨設定，{{usable}} / {{total}} 個可用"
+    },
+    "customProviderDialog": {
+      "title": "新增自訂供應商",
+      "description": "這裡只保存供應商 ID 和名稱，模型配置在下一步填寫。",
+      "providerId": "供應商 ID",
+      "providerName": "供應商名稱",
+      "providerNamePlaceholder": "我的供應商",
+      "save": "儲存供應商",
+      "validation": {
+        "requiredFields": "請填寫供應商 ID 和名稱。"
+      }
+    },
+    "auth": {
+      "customProviderOptions": "支援自訂提供者選項",
+      "oauthLater": "OAuth 稍後支援",
+      "usingEnv": "使用環境變數",
+      "usingEnvName": "使用 {{env}}",
+      "connected": "已連線",
+      "missingKey": "缺少金鑰",
+      "loadingSavedKey": "正在載入已儲存金鑰...",
+      "apiKey": "API 金鑰",
+      "apiKeyOrUseEnv": "API 金鑰，或使用 {{env}}",
+      "showKey": "顯示金鑰",
+      "hideKey": "隱藏金鑰",
+      "change": "變更",
+      "save": "儲存",
+      "disconnect": "移除設定",
+      "disconnectTitle": "移除提供者設定",
+      "disconnectDescription": "移除 {{provider}} 的本機 API 金鑰設定？這不會刪除提供者或模型。如果同名環境變數仍然存在，它仍會顯示為可用。",
+      "disconnectConfirm": "移除設定"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions（OpenAI 相容）",
+        "hint": "適合第三方 OpenAI-compatible 閘道。實際請求 <baseURL>/chat/completions，body 使用 messages、max_tokens、reasoning_effort、verbosity。"
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages（Anthropic）",
+        "hint": "適合 Claude / Anthropic Messages API。實際請求 <baseURL>/messages，body 使用 messages、max_tokens、thinking、output_config。"
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "適合官方 OpenAI Responses API。實際請求 <baseURL>/responses，body 使用 input、max_output_tokens、reasoning、text。"
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "適合 Google Generative AI。實際請求 <baseURL>/models/{model}:streamGenerateContent，body 使用 contents、generationConfig.thinkingConfig。"
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "適合 OpenRouter。實際請求 <baseURL>/chat/completions，body 使用 messages、max_tokens、reasoning。"
+      }
+    }
+  },
+  "personalization": {
+    "title": "個人化",
+    "description": "管理 Karsa 的個人化偏好，以及它在工作中使用的上下文。"
+  },
+  "instructions": {
+    "title": "自訂指令",
+    "description": "為所有會話和所有專案向 Karsa 提供額外指令和上下文。",
+    "loading": "正在載入指令...",
+    "save": "儲存",
+    "saving": "儲存中...",
+    "saved": "自訂指令已儲存",
+    "pathTooltip": "查看指令檔案路徑",
+    "loadFailed": "載入自訂指令失敗",
+    "saveFailed": "儲存自訂指令失敗"
+  }
+}

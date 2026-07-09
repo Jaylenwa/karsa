@@ -1,0 +1,10 @@
+{
+  "title": "サブエージェント",
+  "toggle": "実行中のサブエージェントを表示",
+  "running": "{{count}} 件実行中",
+  "empty": "実行中のサブエージェントはありません",
+  "messagePlaceholder": "メッセージを送信…",
+  "send": "メッセージを送信",
+  "shutdown": "シャットダウンを要求",
+  "shutdownReason": "ユーザーが swarm パネルから要求"
+}

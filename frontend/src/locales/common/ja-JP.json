@@ -1,0 +1,24 @@
+{
+  "cancel": "キャンセル",
+  "confirm": "確認",
+  "delete": "削除",
+  "loading": "読み込み中...",
+  "irreversible": "この操作は元に戻せません",
+  "mcp": {
+    "serverFallback": "MCP サーバー",
+    "authRequired": "{{server}}{{host}} には OAuth 認可が必要です",
+    "resolveFailed": "MCP リクエストの処理に失敗しました",
+    "requestFrom": "{{server}} からの MCP リクエスト",
+    "needsInput": "MCP サーバーが入力を必要としています。",
+    "externalAuthorization": "外部認可",
+    "thisSite": "このサイト",
+    "openSiteQuestion": "{{host}} をブラウザーで開きますか？",
+    "confirmRequest": "続行するにはこのリクエストを確認してください。",
+    "decline": "拒否",
+    "openBrowser": "ブラウザーを開く",
+    "submit": "送信",
+    "select": "選択",
+    "enabled": "有効",
+    "disabled": "無効"
+  }
+}

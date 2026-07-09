@@ -1,0 +1,20 @@
+{
+  "installed": "설치됨",
+  "shared": "공유됨",
+  "createSkill": "스킬 만들기",
+  "discoverTitle": "스킬 발견",
+  "discoverSubtitle": "Karsa 를 더 똑똑하게 만드는 강력한 스킬을 탐색하세요",
+  "searchPlaceholder": "스킬 검색...",
+  "skillCount": "{{count}}개의 스킬",
+  "sectionInstalled": "설치된 스킬",
+  "sectionShared": "공유 스킬",
+  "sectionBuiltIn": "기본 스킬",
+  "emptyTitle": "스킬이 없습니다",
+  "emptySubtitle": "다른 키워드를 검색하거나 새 스킬을 업로드해 보세요",
+  "uninstall": "삭제",
+  "install": "설치",
+  "enableSkill": "스킬 활성화",
+  "disableSkill": "스킬 비활성화",
+  "enabled": "활성화됨",
+  "disabled": "비활성화됨"
+}

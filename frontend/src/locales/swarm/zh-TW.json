@@ -1,0 +1,10 @@
+{
+  "title": "子代理",
+  "toggle": "查看執行中的子代理",
+  "running": "{{count}} 個執行中",
+  "empty": "暫無執行中的子代理",
+  "messagePlaceholder": "傳送訊息…",
+  "send": "傳送訊息",
+  "shutdown": "請求關閉",
+  "shutdownReason": "使用者透過 swarm 面板請求關閉"
+}

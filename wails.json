@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Karsa",
+  "outputfilename": "Karsa",
+  "frontend:install": "node scripts/wails-install.mjs",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "jaylen"
+  },
+  "info": {
+    "companyName": "Karsa",
+    "productName": "Karsa",
+    "productVersion": "0.0.1",
+    "copyright": "Copyright © 2026 jaylen",
+    "comments": "Karsa"
+  }
+}
