@@ -31,6 +31,9 @@ case "$ARCH" in
 esac
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+APP_VERSION="${KARSA_VERSION:-${GITHUB_REF_NAME:-0.0.1}}"
+APP_VERSION="${APP_VERSION#v}"
+VERSION_LDFLAGS="-X github.com/jaylen/karsa/internal/app.version=$APP_VERSION"
 BIN_DIR="$REPO_ROOT/build/bin"
 APPDIR="$REPO_ROOT/build/linux/Karsa.AppDir"
 SIDECAR_SRC="$REPO_ROOT/sidecar/llm-runtime"
@@ -76,7 +79,7 @@ fi
 
 # --- 4. Build the binary -----------------------------------------------------
 step "Building Karsa (wails build linux/$ARCH)"
-wails build -platform "linux/$ARCH" -tags "$WEBKIT_TAGS"
+wails build -platform "linux/$ARCH" -tags "$WEBKIT_TAGS" -ldflags "$VERSION_LDFLAGS"
 APP_BIN="$BIN_DIR/Karsa"
 [ -f "$APP_BIN" ] || { echo "wails build did not produce $APP_BIN"; exit 1; }
 

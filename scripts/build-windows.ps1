@@ -93,8 +93,11 @@ try {
     # `--nsis` makes Wails template wails_tools.nsh (resolving {{.Name}} etc.) and
     # leaves our committed project.nsi untouched. The installer it produces here
     # lacks the sidecar/node payload and is overwritten in step 5.
-    Write-Step "Building Karsa.exe (wails build windows/$Arch, webview2 embedded)"
-    wails build -platform "windows/$Arch" -webview2 embed -nsis
+    $appVersion = if ($env:KARSA_VERSION) { $env:KARSA_VERSION } elseif ($env:GITHUB_REF_NAME) { $env:GITHUB_REF_NAME } else { "0.0.1" }
+    $appVersion = $appVersion.TrimStart('v')
+    $versionLdflags = "-X github.com/jaylen/karsa/internal/app.version=$appVersion"
+    Write-Step "Building Karsa.exe v$appVersion (wails build windows/$Arch, webview2 embedded)"
+    wails build -platform "windows/$Arch" -webview2 embed -nsis -ldflags $versionLdflags
     if (-not (Test-Path $AppExe)) { throw "wails build did not produce $AppExe" }
 
     # --- 4. Stage self-contained payload next to the binary ------------------

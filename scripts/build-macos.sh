@@ -35,6 +35,9 @@ case "$ARCH" in
 esac
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+APP_VERSION="${KARSA_VERSION:-${GITHUB_REF_NAME:-0.0.1}}"
+APP_VERSION="${APP_VERSION#v}"
+VERSION_LDFLAGS="-X github.com/jaylen/karsa/internal/app.version=$APP_VERSION"
 BIN_DIR="$REPO_ROOT/build/bin"
 APP="$BIN_DIR/Karsa.app"
 RESOURCES="$APP/Contents/Resources"
@@ -82,7 +85,7 @@ fi
 
 # --- 4. Build the app ---------------------------------------------------------
 step "Building Karsa.app (wails build darwin/$ARCH)"
-wails build -platform "darwin/$ARCH"
+wails build -platform "darwin/$ARCH" -ldflags "$VERSION_LDFLAGS"
 [ -d "$APP" ] || { echo "wails build did not produce $APP"; exit 1; }
 
 # --- 4. Bundle the self-contained payload into Resources ---------------------

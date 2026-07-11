@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import { cn } from '@/utils/cn'
 import { PanelLeftOpen, PanelLeftClose, PanelRightOpen, PanelRightClose, Terminal, Smartphone } from 'lucide-react'
-import { Health } from '@/wailsjs/go/app/App'
+import { CheckForUpdates, Health, OpenUpdatePage } from '@/wailsjs/go/app/App'
+import type { app as appModels } from '@/wailsjs/go/models'
 import { useSkills } from '@/contexts/DataContext'
 import { useChat } from './hooks/useChat'
 import { Sidebar } from './components/chat/Sidebar'
@@ -184,6 +185,7 @@ function App() {
   const [projects, setProjects] = useState<ProjectInfo[]>([])
   const [windowFullscreen, setWindowFullscreen] = useState(false)
   const [runtimePlatform, setRuntimePlatform] = useState<RuntimePlatform>(() => getBrowserPlatform())
+  const [updateInfo, setUpdateInfo] = useState<appModels.UpdateInfo | null>(null)
   const previousActiveChatIdRef = useRef<string | null>(null)
 
   const loadProjects = useCallback(async () => {
@@ -205,6 +207,23 @@ function App() {
       .catch(() => {
         /* none yet */
       })
+  }, [])
+
+  useEffect(() => {
+    let disposed = false
+    const timer = window.setTimeout(() => {
+      CheckForUpdates()
+        .then((info) => {
+          if (!disposed && info.available) setUpdateInfo(info)
+        })
+        .catch(() => {
+          // Update checks are best-effort and must never interrupt app startup.
+        })
+    }, 2500)
+    return () => {
+      disposed = true
+      window.clearTimeout(timer)
+    }
   }, [])
 
   useEffect(() => {
@@ -922,6 +941,8 @@ function App() {
             isSkillPanelOpen={showSkillPanel}
             isAutomationPanelOpen={showAutomationPanel}
             onClickSettings={handleClickSettings}
+            updateInfo={updateInfo}
+            onOpenUpdatePage={() => updateInfo && void OpenUpdatePage(updateInfo.releaseUrl)}
             platform={runtimePlatform}
           />
           </div>

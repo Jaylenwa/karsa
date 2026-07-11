@@ -35,6 +35,7 @@ import (
 	wailsRuntime "github.com/wailsapp/wails/v2/pkg/runtime"
 )
 
+// version is overridden from the release tag by the packaging scripts.
 var version = "0.0.1"
 
 func sidecarRuntimeDir() string {

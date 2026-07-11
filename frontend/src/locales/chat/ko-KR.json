@@ -4,6 +4,14 @@
   "skills": "스킬",
   "history": "기록",
   "settings": "설정",
+  "update": {
+    "badge": "업데이트",
+    "availableTitle": "새 버전 v{{version}} 사용 가능",
+    "title": "새 Karsa 버전이 있습니다",
+    "version": "현재 v{{current}}, 최신 v{{latest}}",
+    "later": "나중에",
+    "download": "다운로드"
+  },
   "search": {
     "title": "검색",
     "placeholder": "채팅 검색",

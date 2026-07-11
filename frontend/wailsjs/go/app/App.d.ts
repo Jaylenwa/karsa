@@ -15,6 +15,8 @@ export function AlignTrafficLights():Promise<void>;
 
 export function ChatStream(arg1:api.ChatStreamRequest):Promise<string>;
 
+export function CheckForUpdates():Promise<app.UpdateInfo>;
+
 export function ClearChat(arg1:string):Promise<Record<string, any>>;
 
 export function CompactChat(arg1:string):Promise<Record<string, any>>;
@@ -134,6 +136,8 @@ export function ListSkills():Promise<Array<api.SkillDefinition>>;
 export function ListTools():Promise<Array<api.ToolDefinition>>;
 
 export function LogoutMCPServer(arg1:string,arg2:string,arg3:string):Promise<mcp.AuthResult>;
+
+export function OpenUpdatePage(arg1:string):Promise<void>;
 
 export function PlanStart(arg1:string):Promise<Record<string, any>>;
 

@@ -14,6 +14,10 @@ export function ChatStream(arg1) {
   return window['go']['app']['App']['ChatStream'](arg1);
 }
 
+export function CheckForUpdates() {
+  return window['go']['app']['App']['CheckForUpdates']();
+}
+
 export function ClearChat(arg1) {
   return window['go']['app']['App']['ClearChat'](arg1);
 }
@@ -252,6 +256,10 @@ export function ListTools() {
 
 export function LogoutMCPServer(arg1, arg2, arg3) {
   return window['go']['app']['App']['LogoutMCPServer'](arg1, arg2, arg3);
+}
+
+export function OpenUpdatePage(arg1) {
+  return window['go']['app']['App']['OpenUpdatePage'](arg1);
 }
 
 export function PlanStart(arg1) {

@@ -8,6 +8,14 @@
   "skills": "Skills",
   "history": "History",
   "settings": "Settings",
+  "update": {
+    "badge": "Update",
+    "availableTitle": "Version v{{version}} is available",
+    "title": "A new Karsa version is available",
+    "version": "Current v{{current}}, latest v{{latest}}",
+    "later": "Later",
+    "download": "Download"
+  },
   "search": {
     "title": "Search",
     "placeholder": "Search chats",

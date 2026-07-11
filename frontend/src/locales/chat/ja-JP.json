@@ -4,6 +4,14 @@
   "skills": "スキル",
   "history": "履歴",
   "settings": "設定",
+  "update": {
+    "badge": "更新",
+    "availableTitle": "新しいバージョン v{{version}} があります",
+    "title": "Karsa の新しいバージョンがあります",
+    "version": "現在 v{{current}}、最新 v{{latest}}",
+    "later": "後で",
+    "download": "ダウンロード"
+  },
   "search": {
     "title": "検索",
     "placeholder": "チャットを検索",

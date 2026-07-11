@@ -8,6 +8,14 @@
   "skills": "技能",
   "history": "历史对话",
   "settings": "设置",
+  "update": {
+    "badge": "更新",
+    "availableTitle": "发现新版本 v{{version}}",
+    "title": "Karsa 有新版本",
+    "version": "当前版本 v{{current}}，最新版本 v{{latest}}",
+    "later": "稍后",
+    "download": "前往下载"
+  },
   "search": {
     "title": "搜索",
     "placeholder": "搜索对话",
