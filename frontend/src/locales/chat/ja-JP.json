@@ -220,6 +220,8 @@
   "rewindSkipped": "スキップ",
   "userTurnRewind": "このターン前へ",
   "userTurnRewindConfirm": "戻す",
+  "rewindComplete": "巻き戻しが完了しました",
+  "rewindFailed": "巻き戻しに失敗しました：{{error}}",
   "changeSummaryTitle": "{{count}} 個のファイルを編集",
   "changeSummarySkipped": "{{count}} 件スキップ",
   "changeSummaryUndo": "ファイル変更を戻す",

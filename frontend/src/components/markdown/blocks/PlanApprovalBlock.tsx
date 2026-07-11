@@ -122,7 +122,7 @@ export function PlanApprovalBlock({
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.25, ease: [0.4, 0, 0.2, 1] }}
       className={cn(
-        'my-2.5 overflow-hidden rounded-xl border bg-background/85 shadow-sm',
+        'my-3 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] text-card-foreground',
         status === 'approved' && 'border-emerald-500/20 bg-emerald-500/[0.025]',
         status === 'rejected' && 'border-red-500/20 bg-red-500/[0.025]',
         status === 'pending' && tone.border,
@@ -318,7 +318,7 @@ export function PlanApprovalBlock({
                       {planContent && (
                         <MarkdownRenderer
                           content={planContent}
-                          className="rounded-xl border border-border/30 bg-background px-8 py-7 shadow-sm"
+                          className="rounded-lg border border-border/30 bg-muted/[0.18] px-8 py-7"
                           components={fullScreenComponents}
                         />
                       )}

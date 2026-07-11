@@ -112,9 +112,8 @@ export function ApprovalBlock({
         }
       }}
       className={cn(
-        "my-2.5 rounded-xl border overflow-hidden shadow-sm bg-background/80",
+        "my-3 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] text-card-foreground",
         tone.border,
-        tone.bg,
         className
       )}
     >

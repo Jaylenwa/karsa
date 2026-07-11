@@ -227,6 +227,8 @@
   "rewindSkipped": "已跳过",
   "userTurnRewind": "回退到本轮前",
   "userTurnRewindConfirm": "确认回退",
+  "rewindComplete": "回退完成",
+  "rewindFailed": "回退失败：{{error}}",
   "changeSummaryTitle": "已编辑 {{count}} 个文件",
   "changeSummarySkipped": "{{count}} 个已跳过",
   "changeSummaryUndo": "回撤文件改动",

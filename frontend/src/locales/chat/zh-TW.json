@@ -220,6 +220,8 @@
   "rewindSkipped": "已略過",
   "userTurnRewind": "回退到本輪前",
   "userTurnRewindConfirm": "確認回退",
+  "rewindComplete": "回退完成",
+  "rewindFailed": "回退失敗：{{error}}",
   "changeSummaryTitle": "已編輯 {{count}} 個檔案",
   "changeSummarySkipped": "{{count}} 個已略過",
   "changeSummaryUndo": "回撤檔案改動",

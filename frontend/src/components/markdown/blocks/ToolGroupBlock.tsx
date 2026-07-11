@@ -153,14 +153,14 @@ export function ToolGroupBlock({ tools, collapsed = true, defaultOpen = false, c
                 key={`${slot.toolId}-${index}`}
                 type="button"
                 onClick={() => setPreviewImage({ src: slot.dataUrl, name: slot.name })}
-                className="h-28 w-28 shrink-0 overflow-hidden rounded-2xl border border-border bg-muted/30 shadow-sm transition-opacity hover:opacity-90"
+                className="h-28 w-28 shrink-0 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] transition-opacity hover:opacity-90"
               >
                 <img src={slot.dataUrl} alt={slot.name} className="h-full w-full object-cover" />
               </button>
             ) : (
               <div
                 key={`${slot.toolId}-${index}`}
-                className="h-28 w-28 shrink-0 animate-pulse rounded-2xl border border-border bg-muted/30 shadow-sm"
+                className="h-28 w-28 shrink-0 animate-pulse rounded-lg border border-border/45 bg-muted/[0.18]"
               />
             )
           )}

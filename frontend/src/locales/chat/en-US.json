@@ -227,6 +227,8 @@
   "rewindSkipped": "Skipped",
   "userTurnRewind": "Back to before turn",
   "userTurnRewindConfirm": "Confirm rewind",
+  "rewindComplete": "Rewind complete",
+  "rewindFailed": "Rewind failed: {{error}}",
   "changeSummaryTitle": "Edited {{count}} files",
   "changeSummarySkipped": "{{count}} skipped",
   "changeSummaryUndo": "Revert file changes",

@@ -220,6 +220,8 @@
   "rewindSkipped": "건너뜀",
   "userTurnRewind": "이 턴 이전으로",
   "userTurnRewindConfirm": "되감기 확인",
+  "rewindComplete": "되감기 완료",
+  "rewindFailed": "되감기 실패: {{error}}",
   "changeSummaryTitle": "파일 {{count}}개 편집됨",
   "changeSummarySkipped": "{{count}}개 건너뜀",
   "changeSummaryUndo": "파일 변경 되돌리기",

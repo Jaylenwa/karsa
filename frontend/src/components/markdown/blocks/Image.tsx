@@ -61,7 +61,7 @@ export function Image({ src, alt, className }: ImageProps) {
 
   if (error) {
     return (
-      <span className="my-3 inline-block rounded-lg border border-border bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
+      <span className="my-3 inline-block rounded-lg border border-border/45 bg-muted/[0.18] px-3 py-2 text-sm text-muted-foreground">
         {alt || 'image'} (failed to load: {error})
       </span>
     )
@@ -69,7 +69,7 @@ export function Image({ src, alt, className }: ImageProps) {
 
   if (!resolvedSrc) {
     return (
-      <span className="my-3 inline-block rounded-lg border border-border bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
+      <span className="my-3 inline-block rounded-lg border border-border/45 bg-muted/[0.18] px-3 py-2 text-sm text-muted-foreground">
         {alt || 'loading image…'}
       </span>
     )

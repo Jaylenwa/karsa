@@ -142,10 +142,10 @@ export function AskUserBlock({
         })
       }}
       className={cn(
-        'my-2.5 border overflow-hidden',
+        'my-3 overflow-hidden rounded-lg border text-card-foreground',
         isAnswered
-          ? 'rounded-xl shadow-sm border-emerald-500/20 bg-gradient-to-b from-emerald-500/[0.04] to-transparent'
-          : cn('rounded-xl shadow-sm bg-background/80', tone.border, tone.gradient),
+          ? 'border-emerald-500/20 bg-emerald-500/[0.04]'
+          : cn('bg-muted/[0.18]', tone.border),
         className
       )}
     >

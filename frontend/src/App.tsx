@@ -629,7 +629,7 @@ function App() {
       const result = await rewind(activeChatId, messageId, mode)
       if (result.error) {
         console.error('Rewind failed:', result.error)
-        toast.error(`Rewind failed: ${result.error}`)
+        toast.error(chatT('rewindFailed', { error: result.error }))
         return false
       }
       // Put the rewound message back in the input box FIRST,
@@ -649,14 +649,14 @@ function App() {
       if (chat?.chat?.messages) {
         setChatMessages(activeChatId, chat.chat.messages)
       }
-      toast.success('Rewind complete')
+      toast.success(chatT('rewindComplete'))
       return true
     } catch (err) {
       console.error('Rewind failed:', err)
-      toast.error(`Rewind failed: ${err instanceof Error ? err.message : String(err)}`)
+      toast.error(chatT('rewindFailed', { error: err instanceof Error ? err.message : String(err) }))
       return false
     }
-  }, [activeChatId, messages, setChatMessages, toast])
+  }, [activeChatId, chatT, messages, setChatMessages, toast])
 
   const handleDefaultInputConsumed = useCallback(() => {
     setPendingRewindInput(undefined)

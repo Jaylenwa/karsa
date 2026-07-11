@@ -21,7 +21,7 @@ export function PlanBlock({ planFilePath, content, className }: PlanBlockProps) 
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.25, ease: [0.4, 0, 0.2, 1] }}
       className={cn(
-        "my-2.5 rounded-xl border border-indigo-500/20 bg-gradient-to-b from-indigo-500/[0.06] to-transparent overflow-hidden shadow-sm",
+        "my-3 overflow-hidden rounded-lg border border-indigo-500/20 bg-indigo-500/[0.04] text-card-foreground",
         className
       )}
     >
