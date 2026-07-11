@@ -8,7 +8,7 @@ interface TableProps {
 
 export function Table({ children, className }: TableProps) {
   return (
-    <div className={cn("my-4 max-w-full min-w-0 overflow-hidden rounded-lg border border-border bg-background shadow-sm", className)}>
+    <div className={cn("not-prose my-3 max-w-full min-w-0 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] text-card-foreground", className)}>
       <div className="max-w-full overflow-x-auto">
         <table className="min-w-full border-separate border-spacing-0">
           {children}
@@ -51,7 +51,7 @@ interface TableHeaderProps {
 
 export function TableHeader({ children, className }: TableHeaderProps) {
   return (
-    <th className={cn("bg-muted/60 px-4 py-2 text-left text-sm font-semibold first:rounded-tl-lg last:rounded-tr-lg not-last:border-r not-last:border-border", className)}>
+    <th className={cn("bg-muted/35 px-4 py-2 text-left text-sm font-semibold not-last:border-r not-last:border-border/30", className)}>
       {children}
     </th>
   )
@@ -64,7 +64,7 @@ interface TableCellProps {
 
 export function TableCell({ children, className }: TableCellProps) {
   return (
-    <td className={cn("border-b border-border px-4 py-2 text-sm not-last:border-r not-last:border-border", className)}>
+    <td className={cn("border-b border-border/30 px-4 py-2 text-sm not-last:border-r not-last:border-border/30", className)}>
       {children}
     </td>
   )
