@@ -16,6 +16,7 @@ import (
 const (
 	latestReleaseURL = "https://api.github.com/repos/Jaylenwa/karsa/releases/latest"
 	releasesPageURL  = "https://github.com/Jaylenwa/karsa/releases"
+	repositoryURL    = "https://github.com/Jaylenwa/karsa"
 )
 
 var updateHTTPClient = &http.Client{Timeout: 8 * time.Second}
@@ -29,6 +30,13 @@ type UpdateInfo struct {
 	ReleaseNotes   string `json:"releaseNotes"`
 	ReleaseURL     string `json:"releaseUrl"`
 	PublishedAt    string `json:"publishedAt"`
+}
+
+// OpenRepositoryPage opens Karsa's official open-source repository.
+func (a *App) OpenRepositoryPage() {
+	if a.ctx != nil {
+		wailsRuntime.BrowserOpenURL(a.ctx, repositoryURL)
+	}
 }
 
 type githubRelease struct {

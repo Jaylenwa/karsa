@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import { cn } from '@/utils/cn'
-import { PanelLeftOpen, PanelLeftClose, PanelRightOpen, PanelRightClose, Terminal, Smartphone } from 'lucide-react'
-import { CheckForUpdates, Health, OpenUpdatePage } from '@/wailsjs/go/app/App'
+import { Github, PanelLeftOpen, PanelLeftClose, PanelRightOpen, PanelRightClose, Terminal, Smartphone } from 'lucide-react'
+import { CheckForUpdates, Health, OpenRepositoryPage, OpenUpdatePage } from '@/wailsjs/go/app/App'
 import type { app as appModels } from '@/wailsjs/go/models'
 import { useSkills } from '@/contexts/DataContext'
 import { useChat } from './hooks/useChat'
@@ -1004,6 +1004,15 @@ data-collapsed={sidebarCollapsed || undefined}>
                   aria-label="Channels"
                 >
                   <Smartphone className='h-4 w-4' />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void OpenRepositoryPage()}
+                  className='inline-flex h-7 w-7 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-muted hover:text-foreground'
+                  aria-label="GitHub"
+                  title="GitHub"
+                >
+                  <Github className='h-4 w-4' />
                 </button>
                 {isProjectSession && (
                   <button

@@ -137,6 +137,8 @@ export function ListTools():Promise<Array<api.ToolDefinition>>;
 
 export function LogoutMCPServer(arg1:string,arg2:string,arg3:string):Promise<mcp.AuthResult>;
 
+export function OpenRepositoryPage():Promise<void>;
+
 export function OpenUpdatePage(arg1:string):Promise<void>;
 
 export function PlanStart(arg1:string):Promise<Record<string, any>>;

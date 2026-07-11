@@ -35,7 +35,7 @@ case "$ARCH" in
 esac
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APP_VERSION="${KARSA_VERSION:-${GITHUB_REF_NAME:-0.0.1}}"
+APP_VERSION="${KARSA_VERSION:-0.0.1}"
 APP_VERSION="${APP_VERSION#v}"
 VERSION_LDFLAGS="-X github.com/jaylen/karsa/internal/app.version=$APP_VERSION"
 BIN_DIR="$REPO_ROOT/build/bin"

@@ -1677,7 +1677,6 @@ export namespace app {
 	}
 
 }
-
 export namespace automation {
 	
 	export class RunRequest {

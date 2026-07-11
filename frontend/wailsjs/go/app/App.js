@@ -258,6 +258,10 @@ export function LogoutMCPServer(arg1, arg2, arg3) {
   return window['go']['app']['App']['LogoutMCPServer'](arg1, arg2, arg3);
 }
 
+export function OpenRepositoryPage() {
+  return window['go']['app']['App']['OpenRepositoryPage']();
+}
+
 export function OpenUpdatePage(arg1) {
   return window['go']['app']['App']['OpenUpdatePage'](arg1);
 }
