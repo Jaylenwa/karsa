@@ -1274,6 +1274,7 @@ export function MessageList({ messages, compactMarker, isLoading, copiedId, onCo
                 onReorderQueuedMessage={onReorderQueuedMessage}
                 onGuideQueuedMessage={onGuideQueuedMessage}
                 imMode={dockedInputOnly}
+                welcomeLayout
               />
             </div>
           </div>

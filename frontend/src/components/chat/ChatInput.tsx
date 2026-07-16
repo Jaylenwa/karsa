@@ -452,6 +452,7 @@ interface ChatInputProps {
   onReorderQueuedMessage?: (draggedId: string, targetId: string, placement: 'before' | 'after') => void
   onGuideQueuedMessage?: (id: string) => void
   imMode?: boolean
+  welcomeLayout?: boolean
 }
 
 // IM/phone-control chats run unattended, so they must never use the popup-prone
@@ -548,7 +549,7 @@ function PastedTextAttachmentCard({
   )
 }
 
-export function ChatInput({ onSend, onStop, disabled, isLoading, chatId, pendingModel, onPendingModelChange, onNavigateToSettings, onPermissionProfileChange, planModeActive, onPlanStart, onPlanSubmit, onClearChat, projectName, projects = [], pendingProjectId, onSwitchPendingProject, onClearPendingProject, onCreatePendingProject, showProjectSelector = false, pendingFileAttachment, onPendingFileAttachmentConsumed, defaultInput, onDefaultInputConsumed, queuedMessages = [], todos = [], onRemoveQueuedMessage, onReorderQueuedMessage, onGuideQueuedMessage, imMode = false }: ChatInputProps) {
+export function ChatInput({ onSend, onStop, disabled, isLoading, chatId, pendingModel, onPendingModelChange, onNavigateToSettings, onPermissionProfileChange, planModeActive, onPlanStart, onPlanSubmit, onClearChat, projectName, projects = [], pendingProjectId, onSwitchPendingProject, onClearPendingProject, onCreatePendingProject, showProjectSelector = false, pendingFileAttachment, onPendingFileAttachmentConsumed, defaultInput, onDefaultInputConsumed, queuedMessages = [], todos = [], onRemoveQueuedMessage, onReorderQueuedMessage, onGuideQueuedMessage, imMode = false, welcomeLayout = false }: ChatInputProps) {
   const { t, i18n } = useTranslation('chat')
   const toast = useToast()
   const { skills } = useSkills()
@@ -2059,7 +2060,13 @@ export function ChatInput({ onSend, onStop, disabled, isLoading, chatId, pending
                   ))}
                 </div>
               )}
-              <div ref={containerRef} className='min-w-0 px-4 py-[14px] flex items-center gap-2 flex-wrap'>
+              <div
+                ref={containerRef}
+                className={cn(
+                  'min-w-0 px-4 py-[14px] flex items-center gap-2 flex-wrap',
+                  welcomeLayout && 'min-h-[76px] items-start',
+                )}
+              >
                 <div className='relative min-h-[22px] w-full'>
                   <div
                     ref={inputRef}
