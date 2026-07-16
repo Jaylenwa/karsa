@@ -517,7 +517,7 @@ export function ToolBlock({
 
       {hasInlineDetails && (
         <AnimatedCollapse open={isOpen} innerClassName="pt-1.5">
-          <div className={cn(
+          <div dir="ltr" className={cn(
             "overflow-hidden rounded-lg border px-4 pb-3 pt-3",
             isError
               ? "border-destructive/20 bg-destructive/[0.035]"

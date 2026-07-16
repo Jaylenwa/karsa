@@ -562,6 +562,7 @@ export function TerminalPanel({ visible, cwd, projectName, onCollapse }: Termina
           {terminals.map((terminal) => (
             <div
               key={terminal.id}
+              dir="ltr"
               ref={(node) => {
                 containerRefs.current[terminal.id] = node
               }}

@@ -1,0 +1,20 @@
+{
+  "installed": "Yüklü",
+  "shared": "Paylaşılan",
+  "createSkill": "Yetenek Oluştur",
+  "discoverTitle": "Yetenekleri Keşfet",
+  "discoverSubtitle": "Karsa'yı daha akıllı hâle getirecek güçlü yetenekleri keşfedin",
+  "searchPlaceholder": "Yetenek ara...",
+  "skillCount": "{{count}} yetenek",
+  "sectionInstalled": "Yüklü Yetenekler",
+  "sectionShared": "Paylaşılan Yetenekler",
+  "sectionBuiltIn": "Yerleşik Yetenekler",
+  "emptyTitle": "Henüz yetenek yok",
+  "emptySubtitle": "Başka anahtar sözcükler aramayı veya yeni bir yetenek yüklemeyi deneyin",
+  "uninstall": "Kaldır",
+  "install": "Yükle",
+  "enableSkill": "Yeteneği etkinleştir",
+  "disableSkill": "Yeteneği devre dışı bırak",
+  "enabled": "Etkin",
+  "disabled": "Devre dışı"
+}

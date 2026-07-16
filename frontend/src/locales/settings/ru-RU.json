@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "Общие",
+    "description": "Настройте базовые параметры приложения"
+  },
+  "menu": {
+    "general": "Общие",
+    "models": "Модели",
+    "mcp": "MCP",
+    "personalization": "Персонализация",
+    "connectPhone": "Подключить телефон",
+    "archive": "Архив"
+  },
+  "connectPhone": {
+    "title": "Подключить телефон",
+    "description": "Управляйте karsa с телефона через Lark.",
+    "feishu": {
+      "title": "Приложение Lark",
+      "description": "Учётные данные из вашего собственного приложения Lark (с разрешениями bot + im:message для постоянного подключения)."
+    },
+    "wechat": {
+      "title": "Бот WeChat",
+      "description": "Войдите, отсканировав QR-код через Tencent iLink, чтобы получить долгоживущий токен бота (хранится в зашифрованном виде на этом устройстве).",
+      "enabledLabel": "Включить WeChat",
+      "enabledDescription": "Подключиться к WeChat и принимать сообщения от сопряжённых пользователей.",
+      "pairingDescription": "Создайте одноразовый код сопряжения, затем отправьте его боту в WeChat, чтобы добавить себя в список разрешённых.",
+      "qr": {
+        "generate": "Сгенерировать QR-код",
+        "generating": "Генерация…",
+        "scan": "Отсканируйте QR-код в WeChat и подтвердите вход.",
+        "waiting": "Ожидание подтверждения сканирования…",
+        "expired": "QR-код истёк — пожалуйста, сгенерируйте заново.",
+        "regenerate": "Сгенерировать заново"
+      },
+      "bound": "Привязано",
+      "unbind": {
+        "button": "Отвязать WeChat",
+        "title": "Отвязать WeChat",
+        "description": "Отвязать канал WeChat? Это удалит сохранённый токен бота и разорвёт подключение."
+      },
+      "toast": {
+        "bound": "WeChat привязан",
+        "loginFailed": "Ошибка входа по QR-коду"
+      }
+    },
+    "telegram": {
+      "title": "Бот Telegram",
+      "description": "Вставьте Bot Token от @BotFather; karsa получает сообщения через long polling Telegram Bot API.",
+      "enabledLabel": "Включить Telegram",
+      "enabledDescription": "Подключиться к Telegram и принимать сообщения от сопряжённых пользователей.",
+      "pairingDescription": "Создайте одноразовый код сопряжения, затем отправьте его боту в Telegram, чтобы добавить себя в список разрешённых.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Введите Bot Token",
+        "placeholderSet": "Уже задано — оставьте пустым, чтобы сохранить",
+        "help": "Создайте бота через @BotFather в Telegram и вставьте его токен сюда."
+      },
+      "unbind": {
+        "button": "Отвязать Telegram",
+        "title": "Отвязать Telegram",
+        "description": "Отвязать канал Telegram? Это удалит сохранённый Bot Token и разорвёт подключение."
+      }
+    },
+    "enabled": {
+      "label": "Включить Lark",
+      "description": "Подключиться к Lark и принимать сообщения от сопряжённых пользователей."
+    },
+    "appId": {
+      "label": "App ID"
+    },
+    "appSecret": {
+      "label": "App Secret",
+      "placeholder": "Секрет приложения",
+      "placeholderSet": "Уже задано — оставьте пустым, чтобы сохранить"
+    },
+    "save": "Сохранить и подключить",
+    "saving": "Сохранение…",
+    "status": {
+      "idle": "Не подключено",
+      "connecting": "Подключение…",
+      "connected": "Подключено",
+      "reconnecting": "Переподключение…",
+      "disconnected": "Отключено",
+      "error": "Ошибка"
+    },
+    "pairing": {
+      "title": "Код сопряжения",
+      "description": "Создайте одноразовый код, затем отправьте его боту в Lark, чтобы добавить себя в список разрешённых.",
+      "generate": "Сгенерировать код",
+      "generating": "Генерация…",
+      "hint": "Действителен 5 минут, одноразовый.",
+      "copy": "Копировать",
+      "copied": "Скопировано"
+    },
+    "allowlist": {
+      "title": "Сопряжённые пользователи",
+      "description": "Пользователи, которым разрешено управлять karsa. Добавляются через код сопряжения; отзыв — здесь.",
+      "empty": "Сопряжённых пользователей пока нет. Сгенерируйте код сопряжения, чтобы добавить.",
+      "refresh": "Обновить",
+      "revoke": "Отозвать"
+    },
+    "unbind": {
+      "button": "Отвязать Lark",
+      "title": "Отвязать Lark",
+      "description": "Отвязать канал Lark? Это удалит сохранённые App ID и секрет и разорвёт подключение."
+    },
+    "toast": {
+      "saved": "Сохранено",
+      "saveFailed": "Не удалось сохранить",
+      "codeFailed": "Не удалось сгенерировать код",
+      "revoked": "Отозвано",
+      "revokeFailed": "Не удалось отозвать",
+      "unbound": "Отвязано",
+      "unbindFailed": "Не удалось отвязать"
+    }
+  },
+  "channels": {
+    "title": "Каналы",
+    "subtitle": "Подключите чат-платформу, чтобы управлять karsa с телефона.",
+    "back": "Назад",
+    "configure": "Настроить",
+    "bind": "Привязать",
+    "comingSoon": "Скоро",
+    "status": {
+      "none": "Не подключено",
+      "unpaired": "Требуется сопряжение",
+      "ready": "Готов",
+      "connecting": "Подключение…",
+      "error": "Ошибка"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "Архив чатов",
+    "description": "Просмотр архивных чатов. Архивирование не удаляет содержимое, и чаты можно восстановить в любой момент.",
+    "deleteAll": "Удалить все",
+    "unarchive": "Разархивировать",
+    "delete": "Удалить",
+    "chat": "Чат",
+    "project": "Проект",
+    "untitled": "Без названия",
+    "emptyTitle": "Нет архивных чатов",
+    "emptyDescription": "Чаты, которые вы архивируете из меню сессии, появятся здесь.",
+    "deleteTitle": "Удалить архивный чат",
+    "deleteDescription": "Безвозвратно удалить «{{title}}»? Это действие нельзя отменить.",
+    "deleteConfirm": "Удалить",
+    "deleteAllTitle": "Удалить все архивные чаты",
+    "deleteAllDescription": "Безвозвратно удалить {{count}} архивных чатов? Это действие нельзя отменить.",
+    "deleteAllConfirm": "Удалить все"
+  },
+  "common": {
+    "return": "Вернуться в чат",
+    "saved": "Настройки сохранены",
+    "saveFailed": "Не удалось сохранить настройки",
+    "networkError": "Сетевая ошибка"
+  },
+  "language": {
+    "label": "Язык",
+    "description": "Язык интерфейса",
+    "autoDetect": "Автоопределение"
+  },
+  "permissionProfile": {
+    "label": "Профиль разрешений",
+    "description": "Выберите профиль доступа для вызовов инструментов",
+    "tooltip": "Разрешения по умолчанию: встроенные файловые инструменты могут создавать, редактировать и удалять файлы в рабочей области; команды оболочки могут выполнять операции только для чтения, тогда как изменения файлов в оболочке и граничные случаи требуют подтверждения. Авто-проверка: те же правила, но обычные запросы на подтверждение сначала проверяются моделью. Полный доступ: снимает системные ограничения, при этом явные правила запрета продолжают действовать.",
+    "default": "Разрешения по умолчанию",
+    "autoReview": "Авто-проверка",
+    "fullAccess": "Полный доступ"
+  },
+  "memory": {
+    "title": "Память",
+    "description": "Настройте, как Karsa собирает, хранит и интегрирует воспоминания.",
+    "autoExtract": {
+      "label": "Автоматическое извлечение памяти",
+      "description": "После каждого ответа вызывается модель, чтобы решить, сохранять ли долгосрочные воспоминания. По умолчанию выключено для экономии токенов.",
+      "tooltip": "Когда выключено, Karsa пропускает дополнительный фоновый вызов извлечения. Во время разговора модель всё ещё может следовать правилам долгосрочной памяти и сохранять важную информацию через инструменты памяти."
+    },
+    "reset": {
+      "label": "Сбросить память",
+      "description": "Удалить все воспоминания Karsa, включая глобальные и проектные.",
+      "button": "Сбросить",
+      "resetting": "Сброс…",
+      "confirmTitle": "Сбросить всю память",
+      "confirmDescription": "Удалить все глобальные и проектные воспоминания? Это действие нельзя отменить.",
+      "confirmButton": "Сбросить",
+      "success": "Память сброшена",
+      "failed": "Не удалось сбросить память"
+    }
+  },
+  "outputTokens": {
+    "label": "Бюджет вывода",
+    "description": "Контролирует максимальное количество токенов на запрос. Авто увеличивает бюджет для генерации больших файлов и ограничивает лимитом модели.",
+    "auto": "Авто",
+    "fixed": "Фиксированный",
+    "modelMax": "Максимум модели",
+    "capPlaceholder": "необязательный лимит"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "Фоновые сводки изображений",
+      "description": "Если включено, Karsa summarizes новые вложения-изображения в фоновом режиме, чтобы модели без поддержки изображений могли использовать контекст изображения позже. По умолчанию выключено."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Игнорирование журнала рабочей области",
+      "description": "По одному шаблону на строку. Эти пути пропускаются при создании контрольных точек отката рабочей области.",
+      "save": "Сохранить"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "Подключите внешние инструменты и источники данных.",
+    "servers": {
+      "title": "Серверы"
+    },
+    "importJson": "Импорт JSON",
+    "addServer": "Добавить сервер",
+    "refresh": "Обновить",
+    "toolCount": "{{count}} инструмент(ов)",
+    "empty": {
+      "title": "Серверов MCP пока нет",
+      "description": "Добавьте сервер или импортируйте скопированный фрагмент mcpServers JSON, чтобы начать."
+    },
+    "actions": {
+      "authenticate": "Аутентификация",
+      "connect": "Подключить",
+      "disconnect": "Отключить",
+      "settings": "Настройки"
+    },
+    "status": {
+      "disabled": "Отключено",
+      "connected": "Подключено",
+      "connecting": "Подключение",
+      "authRequired": "Требуется аутентификация",
+      "error": "Ошибка",
+      "notConnected": "Не подключено"
+    },
+    "exposure": {
+      "deferred": "отложенный",
+      "immediate": "немедленный",
+      "disabled": "отключён"
+    },
+    "capabilities": {
+      "summary": "{{tools}} инструментов · {{resources}} ресурсов · {{prompts}} промптов",
+      "compactCounts": "{{tools}} инструментов · {{resources}} ресурсов · {{prompts}} промптов",
+      "search": "Поиск возможностей",
+      "refresh": "Обновить возможности",
+      "loadFailed": "Не удалось загрузить возможности MCP",
+      "tabs": {
+        "tools": "Инструменты",
+        "resources": "Ресурсы",
+        "prompts": "Промпты"
+      },
+      "noSelectionTitle": "Выберите сервер MCP",
+      "noSelectionDescription": "Выберите сервер слева, чтобы просмотреть его инструменты, ресурсы и шаблоны промптов.",
+      "disabledTitle": "Сервер отключён",
+      "disabledDescription": "Включите этот сервер перед загрузкой его возможностей.",
+      "hiddenTitle": "Возможности отключены",
+      "hiddenDescription": "У этого сервера отключён доступ, поэтому возможности не загружаются.",
+      "authTitle": "Требуется аутентификация",
+      "authDescription": "Аутентифицируйтесь перед чтением инструментов, ресурсов и промптов с этого сервера.",
+      "loadingTitle": "Загрузка возможностей",
+      "loadingDescription": "Чтение инструментов, ресурсов и промптов с сервера MCP.",
+      "errorTitle": "Не удалось загрузить возможности",
+      "emptyToolsTitle": "Нет инструментов",
+      "emptyToolsDescription": "Этот сервер сейчас не предоставляет инструменты.",
+      "emptyResourcesTitle": "Нет ресурсов",
+      "emptyResourcesDescription": "Этот сервер сейчас не предоставляет ресурсы.",
+      "emptyPromptsTitle": "Нет промптов",
+      "emptyPromptsDescription": "Этот сервер сейчас не предоставляет шаблоны промптов.",
+      "emptySearch": "Нет возможностей, соответствующих текущему поиску."
+    },
+    "fields": {
+      "name": "Имя",
+      "transport": "Транспорт",
+      "command": "Команда",
+      "args": "Аргументы",
+      "cwd": "Рабочая директория",
+      "url": "URL",
+      "timeoutMs": "Таймаут (мс)",
+      "exposure": "Доступность",
+      "headers": "Заголовки",
+      "env": "Переменные окружения",
+      "envHeaders": "Заголовки окружения",
+      "readOnlyTools": "Инструменты только для чтения",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "URL перенаправления",
+      "authUrl": "URL авторизации",
+      "tokenUrl": "URL токена"
+    },
+    "placeholders": {
+      "clientId": "необязательно при поддержке DCR",
+      "clientSecret": "оставьте пустым для публичного клиента",
+      "redirectUrl": "автоматический callback на localhost",
+      "discoveryOverride": "необязательное переопределение discovery"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Используйте браузерную аутентификацию PKCE для защищённых удалённых серверов MCP."
+    },
+    "editor": {
+      "addTitle": "Добавить сервер MCP",
+      "editTitle": "Изменить {{name}}",
+      "serverFallback": "сервер",
+      "description": "Настройте транспорт и доступность для отдельного сервера MCP.",
+      "enabled": "Включено",
+      "trustReadOnlyHint": "Доверять readOnlyHint",
+      "delete": "Удалить",
+      "logout": "Выйти",
+      "cancel": "Отмена",
+      "saving": "Сохранение…",
+      "saveServer": "Сохранить сервер"
+    },
+    "import": {
+      "title": "Импорт MCP JSON",
+      "description": "Вставьте скопированный объект mcpServers. Комментарии JSONC и завершающие запятые допускаются.",
+      "ready": "Готово к импорту {{count}} сервер(ов): {{names}}",
+      "previewEmpty": "Вставьте объект JSON для предпросмотра импортируемых серверов.",
+      "exampleComment": "// Пример:",
+      "clear": "Очистить",
+      "trustHint": "Сохраняйте JSON только из доверенных источников. Сохранение не запускает команды stdio, если вы не выберете «Сохранить и подключить».",
+      "cancel": "Отмена",
+      "save": "Сохранить",
+      "saveAndConnect": "Сохранить и подключить",
+      "errors": {
+        "invalidJson": "Неверный MCP JSON",
+        "pasteFirst": "Сначала вставьте объект mcpServers JSON.",
+        "importFailed": "Не удалось импортировать MCP JSON",
+        "nameRequired": "Каждому импортируемому серверу MCP требуется имя.",
+        "saveServerFailed": "Не удалось сохранить сервер MCP {{name}}",
+        "connectServerFailed": "Не удалось подключить сервер MCP {{name}}",
+        "configObject": "Конфигурация MCP должна быть объектом JSON.",
+        "missingServers": "Не удалось найти mcpServers. Вставьте JSON вида { \"mcpServers\": { \"name\": { ... } } }.",
+        "serverObject": "Сервер {{name}} должен быть объектом JSON.",
+        "emptyServers": "mcpServers пуст.",
+        "stdioNeedsCommand": "Сервер {{name}} использует stdio и требует команду.",
+        "remoteNeedsUrl": "Сервер {{name}} использует {{type}} и требует url."
+      }
+    },
+    "validation": {
+      "nameRequired": "Имя сервера обязательно"
+    },
+    "toast": {
+      "loadFailed": "Не удалось загрузить серверы MCP",
+      "saveFailed": "Не удалось сохранить сервер MCP",
+      "saved": "Сервер MCP сохранён",
+      "deleteFailed": "Не удалось удалить сервер MCP",
+      "deleted": "Сервер MCP удалён",
+      "connectFailed": "Не удалось подключить сервер MCP",
+      "disconnectFailed": "Не удалось отключить сервер MCP",
+      "updateFailed": "Не удалось обновить сервер MCP",
+      "enabledConnectFailed": "Сервер MCP включён, но подключение не удалось",
+      "disabledDisconnectFailed": "Сервер MCP отключён, но разрыв подключения не удался",
+      "authenticated": "Сервер MCP аутентифицирован",
+      "oauthStarted": "Авторизация OAuth запущена",
+      "authStartFailed": "Не удалось запустить аутентификацию MCP",
+      "loggedOut": "Выход с сервера MCP выполнен",
+      "logoutFailed": "Не удалось выйти с сервера MCP",
+      "importConnectFailed": "Сохранено {{count}} сервер(ов) MCP, но подключение не удалось: {{error}}",
+      "importedAndConnected": "Сохранено и подключено {{count}} сервер(ов) MCP",
+      "imported": "Импортировано {{count}} сервер(ов) MCP"
+    }
+  },
+  "models": {
+    "title": "Провайдеры",
+    "addCustom": "Добавить пользовательский",
+    "addProvider": "Добавить провайдера",
+    "addModel": "Добавить модель",
+    "refresh": "Обновить",
+    "refreshHint": "Когда выходят новые модели, нажмите «Обновить» справа, чтобы синхронизировать их с Karsa.",
+    "searchProviders": "Поиск провайдеров",
+    "searchModels": "Поиск моделей",
+    "modelCount_one": "{{count}} модель",
+    "modelCount_other": "{{count}} моделей",
+    "modelStats": "{{usable}} / {{total}} доступно",
+    "modelsTitle": "Модели {{provider}}",
+    "default": "По умолчанию",
+    "use": "Установить по умолчанию",
+    "defaultModel": {
+      "label": "Модель по умолчанию",
+      "empty": "Модель по умолчанию не выбрана"
+    },
+    "sections": {
+      "custom": "Пользовательские",
+      "configured": "Настроенные",
+      "environment": "Окружение",
+      "available": "Доступные"
+    },
+    "empty": {
+      "noProvidersFound": "Провайдеры не найдены",
+      "noProvidersLoaded": "Провайдеры не загружены",
+      "noModels": "В этом провайдере пока нет моделей",
+      "noModelsFound": "Модели не найдены"
+    },
+    "badges": {
+      "custom": "пользовательский"
+    },
+    "capabilities": {
+      "tools": "инструменты",
+      "reasoning": "рассуждение",
+      "vision": "зрение",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} контекст",
+      "output": "{{value}} вывод"
+    },
+    "toast": {
+      "providerConnected": "Провайдер подключён",
+      "providerAuthFailed": "Не удалось сохранить аутентификацию провайдера",
+      "providerDisconnected": "Конфигурация провайдера удалена",
+      "providerDisconnectFailed": "Не удалось удалить конфигурацию провайдера",
+      "catalogRefreshed": "Каталог обновлён",
+      "catalogRefreshFailed": "Не удалось обновить каталог",
+      "defaultModelUpdated": "Модель по умолчанию обновлена",
+      "defaultModelFailed": "Не удалось переключить модель",
+      "customModelSaved": "Пользовательская модель сохранена",
+      "customModelSaveFailed": "Не удалось сохранить пользовательскую модель",
+      "customProviderSaved": "Пользовательский провайдер сохранён",
+      "customProviderSaveFailed": "Не удалось сохранить пользовательского провайдера",
+      "customProviderDeleted": "Пользовательский провайдер удалён",
+      "customProviderDeleteFailed": "Не удалось удалить пользовательского провайдера",
+      "customModelDeleted": "Пользовательская модель удалена",
+      "customModelDeleteFailed": "Не удалось удалить пользовательскую модель"
+    },
+    "delete": {
+      "title": "Удалить пользовательскую модель",
+      "description": "Удалить {{provider}}/{{model}}? Это удалит только вашу запись пользовательской модели.",
+      "confirm": "Удалить"
+    },
+    "deleteProvider": {
+      "title": "Удалить пользовательского провайдера",
+      "description": "Удалить {{provider}}? Его {{count}} пользовательских моделей также будут удалены.",
+      "confirm": "Удалить провайдера"
+    },
+    "customDialog": {
+      "addTitle": "Добавить пользовательскую модель",
+      "editTitle": "Изменить пользовательскую модель",
+      "description": "Добавить к {{provider}}",
+      "providerId": "ID провайдера",
+      "providerName": "Имя провайдера",
+      "providerNamePlaceholder": "Пользовательский",
+      "endpointUrl": "URL эндпоинта",
+      "endpointUrlHint": "Базовый URL для запросов к модели. Karsa добавляет путь протокола, показанный в предпросмотре.",
+      "modelId": "ID модели",
+      "displayName": "Отображаемое имя",
+      "displayNamePlaceholder": "Моя пользовательская модель",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "Введите API key",
+      "apiKeyHint": "Каждая пользовательская модель хранит свой собственный секрет. Можно использовать переменную окружения вместо него.",
+      "envVar": "Переменная окружения",
+      "envVarHint": "Переменная окружения, считываемая во время выполнения, например CUSTOM_API_KEY.",
+      "contextTokens": "Токены контекста",
+      "outputTokens": "Токены вывода",
+      "cancel": "Отмена",
+      "saving": "Сохранение…",
+      "saveChanges": "Сохранить изменения",
+      "saveModel": "Сохранить модель",
+      "requestPreviewLabel": "Предпросмотр URL запроса",
+      "openaiOptions": {
+        "title": "Параметры OpenAI",
+        "description": "Параметры преобразуются по протоколу: Responses использует reasoning/text; совместимый Chat Completions использует reasoning_effort/verbosity.",
+        "reasoningEffort": "Усилие рассуждения",
+        "reasoningEffortHint": "Контролирует reasoning.effort / reasoning_effort. При выборе «По умолчанию» отправляется Medium.",
+        "reasoningSummary": "Сводка рассуждения",
+        "reasoningSummaryHint": "Контролирует reasoning.summary для Responses API. При выборе «По умолчанию» отправляется Auto.",
+        "textVerbosity": "Подробность текста",
+        "textVerbosityHint": "Контролирует text.verbosity / verbosity. При выборе «По умолчанию» отправляется Medium.",
+        "values": {
+          "default": "По умолчанию",
+          "none": "Нет",
+          "minimal": "Минимальный",
+          "low": "Низкий",
+          "medium": "Средний",
+          "high": "Высокий",
+          "xhigh": "Очень высокий",
+          "auto": "Авто",
+          "detailed": "Подробный"
+        }
+      },
+      "anthropicOptions": {
+        "title": "Параметры Claude",
+        "description": "Параметры преобразуются в настройки thinking и output_config API Anthropic Messages. Новые модели Claude обычно используют Adaptive плюс Effort; старые модели с thinking могут использовать Enabled плюс бюджет.",
+        "thinkingType": "Режим размышления",
+        "thinkingTypeHint": "Контролирует thinking.type. Если оставить по умолчанию и включить рассуждение, Karsa использует Adaptive.",
+        "thinkingDisplay": "Отображение размышления",
+        "thinkingDisplayHint": "Контролирует отображение для адаптивного размышления. Summarized запрашивает видимые сводные описания рассуждений.",
+        "effort": "Усилие вывода",
+        "effortHint": "Контролирует output_config.effort. Если оставить по умолчанию и включить рассуждение, Karsa использует High для Claude.",
+        "thinkingBudgetTokens": "Бюджет размышления",
+        "thinkingBudgetTokensHint": "Контролирует budget_tokens для включённого размышления. Минимальное рекомендуемое значение — 1024.",
+        "values": {
+          "default": "По умолчанию",
+          "adaptive": "Адаптивный",
+          "enabled": "Включён",
+          "disabled": "Отключён",
+          "summarized": "Сводный",
+          "omitted": "Опущен",
+          "low": "Низкий",
+          "medium": "Средний",
+          "high": "Высокий",
+          "xhigh": "Очень высокий",
+          "max": "Максимум"
+        }
+      },
+      "validation": {
+        "requiredFields": "Заполните все обязательные поля, отмеченные *, и предоставьте API key или переменную окружения.",
+        "noProvider": "Сначала выберите пользовательского провайдера."
+      },
+      "footerHint": "Пользовательские модели используют только структурированные параметры протокола. Karsa преобразует их в специфичное для провайдера тело запроса во время выполнения.",
+      "providerAdapter": "Адаптер протокола",
+      "providerAdapterHint": "Выберите точный протокол запроса, который Karsa должен использовать.",
+      "toggle": {
+        "on": "Вкл",
+        "off": "Выкл"
+      },
+      "googleOptions": {
+        "title": "Параметры Google",
+        "description": "Параметры преобразуются в настройки generationConfig Google.",
+        "thinkingLevel": "Уровень размышления",
+        "thinkingLevelHint": "Контролирует generationConfig.thinkingConfig.thinkingLevel.",
+        "includeThoughts": "Включить мысли",
+        "includeThoughtsHint": "Контролирует generationConfig.thinkingConfig.includeThoughts.",
+        "values": {
+          "default": "По умолчанию",
+          "low": "Низкий",
+          "medium": "Средний",
+          "high": "Высокий"
+        }
+      },
+      "openrouterOptions": {
+        "title": "Параметры OpenRouter",
+        "description": "Параметры преобразуются в настройки reasoning OpenRouter.",
+        "reasoningEffort": "Усилие рассуждения",
+        "reasoningEffortHint": "Контролирует reasoning.effort.",
+        "values": {
+          "default": "По умолчанию",
+          "low": "Низкий",
+          "medium": "Средний",
+          "high": "Высокий"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "Пользовательский провайдер",
+      "summary": "Секреты настраиваются для каждой модели, {{usable}} / {{total}} доступно"
+    },
+    "customProviderDialog": {
+      "title": "Добавить пользовательского провайдера",
+      "description": "Здесь сохраняются только ID и имя провайдера. Настройка модели — следующий шаг.",
+      "providerId": "ID провайдера",
+      "providerName": "Имя провайдера",
+      "providerNamePlaceholder": "Мой провайдер",
+      "save": "Сохранить провайдера",
+      "validation": {
+        "requiredFields": "Заполните ID и имя провайдера."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "Поддержка параметров пользовательского провайдера",
+      "oauthLater": "OAuth позже",
+      "usingEnv": "Используется переменная окружения",
+      "usingEnvName": "Используется {{env}}",
+      "connected": "Подключено",
+      "missingKey": "Отсутствует ключ",
+      "loadingSavedKey": "Загрузка сохранённого ключа…",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key или используйте {{env}}",
+      "showKey": "Показать ключ",
+      "hideKey": "Скрыть ключ",
+      "change": "Изменить",
+      "save": "Сохранить",
+      "disconnect": "Отключить",
+      "disconnectTitle": "Удалить конфигурацию провайдера",
+      "disconnectDescription": "Удалить локально сохранённый API key для {{provider}}? Это не удалит провайдера и его модели. Если соответствующая переменная окружения всё ещё существует, провайдер останется доступным.",
+      "disconnectConfirm": "Удалить"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (совместимый с OpenAI)",
+        "hint": "Для сторонних шлюзов, совместимых с OpenAI. Запросы к <baseURL>/chat/completions с messages, max_tokens, reasoning_effort и verbosity."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Для API Claude / Anthropic Messages. Запросы к <baseURL>/messages с messages, max_tokens, thinking и output_config."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "Для официального API OpenAI Responses. Запросы к <baseURL>/responses с input, max_output_tokens, reasoning и text."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Для Google Generative AI. Запросы к <baseURL>/models/{model}:streamGenerateContent с contents и generationConfig.thinkingConfig."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "Для OpenRouter. Запросы к <baseURL>/chat/completions с messages, max_tokens и reasoning."
+      }
+    }
+  },
+  "personalization": {
+    "title": "Персонализация",
+    "description": "Управляйте настройками персонализации Karsa и контекстом, который он использует в вашей работе."
+  },
+  "instructions": {
+    "title": "Пользовательские инструкции",
+    "description": "Дайте Karsa дополнительные инструкции и контекст для каждого чата и проекта.",
+    "loading": "Загрузка инструкций…",
+    "save": "Сохранить",
+    "saving": "Сохранение…",
+    "saved": "Пользовательские инструкции сохранены",
+    "pathTooltip": "Показать путь к файлу инструкций",
+    "loadFailed": "Не удалось загрузить пользовательские инструкции",
+    "saveFailed": "Не удалось сохранить пользовательские инструкции"
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "عام",
+    "description": "تكوين إعدادات التطبيق الأساسية"
+  },
+  "menu": {
+    "general": "عام",
+    "models": "النماذج",
+    "mcp": "MCP",
+    "personalization": "التخصيص",
+    "connectPhone": "ربط الهاتف",
+    "archive": "الأرشيف"
+  },
+  "connectPhone": {
+    "title": "ربط الهاتف",
+    "description": "تحكّم في karsa من هاتفك عبر Lark.",
+    "feishu": {
+      "title": "تطبيق Lark",
+      "description": "بيانات الاعتماد من تطبيق Lark الذي أنشأته بنفسك (مع صلاحيات bot و im:message للاتصال الطويل)."
+    },
+    "wechat": {
+      "title": "روبوت WeChat",
+      "description": "سجّل الدخول بمسح رمز QR عبر Tencent iLink للحصول على رمز روبوت دائم (يُخزَّن مشفّراً على هذا الجهاز).",
+      "enabledLabel": "تفعيل WeChat",
+      "enabledDescription": "الاتصال بـ WeChat وقبول الرسائل من المستخدمين المُقترنين.",
+      "pairingDescription": "أنشئ رمز اقتران لمرة واحدة، ثم أرسله في رسالة مباشرة إلى الروبوت على WeChat لإضافة نفسك إلى قائمة السماح.",
+      "qr": {
+        "generate": "إنشاء رمز QR",
+        "generating": "جارٍ الإنشاء…",
+        "scan": "امسح رمز QR عبر WeChat وأكّد تسجيل الدخول.",
+        "waiting": "في انتظار تأكيد المسح…",
+        "expired": "انتهت صلاحية رمز QR — يرجى إعادة الإنشاء.",
+        "regenerate": "إعادة الإنشاء"
+      },
+      "bound": "مربوط",
+      "unbind": {
+        "button": "إلغاء ربط WeChat",
+        "title": "إلغاء ربط WeChat",
+        "description": "هل تريد إلغاء ربط قناة WeChat؟ سيؤدي ذلك إلى مسح رمز الروبوت المخزَّن وقطع الاتصال."
+      },
+      "toast": {
+        "bound": "تم ربط WeChat",
+        "loginFailed": "فشل تسجيل الدخول عبر QR"
+      }
+    },
+    "telegram": {
+      "title": "روبوت Telegram",
+      "description": "الصق Bot Token من @BotFather؛ يستقبل karsa الرسائل عبر Telegram Bot API بالاقتراع الطويل.",
+      "enabledLabel": "تفعيل Telegram",
+      "enabledDescription": "الاتصال بـ Telegram وقبول الرسائل من المستخدمين المُقترنين.",
+      "pairingDescription": "أنشئ رمز اقتران لمرة واحدة، ثم أرسله في رسالة مباشرة إلى الروبوت على Telegram لإضافة نفسك إلى قائمة السماح.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "أدخل Bot Token",
+        "placeholderSet": "تم التعيين بالفعل — اتركه فارغاً للإبقاء عليه",
+        "help": "أنشئ روبوتاً عبر Telegram @BotFather والصق رمزه هنا."
+      },
+      "unbind": {
+        "button": "إلغاء ربط Telegram",
+        "title": "إلغاء ربط Telegram",
+        "description": "هل تريد إلغاء ربط قناة Telegram؟ سيؤدي ذلك إلى مسح Bot Token المخزَّن وقطع الاتصال."
+      }
+    },
+    "enabled": {
+      "label": "تفعيل Lark",
+      "description": "الاتصال بـ Lark وقبول الرسائل من المستخدمين المُقترنين."
+    },
+    "appId": {
+      "label": "معرّف التطبيق"
+    },
+    "appSecret": {
+      "label": "سرّ التطبيق",
+      "placeholder": "سرّ التطبيق",
+      "placeholderSet": "تم التعيين بالفعل — اتركه فارغاً للإبقاء عليه"
+    },
+    "save": "حفظ واتصال",
+    "saving": "جارٍ الحفظ…",
+    "status": {
+      "idle": "غير متصل",
+      "connecting": "جارٍ الاتصال…",
+      "connected": "متصل",
+      "reconnecting": "إعادة الاتصال…",
+      "disconnected": "انقطع الاتصال",
+      "error": "خطأ"
+    },
+    "pairing": {
+      "title": "رمز الاقتران",
+      "description": "أنشئ رمزاً لمرة واحدة، ثم أرسله في رسالة مباشرة إلى الروبوت من Lark لإضافة نفسك إلى قائمة السماح.",
+      "generate": "إنشاء رمز",
+      "generating": "جارٍ الإنشاء…",
+      "hint": "صالح لمدة 5 دقائق، لاستخدام واحد.",
+      "copy": "نسخ",
+      "copied": "تم النسخ"
+    },
+    "allowlist": {
+      "title": "المستخدمون المُقترنون",
+      "description": "المستخدمون المسموح لهم بالتحكّم في karsa. أضِفهم عبر رمز اقتران؛ وألغِ الصلاحية من هنا.",
+      "empty": "لا يوجد مستخدمون مُقترنون بعد. أنشئ رمز اقتران لإضافة مستخدم.",
+      "refresh": "تحديث",
+      "revoke": "إلغاء"
+    },
+    "unbind": {
+      "button": "إلغاء ربط Lark",
+      "title": "إلغاء ربط Lark",
+      "description": "هل تريد إلغاء ربط قناة Lark؟ سيؤدي ذلك إلى مسح معرّف التطبيق والسرّ المحفوظين وقطع الاتصال."
+    },
+    "toast": {
+      "saved": "تم الحفظ",
+      "saveFailed": "فشل الحفظ",
+      "codeFailed": "فشل إنشاء الرمز",
+      "revoked": "تم الإلغاء",
+      "revokeFailed": "فشل الإلغاء",
+      "unbound": "تم إلغاء الربط",
+      "unbindFailed": "فشل إلغاء الربط"
+    }
+  },
+  "channels": {
+    "title": "القنوات",
+    "subtitle": "اربط منصة محادثة للتحكّم في karsa من هاتفك.",
+    "back": "رجوع",
+    "configure": "تكوين",
+    "bind": "ربط",
+    "comingSoon": "قريباً",
+    "status": {
+      "none": "غير متصل",
+      "unpaired": "يحتاج اقتراناً",
+      "ready": "جاهز",
+      "connecting": "جارٍ الاتصال…",
+      "error": "فشل"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "المحادثات المؤرشفة",
+    "description": "اعرض المحادثات المؤرشفة. الأرشفة لا تحذف المحتوى، ويمكن استعادة المحادثات في أي وقت.",
+    "deleteAll": "حذف الكل",
+    "unarchive": "إلغاء الأرشفة",
+    "delete": "حذف",
+    "chat": "محادثة",
+    "project": "مشروع",
+    "untitled": "بدون عنوان",
+    "emptyTitle": "لا توجد محادثات مؤرشفة",
+    "emptyDescription": "المحادثات التي تؤرشفها من قائمة الجلسة ستظهر هنا.",
+    "deleteTitle": "حذف المحادثة المؤرشفة",
+    "deleteDescription": "هل تريد حذف «{{title}}» نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+    "deleteConfirm": "حذف",
+    "deleteAllTitle": "حذف جميع المحادثات المؤرشفة",
+    "deleteAllDescription": "هل تريد حذف {{count}} محادثة مؤرشفة نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+    "deleteAllConfirm": "حذف الكل"
+  },
+  "common": {
+    "return": "العودة إلى المحادثة",
+    "saved": "تم حفظ الإعدادات",
+    "saveFailed": "فشل حفظ الإعدادات",
+    "networkError": "خطأ في الشبكة"
+  },
+  "language": {
+    "label": "اللغة",
+    "description": "لغة واجهة التطبيق",
+    "autoDetect": "كشف تلقائي"
+  },
+  "permissionProfile": {
+    "label": "ملف الصلاحيات",
+    "description": "اختر ملف الوصول لاستدعاءات الأدوات",
+    "tooltip": "الصلاحيات الافتراضية: يمكن لأدوات الملفات المدمجة الإنشاء والتعديل والحذف داخل مساحة العمل؛ يمكن لأوامر الصدفة تنفيذ عمليات القراءة فقط، بينما تتطلّب تغييرات الملفات عبر الصدفة والحالات الحدّية موافقة أولاً. المراجعة التلقائية: نفس القواعد، لكن تتم مراجعة طلبات الموافقة العادية بواسطة النموذج أولاً. الوصول الكامل: يزيل قيود النظام مع استمرار قواعد الرفض الصريحة في الحجب.",
+    "default": "الصلاحيات الافتراضية",
+    "autoReview": "مراجعة تلقائية",
+    "fullAccess": "وصول كامل"
+  },
+  "memory": {
+    "title": "الذاكرة",
+    "description": "تكوين كيفية جمع Karsa للذكريات والاحتفاظ بها ودمجها.",
+    "autoExtract": {
+      "label": "الاستخراج التلقائي للذاكرة",
+      "description": "بعد كل رد، يُستدعى النموذج لتقرير ما إذا كان سيحفظ ذكريات طويلة المدى. معطّل افتراضياً لتوفير الرموز.",
+      "tooltip": "عند الإيقاف، يتخطّى Karsa استدعاء الاستخراج الخلفي الإضافي. أثناء المحادثة، يمكن للنموذج اتّباع قواعد الذاكرة طويلة المدى وحفظ المعلومات المهمة عبر أدوات الذاكرة."
+    },
+    "reset": {
+      "label": "إعادة تعيين الذاكرة",
+      "description": "حذف جميع ذكريات Karsa، بما في ذلك الذكريات العامة وذكريات المشاريع.",
+      "button": "إعادة تعيين",
+      "resetting": "جارٍ إعادة التعيين...",
+      "confirmTitle": "إعادة تعيين كل الذاكرة",
+      "confirmDescription": "هل تريد حذف جميع الذكريات العامة وذكريات المشاريع؟ لا يمكن التراجع عن هذا الإجراء.",
+      "confirmButton": "إعادة تعيين",
+      "success": "تم إعادة تعيين الذاكرة",
+      "failed": "فشل إعادة تعيين الذاكرة"
+    }
+  },
+  "outputTokens": {
+    "label": "ميزانية المخرجات المطلوبة",
+    "description": "يتحكّم في الحد الأقصى للرموز لكل طلب. الوضع التلقائي يرفع الميزانية لتوليد الملفات الكبيرة ويضبطها وفق حدّ النموذج.",
+    "auto": "تلقائي",
+    "fixed": "ثابت",
+    "modelMax": "حدّ النموذج",
+    "capPlaceholder": "حدّ اختياري"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "ملخّصات الصور في الخلفية",
+      "description": "عند التفعيل، يقوم Karsa بتلخيص مرفقات الصور الجديدة في الخلفية لكي تتمكّن النماذج النصية فقط من استخدام سياق الصورة لاحقاً. معطّل افتراضياً."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "تجاهل يومية مساحة العمل",
+      "description": "نمط واحد لكل سطر. يتم تخطّي هذه المسارات عند إنشاء نقاط استعادة مساحة العمل.",
+      "save": "حفظ"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "ربط الأدوات والمصادر الخارجية.",
+    "servers": {
+      "title": "الخوادم"
+    },
+    "importJson": "استيراد JSON",
+    "addServer": "إضافة خادم",
+    "refresh": "تحديث",
+    "toolCount": "{{count}} أداة",
+    "empty": {
+      "title": "لا توجد خوادم MCP بعد",
+      "description": "أضِف خادماً أو استورد مقتطف mcpServers JSON منسوخاً للبدء."
+    },
+    "actions": {
+      "authenticate": "مصادقة",
+      "connect": "اتصال",
+      "disconnect": "قطع الاتصال",
+      "settings": "إعدادات"
+    },
+    "status": {
+      "disabled": "معطّل",
+      "connected": "متصل",
+      "connecting": "جارٍ الاتصال",
+      "authRequired": "مصادقة مطلوبة",
+      "error": "خطأ",
+      "notConnected": "غير متصل"
+    },
+    "exposure": {
+      "deferred": "مؤجّل",
+      "immediate": "فوري",
+      "disabled": "معطّل"
+    },
+    "capabilities": {
+      "summary": "{{tools}} أدوات · {{resources}} مصادر · {{prompts}} طلبات",
+      "compactCounts": "{{tools}} أدوات · {{resources}} مصادر · {{prompts}} طلبات",
+      "search": "بحث في القدرات",
+      "refresh": "تحديث القدرات",
+      "loadFailed": "فشل تحميل قدرات MCP",
+      "tabs": {
+        "tools": "الأدوات",
+        "resources": "المصادر",
+        "prompts": "الطلبات"
+      },
+      "noSelectionTitle": "اختر خادم MCP",
+      "noSelectionDescription": "اختر خادماً على اليسار لفحص أدواته ومصادره وقوالب طلباته.",
+      "disabledTitle": "الخادم معطّل",
+      "disabledDescription": "فعّل هذا الخادم قبل تحميل قدراته.",
+      "hiddenTitle": "القدرات معطّلة",
+      "hiddenDescription": "هذا الخادم لديه تعطيل للظهور، لذا لم يتم تحميل القدرات.",
+      "authTitle": "مصادقة مطلوبة",
+      "authDescription": "قم بالمصادقة قبل قراءة الأدوات والمصادر والطلبات من هذا الخادم.",
+      "loadingTitle": "جارٍ تحميل القدرات",
+      "loadingDescription": "قراءة الأدوات والمصادر والطلبات من خادم MCP.",
+      "errorTitle": "فشل تحميل القدرات",
+      "emptyToolsTitle": "لا توجد أدوات",
+      "emptyToolsDescription": "هذا الخادم لا يعرض أدوات حالياً.",
+      "emptyResourcesTitle": "لا توجد مصادر",
+      "emptyResourcesDescription": "هذا الخادم لا يعرض مصادر حالياً.",
+      "emptyPromptsTitle": "لا توجد طلبات",
+      "emptyPromptsDescription": "هذا الخادم لا يعرض قوالب طلبات حالياً.",
+      "emptySearch": "لا توجد قدرات تطابق البحث الحالي."
+    },
+    "fields": {
+      "name": "الاسم",
+      "transport": "النقل",
+      "command": "الأمر",
+      "args": "الوسائط",
+      "cwd": "دليل العمل",
+      "url": "URL",
+      "timeoutMs": "المهلة بالمللي ثانية",
+      "exposure": "الظهور",
+      "headers": "الرؤوس",
+      "env": "المتغيرات",
+      "envHeaders": "رؤوس المتغيرات",
+      "readOnlyTools": "أدوات قراءة فقط",
+      "clientId": "معرّف العميل",
+      "clientSecret": "سرّ العميل",
+      "scopes": "النطاقات",
+      "redirectUrl": "URL إعادة التوجيه",
+      "authUrl": "URL المصادقة",
+      "tokenUrl": "URL الرمز"
+    },
+    "placeholders": {
+      "clientId": "اختياري عند دعم DCR",
+      "clientSecret": "اتركه فارغاً للعميل العام",
+      "redirectUrl": "استدعاء تلقائي على loopback",
+      "discoveryOverride": "تجاوز اكتشاف اختياري"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "استخدام مصادقة المتصفح بـ PKCE لخوادم MCP البعيدة المحمية."
+    },
+    "editor": {
+      "addTitle": "إضافة خادم MCP",
+      "editTitle": "تعديل {{name}}",
+      "serverFallback": "خادم",
+      "description": "تكوين النقل والظهور لخادم MCP واحد.",
+      "enabled": "مفعّل",
+      "trustReadOnlyHint": "الثقة بـ readOnlyHint",
+      "delete": "حذف",
+      "logout": "تسجيل الخروج",
+      "cancel": "إلغاء",
+      "saving": "جارٍ الحفظ...",
+      "saveServer": "حفظ الخادم"
+    },
+    "import": {
+      "title": "استيراد MCP JSON",
+      "description": "الصق كائن mcpServers منسوخاً. يتم قبول تعليقات JSONC والفواصل اللاحقة.",
+      "ready": "جاهز لاستيراد {{count}} خادم: {{names}}",
+      "previewEmpty": "الصق كائن JSON لمعاينة الخوادم المستوردة.",
+      "exampleComment": "// مثال:",
+      "clear": "مسح",
+      "trustHint": "احفظ JSON من مصادر موثوقة فقط. لا يؤدي الحفظ إلى تشغيل أوامر stdio إلا إذا اخترت حفظ واتصال.",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "saveAndConnect": "حفظ واتصال",
+      "errors": {
+        "invalidJson": "MCP JSON غير صالح",
+        "pasteFirst": "الصق كائن mcpServers JSON أولاً.",
+        "importFailed": "فشل استيراد MCP JSON",
+        "nameRequired": "كل خادم MCP مستورد يحتاج إلى اسم.",
+        "saveServerFailed": "فشل حفظ خادم MCP {{name}}",
+        "connectServerFailed": "فشل الاتصال بخادم MCP {{name}}",
+        "configObject": "يجب أن يكون إعداد MCP كائن JSON.",
+        "missingServers": "تعذّر العثور على mcpServers. الصق JSON مثل { \"mcpServers\": { \"name\": { ... } } }.",
+        "serverObject": "يجب أن يكون الخادم {{name}} كائن JSON.",
+        "emptyServers": "mcpServers فارغ.",
+        "stdioNeedsCommand": "يستخدم الخادم {{name}} stdio ويحتاج إلى أمر.",
+        "remoteNeedsUrl": "يستخدم الخادم {{name}} {{type}} ويحتاج إلى url."
+      }
+    },
+    "validation": {
+      "nameRequired": "اسم الخادم مطلوب"
+    },
+    "toast": {
+      "loadFailed": "فشل تحميل خوادم MCP",
+      "saveFailed": "فشل حفظ خادم MCP",
+      "saved": "تم حفظ خادم MCP",
+      "deleteFailed": "فشل حذف خادم MCP",
+      "deleted": "تم حذف خادم MCP",
+      "connectFailed": "فشل الاتصال بخادم MCP",
+      "disconnectFailed": "فشل قطع الاتصال بخادم MCP",
+      "updateFailed": "فشل تحديث خادم MCP",
+      "enabledConnectFailed": "تم تفعيل خادم MCP، لكن فشل الاتصال",
+      "disabledDisconnectFailed": "تم تعطيل خادم MCP، لكن فشل قطع الاتصال",
+      "authenticated": "تمت مصادقة خادم MCP",
+      "oauthStarted": "بدأ تفويض OAuth",
+      "authStartFailed": "فشل بدء مصادقة MCP",
+      "loggedOut": "تم تسجيل الخروج من خادم MCP",
+      "logoutFailed": "فشل تسجيل الخروج من خادم MCP",
+      "importConnectFailed": "تم حفظ {{count}} خادم MCP، لكن فشل الاتصال: {{error}}",
+      "importedAndConnected": "تم الحفظ والاتصال بـ {{count}} خادم MCP",
+      "imported": "تم استيراد {{count}} خادم MCP"
+    }
+  },
+  "models": {
+    "title": "المزوّدون",
+    "addCustom": "إضافة مخصّص",
+    "addProvider": "إضافة مزوّد",
+    "addModel": "إضافة نموذج",
+    "refresh": "تحديث",
+    "refreshHint": "عند إصدار نماذج جديدة، انقر تحديث على اليمين لمزامنتها مع Karsa.",
+    "searchProviders": "بحث عن المزوّدين",
+    "searchModels": "بحث عن النماذج",
+    "modelCount_one": "{{count}} نموذج",
+    "modelCount_other": "{{count}} نماذج",
+    "modelStats": "{{usable}} / {{total}} متاح",
+    "modelsTitle": "نماذج {{provider}}",
+    "default": "افتراضي",
+    "use": "تعيين كافتراضي",
+    "defaultModel": {
+      "label": "النموذج الافتراضي",
+      "empty": "لم يتم اختيار نموذج افتراضي"
+    },
+    "sections": {
+      "custom": "مخصّص",
+      "configured": "مُعدّ",
+      "environment": "البيئة",
+      "available": "متاح"
+    },
+    "empty": {
+      "noProvidersFound": "لا يوجد مزوّدون",
+      "noProvidersLoaded": "لا يوجد مزوّدون محمَّلون",
+      "noModels": "لا توجد نماذج في هذا المزوّد بعد",
+      "noModelsFound": "لا توجد نماذج"
+    },
+    "badges": {
+      "custom": "مخصّص"
+    },
+    "capabilities": {
+      "tools": "أدوات",
+      "reasoning": "استدلال",
+      "vision": "رؤية",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} سياق",
+      "output": "{{value}} مخرجات"
+    },
+    "toast": {
+      "providerConnected": "تم الاتصال بالمزوّد",
+      "providerAuthFailed": "فشل حفظ مصادقة المزوّد",
+      "providerDisconnected": "تمت إزالة إعداد المزوّد",
+      "providerDisconnectFailed": "فشل إزالة إعداد المزوّد",
+      "catalogRefreshed": "تم تحديث الكتالوج",
+      "catalogRefreshFailed": "فشل تحديث الكتالوج",
+      "defaultModelUpdated": "تم تحديث النموذج الافتراضي",
+      "defaultModelFailed": "فشل تبديل النموذج",
+      "customModelSaved": "تم حفظ النموذج المخصّص",
+      "customModelSaveFailed": "فشل حفظ النموذج المخصّص",
+      "customProviderSaved": "تم حفظ المزوّد المخصّص",
+      "customProviderSaveFailed": "فشل حفظ المزوّد المخصّص",
+      "customProviderDeleted": "تم حذف المزوّد المخصّص",
+      "customProviderDeleteFailed": "فشل حذف المزوّد المخصّص",
+      "customModelDeleted": "تم حذف النموذج المخصّص",
+      "customModelDeleteFailed": "فشل حذف النموذج المخصّص"
+    },
+    "delete": {
+      "title": "حذف النموذج المخصّص",
+      "description": "هل تريد حذف {{provider}}/{{model}}؟ هذا يزيل إدخال النموذج المخصّص فقط.",
+      "confirm": "حذف"
+    },
+    "deleteProvider": {
+      "title": "حذف المزوّد المخصّص",
+      "description": "هل تريد حذف {{provider}}؟ ستتم إزالة {{count}} نماذج مخصّصة أيضاً.",
+      "confirm": "حذف المزوّد"
+    },
+    "customDialog": {
+      "addTitle": "إضافة نموذج مخصّص",
+      "editTitle": "تعديل النموذج المخصّص",
+      "description": "إضافة إلى {{provider}}",
+      "providerId": "معرّف المزوّد",
+      "providerName": "اسم المزوّد",
+      "providerNamePlaceholder": "مخصّص",
+      "endpointUrl": "URL نقطة النهاية",
+      "endpointUrlHint": "URL الأساسي لطلبات النموذج. يضيف Karsa مسار البروتوكول المعروض في المعاينة.",
+      "modelId": "معرّف النموذج",
+      "displayName": "الاسم المعروض",
+      "displayNamePlaceholder": "نموذجي المخصّص",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "أدخل API key",
+      "apiKeyHint": "يخزّن كل نموذج مخصّص سرّه الخاص. يمكنك استخدام متغير بيئة بدلاً من ذلك.",
+      "envVar": "متغير بيئة",
+      "envVarHint": "متغير بيئة يُقرأ وقت التشغيل، مثلاً CUSTOM_API_KEY.",
+      "contextTokens": "رموز السياق",
+      "outputTokens": "رموز المخرجات",
+      "cancel": "إلغاء",
+      "saving": "جارٍ الحفظ...",
+      "saveChanges": "حفظ التغييرات",
+      "saveModel": "حفظ النموذج",
+      "requestPreviewLabel": "معاينة URL الطلب",
+      "openaiOptions": {
+        "title": "معاملات OpenAI",
+        "description": "تُحوَّل المعاملات حسب البروتوكول: Responses يستخدم reasoning/text؛ Chat Completions المتوافق يستخدم reasoning_effort/verbosity.",
+        "reasoningEffort": "جهد الاستدلال",
+        "reasoningEffortHint": "يتحكّم في reasoning.effort / reasoning_effort. اختيار الافتراضي يرسل Medium.",
+        "reasoningSummary": "ملخّص الاستدلال",
+        "reasoningSummaryHint": "يتحكّم في reasoning.summary لواجهة Responses API. اختيار الافتراضي يرسل Auto.",
+        "textVerbosity": "إسهاب النص",
+        "textVerbosityHint": "يتحكّم في text.verbosity / verbosity. اختيار الافتراضي يرسل Medium.",
+        "values": {
+          "default": "افتراضي",
+          "none": "لا شيء",
+          "minimal": "أدنى",
+          "low": "منخفض",
+          "medium": "متوسط",
+          "high": "عالٍ",
+          "xhigh": "عالٍ جداً",
+          "auto": "تلقائي",
+          "detailed": "مفصّل"
+        }
+      },
+      "anthropicOptions": {
+        "title": "معاملات Claude",
+        "description": "تُحوَّل المعاملات إلى إعدادات thinking و output_config لواجهة Anthropic Messages API. نماذج Claude الجديدة تستخدم عادةً Adaptive مع Effort؛ نماذج thinking الأقدم يمكنها استخدام Enabled مع ميزانية.",
+        "thinkingType": "وضع التفكير",
+        "thinkingTypeHint": "يتحكّم في thinking.type. إذا تُرك افتراضياً وفُعّل الاستدلال، يستخدم Karsa وضع Adaptive.",
+        "thinkingDisplay": "عرض التفكير",
+        "thinkingDisplayHint": "يتحكّم في العرض للتفكير التكيّفي. Summarized يطلب ملخّصات استدلال مرئية.",
+        "effort": "جهد المخرجات",
+        "effortHint": "يتحكّم في output_config.effort. إذا تُرك افتراضياً وفُعّل الاستدلال، يستخدم Karsa High لـ Claude.",
+        "thinkingBudgetTokens": "ميزانية التفكير",
+        "thinkingBudgetTokensHint": "يتحكّم في budget_tokens للتفكير المفعّل. الحدّ الأدنى الموصى به هو 1024.",
+        "values": {
+          "default": "افتراضي",
+          "adaptive": "تكيّفي",
+          "enabled": "مفعّل",
+          "disabled": "معطّل",
+          "summarized": "ملخّص",
+          "omitted": "محذوف",
+          "low": "منخفض",
+          "medium": "متوسط",
+          "high": "عالٍ",
+          "xhigh": "عالٍ جداً",
+          "max": "أقصى"
+        }
+      },
+      "validation": {
+        "requiredFields": "املأ كل حقل مطلوب مميَّز بـ *، وقدّم API key أو متغير بيئة.",
+        "noProvider": "اختر مزوّداً مخصّصاً أولاً."
+      },
+      "footerHint": "تستخدم النماذج المخصّصة خيارات البروتوكول المنظَّمة فقط. يحوّلها Karsa إلى جسم الطلب الخاص بالمزوّد وقت التشغيل.",
+      "providerAdapter": "محوّل البروتوكول",
+      "providerAdapterHint": "اختر بروتوكول الطلب الدقيق الذي يجب على Karsa استخدامه.",
+      "toggle": {
+        "on": "مفعّل",
+        "off": "معطّل"
+      },
+      "googleOptions": {
+        "title": "معاملات Google",
+        "description": "تُحوَّل المعاملات إلى إعدادات generationConfig من Google.",
+        "thinkingLevel": "مستوى التفكير",
+        "thinkingLevelHint": "يتحكّم في generationConfig.thinkingConfig.thinkingLevel.",
+        "includeThoughts": "تضمين الأفكار",
+        "includeThoughtsHint": "يتحكّم في generationConfig.thinkingConfig.includeThoughts.",
+        "values": {
+          "default": "افتراضي",
+          "low": "منخفض",
+          "medium": "متوسط",
+          "high": "عالٍ"
+        }
+      },
+      "openrouterOptions": {
+        "title": "معاملات OpenRouter",
+        "description": "تُحوَّل المعاملات إلى إعدادات reasoning من OpenRouter.",
+        "reasoningEffort": "جهد الاستدلال",
+        "reasoningEffortHint": "يتحكّم في reasoning.effort.",
+        "values": {
+          "default": "افتراضي",
+          "low": "منخفض",
+          "medium": "متوسط",
+          "high": "عالٍ"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "مزوّد مخصّص",
+      "summary": "تُضبط الأسرار لكل نموذج، {{usable}} / {{total}} متاح"
+    },
+    "customProviderDialog": {
+      "title": "إضافة مزوّد مخصّص",
+      "description": "يتم حفظ معرّف المزوّد واسمه فقط هنا. يأتي إعداد النموذج بعد ذلك.",
+      "providerId": "معرّف المزوّد",
+      "providerName": "اسم المزوّد",
+      "providerNamePlaceholder": "مزوّدي",
+      "save": "حفظ المزوّد",
+      "validation": {
+        "requiredFields": "املأ معرّف المزوّد واسمه."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "خيارات المزوّد المخصّص المدعومة",
+      "oauthLater": "OAuth لاحقاً",
+      "usingEnv": "يستخدم متغير بيئة",
+      "usingEnvName": "يستخدم {{env}}",
+      "connected": "متصل",
+      "missingKey": "مفتاح مفقود",
+      "loadingSavedKey": "جارٍ تحميل المفتاح المحفوظ...",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key أو استخدم {{env}}",
+      "showKey": "إظهار المفتاح",
+      "hideKey": "إخفاء المفتاح",
+      "change": "تغيير",
+      "save": "حفظ",
+      "disconnect": "قطع الاتصال",
+      "disconnectTitle": "إزالة إعداد المزوّد",
+      "disconnectDescription": "هل تريد إزالة API key المحفوظ محلياً لـ {{provider}}؟ لن يؤدي ذلك إلى حذف المزوّد أو نماذجه. إذا كان متغير بيئة مطابق لا يزال موجوداً، سيظل يظهر كمتاح.",
+      "disconnectConfirm": "إزالة"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (متوافق مع OpenAI)",
+        "hint": "لبوابات OpenAI المتوافقة من طرف ثالث. يطلب <baseURL>/chat/completions مع messages و max_tokens و reasoning_effort و verbosity."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "لواجهة Claude / Anthropic Messages API. يطلب <baseURL>/messages مع messages و max_tokens و thinking و output_config."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "لواجهة OpenAI Responses API الرسمية. يطلب <baseURL>/responses مع input و max_output_tokens و reasoning و text."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "لـ Google Generative AI. يطلب <baseURL>/models/{model}:streamGenerateContent مع contents و generationConfig.thinkingConfig."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "لـ OpenRouter. يطلب <baseURL>/chat/completions مع messages و max_tokens و reasoning."
+      }
+    }
+  },
+  "personalization": {
+    "title": "التخصيص",
+    "description": "إدارة تفضيلات تخصيص Karsa والسياق الذي يستخدمه عبر عملك."
+  },
+  "instructions": {
+    "title": "التعليمات المخصّصة",
+    "description": "أعطِ Karsa تعليمات وسياقاً إضافياً لكل محادثة ومشروع.",
+    "loading": "جارٍ تحميل التعليمات...",
+    "save": "حفظ",
+    "saving": "جارٍ الحفظ...",
+    "saved": "تم حفظ التعليمات المخصّصة",
+    "pathTooltip": "إظهار مسار ملف التعليمات",
+    "loadFailed": "فشل تحميل التعليمات المخصّصة",
+    "saveFailed": "فشل حفظ التعليمات المخصّصة"
+  }
+}

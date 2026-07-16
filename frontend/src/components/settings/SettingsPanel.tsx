@@ -11,6 +11,7 @@ import { ConfirmDialog } from '@/components/ui/confirm-dialog'
 import { OverlayScrollbar } from '@/components/ui/OverlayScrollbar'
 import { Tooltip } from '@/components/ui/tooltip'
 import { useTranslation } from 'react-i18next'
+import { supportedLanguages } from '@/locales/config'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { getConfig, getCustomModelSecret, getGlobalInstructions, getProviderSecret, resetMemory, saveGlobalInstructions, setSetting } from '@/services/api'
 import { toggleTitlebarMaximise } from '@/utils/windowControls'
@@ -29,13 +30,9 @@ interface SettingsPanelProps {
   platform?: RuntimePlatform
 }
 
-const languages = [
+const languages: Array<{ value: string; label?: string; labelKey?: string }> = [
   { value: 'auto', labelKey: 'language.autoDetect' },
-  { value: 'zh-CN', label: '中文 (中国)' },
-  { value: 'zh-TW', label: '中文 (台湾)' },
-  { value: 'en-US', label: 'English (US)' },
-  { value: 'ja-JP', label: '日本語' },
-  { value: 'ko-KR', label: '한국어' },
+  ...supportedLanguages,
 ]
 
 function normalizePermissionProfile(value?: string | null) {

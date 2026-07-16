@@ -1,0 +1,20 @@
+{
+  "installed": "Đã cài đặt",
+  "shared": "Đã chia sẻ",
+  "createSkill": "Tạo kỹ năng",
+  "discoverTitle": "Khám phá kỹ năng",
+  "discoverSubtitle": "Khám phá các kỹ năng mạnh mẽ để Karsa thông minh hơn",
+  "searchPlaceholder": "Tìm kiếm kỹ năng...",
+  "skillCount": "{{count}} kỹ năng",
+  "sectionInstalled": "Kỹ năng đã cài đặt",
+  "sectionShared": "Kỹ năng được chia sẻ",
+  "sectionBuiltIn": "Kỹ năng tích hợp",
+  "emptyTitle": "Chưa có kỹ năng",
+  "emptySubtitle": "Thử tìm từ khóa khác hoặc tải lên một kỹ năng mới",
+  "uninstall": "Gỡ cài đặt",
+  "install": "Cài đặt",
+  "enableSkill": "Bật kỹ năng",
+  "disableSkill": "Tắt kỹ năng",
+  "enabled": "Đã bật",
+  "disabled": "Đã tắt"
+}

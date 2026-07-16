@@ -1,0 +1,24 @@
+{
+  "cancel": "İptal",
+  "confirm": "Onayla",
+  "delete": "Sil",
+  "loading": "Yükleniyor...",
+  "irreversible": "Bu işlem geri alınamaz",
+  "mcp": {
+    "serverFallback": "MCP sunucusu",
+    "authRequired": "{{server}}{{host}} OAuth yetkilendirmesi gerektiriyor",
+    "resolveFailed": "MCP isteği çözümlenemedi",
+    "requestFrom": "{{server}} kaynağından MCP isteği",
+    "needsInput": "MCP sunucusu girişinize ihtiyaç duyuyor.",
+    "externalAuthorization": "Harici yetkilendirme",
+    "thisSite": "bu site",
+    "openSiteQuestion": "{{host}} tarayıcınızda açılsın mı?",
+    "confirmRequest": "Devam etmek için bu isteği onaylayın.",
+    "decline": "Reddet",
+    "openBrowser": "Tarayıcıyı Aç",
+    "submit": "Gönder",
+    "select": "Seç",
+    "enabled": "Etkin",
+    "disabled": "Devre dışı"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sous-agents",
+  "toggle": "Afficher les sous-agents actifs",
+  "running": "{{count}} actifs",
+  "empty": "Aucun sous-agent actif",
+  "messagePlaceholder": "Envoyer un message…",
+  "send": "Envoyer le message",
+  "shutdown": "Demander l'arrêt",
+  "shutdownReason": "Arrêt demandé par l'utilisateur depuis le panneau des sous-agents"
+}

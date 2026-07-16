@@ -184,7 +184,7 @@ export function BackgroundCommandBlock({ bashId, command, steps, autoReviewsByTo
             <span className="truncate font-mono">{bashId}</span>
             <span>{t('backgroundCommandLog')}</span>
           </div>
-          <pre className="max-h-[360px] overflow-auto whitespace-pre-wrap break-words rounded-md border border-border/35 bg-background/80 p-3 font-mono text-[12px] leading-5 text-foreground/80">
+          <pre dir="ltr" className="max-h-[360px] overflow-auto whitespace-pre-wrap break-words rounded-md border border-border/35 bg-background/80 p-3 font-mono text-[12px] leading-5 text-foreground/80">
             {output || t('backgroundCommandNoOutput')}
           </pre>
         </div>

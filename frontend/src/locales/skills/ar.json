@@ -1,0 +1,20 @@
+{
+  "installed": "مثبّتة",
+  "shared": "مشتركة",
+  "createSkill": "إنشاء مهارة",
+  "discoverTitle": "استكشاف المهارات",
+  "discoverSubtitle": "استكشف مهارات قوية تجعل Karsa أكثر ذكاءً",
+  "searchPlaceholder": "البحث عن مهارات...",
+  "skillCount": "{{count}} مهارة",
+  "sectionInstalled": "المهارات المثبّتة",
+  "sectionShared": "المهارات المشتركة",
+  "sectionBuiltIn": "المهارات المضمّنة",
+  "emptyTitle": "لا توجد مهارات بعد",
+  "emptySubtitle": "جرّب البحث بكلمات أخرى أو ارفع مهارة جديدة",
+  "uninstall": "إلغاء التثبيت",
+  "install": "تثبيت",
+  "enableSkill": "تفعيل المهارة",
+  "disableSkill": "تعطيل المهارة",
+  "enabled": "مفعّلة",
+  "disabled": "معطّلة"
+}

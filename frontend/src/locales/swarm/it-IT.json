@@ -1,0 +1,10 @@
+{
+  "title": "Sottoagenti",
+  "toggle": "Visualizza i sottoagenti in esecuzione",
+  "running": "{{count}} in esecuzione",
+  "empty": "Nessun sottoagente in esecuzione",
+  "messagePlaceholder": "Invia un messaggio…",
+  "send": "Invia messaggio",
+  "shutdown": "Richiedi arresto",
+  "shutdownReason": "Richiesto dall'utente nel pannello dei sottoagenti"
+}

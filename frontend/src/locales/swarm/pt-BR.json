@@ -1,0 +1,10 @@
+{
+  "title": "Subagentes",
+  "toggle": "Ver subagentes em execução",
+  "running": "{{count}} em execução",
+  "empty": "Nenhum subagente em execução",
+  "messagePlaceholder": "Enviar uma mensagem…",
+  "send": "Enviar mensagem",
+  "shutdown": "Solicitar encerramento",
+  "shutdownReason": "Solicitado pelo usuário no painel de subagentes"
+}

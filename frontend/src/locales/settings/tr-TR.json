@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "Genel",
+    "description": "Temel uygulama ayarlarını yapılandır"
+  },
+  "menu": {
+    "general": "Genel",
+    "models": "Modeller",
+    "mcp": "MCP",
+    "personalization": "Kişiselleştirme",
+    "connectPhone": "Telefonu Bağla",
+    "archive": "Arşiv"
+  },
+  "connectPhone": {
+    "title": "Telefonu Bağla",
+    "description": "Telefonunuzdan Lark üzerinden karsa'yı yönetin.",
+    "feishu": {
+      "title": "Lark Uygulaması",
+      "description": "Kendi oluşturduğunuz Lark uygulamanızın kimlik bilgileri (bot + im:message uzun bağlantı izinleri ile)."
+    },
+    "wechat": {
+      "title": "WeChat Bot",
+      "description": "Tencent iLink ile bir QR tarayarak oturum açın ve uzun ömürlü bir bot token'ı edinin (bu makinede şifreli olarak saklanır).",
+      "enabledLabel": "WeChat'i Etkinleştir",
+      "enabledDescription": "WeChat'e bağlanın ve eşleşmiş kullanıcılardan gelen mesajları kabul edin.",
+      "pairingDescription": "Tek kullanımlık bir eşleştirme kodu oluşturun, ardından izin listesine kendinizi eklemek için WeChat'teki bota gönderin.",
+      "qr": {
+        "generate": "QR kodu oluştur",
+        "generating": "Oluşturuluyor…",
+        "scan": "QR'yu WeChat ile tarayın ve oturumu onaylayın.",
+        "waiting": "Tarama onayı bekleniyor…",
+        "expired": "QR kodunun süresi doldu — lütfen yeniden oluşturun.",
+        "regenerate": "Yeniden oluştur"
+      },
+      "bound": "Bağlı",
+      "unbind": {
+        "button": "WeChat Bağlantısını Kaldır",
+        "title": "WeChat Bağlantısını Kaldır",
+        "description": "WeChat kanalının bağlantısı kaldırılsın mı? Bu, saklanan bot token'ını temizler ve bağlantıyı keser."
+      },
+      "toast": {
+        "bound": "WeChat bağlandı",
+        "loginFailed": "QR girişi başarısız"
+      }
+    },
+    "telegram": {
+      "title": "Telegram Bot",
+      "description": "@BotFather'dan Bot Token'ı yapıştırın; karsa, Telegram Bot API uzun yoklaması ile mesajları alır.",
+      "enabledLabel": "Telegram'ı Etkinleştir",
+      "enabledDescription": "Telegram'a bağlanın ve eşleşmiş kullanıcılardan gelen mesajları kabul edin.",
+      "pairingDescription": "Tek kullanımlık bir eşleştirme kodu oluşturun, ardından izin listesine kendinizi eklemek için Telegram'daki bota gönderin.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Bot Token girin",
+        "placeholderSet": "Zaten ayarlandı — korumak için boş bırakın",
+        "help": "Telegram @BotFather ile bir bot oluşturun ve token'ı buraya yapıştırın."
+      },
+      "unbind": {
+        "button": "Telegram Bağlantısını Kaldır",
+        "title": "Telegram Bağlantısını Kaldır",
+        "description": "Telegram kanalının bağlantısı kaldırılsın mı? Bu, saklanan Bot Token'ı temizler ve bağlantıyı keser."
+      }
+    },
+    "enabled": {
+      "label": "Lark'ı Etkinleştir",
+      "description": "Lark'a bağlanın ve eşleşmiş kullanıcılardan gelen mesajları kabul edin."
+    },
+    "appId": {
+      "label": "App ID"
+    },
+    "appSecret": {
+      "label": "App Secret",
+      "placeholder": "App secret",
+      "placeholderSet": "Zaten ayarlandı — korumak için boş bırakın"
+    },
+    "save": "Kaydet ve bağlan",
+    "saving": "Kaydediliyor…",
+    "status": {
+      "idle": "Bağlı değil",
+      "connecting": "Bağlanıyor…",
+      "connected": "Bağlandı",
+      "reconnecting": "Yeniden bağlanılıyor…",
+      "disconnected": "Bağlantı kesildi",
+      "error": "Hata"
+    },
+    "pairing": {
+      "title": "Eşleştirme Kodu",
+      "description": "Tek kullanımlık bir kod oluşturun, ardından Lark'tan bota göndererek izin listesine kendinizi ekleyin.",
+      "generate": "Kod oluştur",
+      "generating": "Oluşturuluyor…",
+      "hint": "5 dakika geçerlidir, tek kullanımlıktır.",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı"
+    },
+    "allowlist": {
+      "title": "Eşleşmiş Kullanıcılar",
+      "description": "karsa'yı yönetmeye yetkili kullanıcılar. Eşleştirme kodu ile ekleyin; buradan iptal edin.",
+      "empty": "Henüz eşleşmiş kullanıcı yok. Eklemek için bir eşleştirme kodu oluşturun.",
+      "refresh": "Yenile",
+      "revoke": "İptal et"
+    },
+    "unbind": {
+      "button": "Lark Bağlantısını Kaldır",
+      "title": "Lark Bağlantısını Kaldır",
+      "description": "Lark kanalının bağlantısı kaldırılsın mı? Bu, kaydedilen App ID ve secret'i temizler ve bağlantıyı keser."
+    },
+    "toast": {
+      "saved": "Kaydedildi",
+      "saveFailed": "Kaydetme başarısız",
+      "codeFailed": "Kod oluşturma başarısız",
+      "revoked": "İptal edildi",
+      "revokeFailed": "İptal etme başarısız",
+      "unbound": "Bağlantı kaldırıldı",
+      "unbindFailed": "Bağlantıyı kaldırma başarısız"
+    }
+  },
+  "channels": {
+    "title": "Kanallar",
+    "subtitle": "Telefonunuzdan karsa'yı yönetmek için bir sohbet platformu bağlayın.",
+    "back": "Geri",
+    "configure": "Yapılandır",
+    "bind": "Bağla",
+    "comingSoon": "Yakında",
+    "status": {
+      "none": "Bağlı değil",
+      "unpaired": "Eşleştirme gerekli",
+      "ready": "Hazır",
+      "connecting": "Bağlanıyor…",
+      "error": "Başarısız"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "Arşivlenmiş Sohbetler",
+    "description": "Arşivlenmiş sohbetleri görüntüleyin. Arşivleme içeriği silmez ve sohbetler her zaman geri yüklenebilir.",
+    "deleteAll": "Tümünü Sil",
+    "unarchive": "Arşivden Çıkar",
+    "delete": "Sil",
+    "chat": "Sohbet",
+    "project": "Proje",
+    "untitled": "Başlıksız",
+    "emptyTitle": "Arşivlenmiş sohbet yok",
+    "emptyDescription": "Oturum menüsünden arşivlediğiniz sohbetler burada görünecek.",
+    "deleteTitle": "Arşivlenmiş sohbeti sil",
+    "deleteDescription": "\"{{title}}\" kalıcı olarak silinsin mi? Bu geri alınamaz.",
+    "deleteConfirm": "Sil",
+    "deleteAllTitle": "Tüm arşivlenmiş sohbetleri sil",
+    "deleteAllDescription": "{{count}} arşivlenmiş sohbet kalıcı olarak silinsin mi? Bu geri alınamaz.",
+    "deleteAllConfirm": "Tümünü Sil"
+  },
+  "common": {
+    "return": "Sohbete Dön",
+    "saved": "Ayarlar kaydedildi",
+    "saveFailed": "Ayarlar kaydedilemedi",
+    "networkError": "Ağ hatası"
+  },
+  "language": {
+    "label": "Dil",
+    "description": "Uygulama Arayüz Dili",
+    "autoDetect": "Otomatik algıla"
+  },
+  "permissionProfile": {
+    "label": "İzin Profili",
+    "description": "Araç çağrıları için erişim profilini seçin",
+    "tooltip": "Varsayılan İzinler: yerleşik dosya araçları çalışma alanı içinde oluşturabilir, düzenleyebilir ve silebilir; kabuk komutları salt okunur işlemleri çalıştırabilirken kabuk dosya değişiklikleri ve sınır durumları önce sorulur. Otomatik İnceleme: aynı kurallar, ancak normal onay istemleri önce model tarafından incelenir. Tam Erişim: sistem kısıtlamalarını kaldırırken açık reddetme kuralları hala engeller.",
+    "default": "Varsayılan İzinler",
+    "autoReview": "Otomatik inceleme",
+    "fullAccess": "Tam Erişim"
+  },
+  "memory": {
+    "title": "Bellek",
+    "description": "Karsa'nın bellekleri nasıl topladığını, sakladığını ve entegre ettiğini yapılandırın.",
+    "autoExtract": {
+      "label": "Otomatik Bellek Çıkarımı",
+      "description": "Her yanıttan sonra, uzun süreli bellek kaydetmek isteyip istemediğine karar vermesi için modeli çağırır. Token tasarrufu için varsayılan olarak kapalıdır.",
+      "tooltip": "Kapalıyken Karsa ek arka plan çıkarım çağrısını atlar. Sohbet sırasında model yine de uzun süreli bellek kurallarını izleyebilir ve önemli bilgileri bellek araçlarıyla kaydedebilir."
+    },
+    "reset": {
+      "label": "Belleği Sıfırla",
+      "description": "Global ve proje bellekleri dahil tüm Karsa belleklerini silin.",
+      "button": "Sıfırla",
+      "resetting": "Sıfırlanıyor...",
+      "confirmTitle": "Tüm belleği sıfırla",
+      "confirmDescription": "Tüm global ve proje bellekleri silinsin mi? Bu geri alınamaz.",
+      "confirmButton": "Sıfırla",
+      "success": "Bellek sıfırlandı",
+      "failed": "Bellek sıfırlanamadı"
+    }
+  },
+  "outputTokens": {
+    "label": "İstek Çıktı Bütçesi",
+    "description": "İstek başına maksimum token sayısını kontrol eder. Otomatik, büyük dosya üretimi için bütçeyi artırır ve model limitine kadar kısıtlar.",
+    "auto": "Otomatik",
+    "fixed": "Sabit",
+    "modelMax": "Model maks",
+    "capPlaceholder": "isteğe bağlı tavan"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "Arka Plan Görsel Özetleri",
+      "description": "Etkinleştirildiğinde, Karsa yeni görsel eklerini arka planda özetler, böylece salt metin modelleri daha sonra görsel bağlamını kullanabilir. Varsayılan olarak kapalıdır."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Çalışma Alanı Günlüğü Yoksay",
+      "description": "Satır başına bir desen. Bu yollar, çalışma alanı geri alma kontrol noktaları oluşturulurken atlanır.",
+      "save": "Kaydet"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "Harici araçlar ve veri kaynaklarına bağlanın.",
+    "servers": {
+      "title": "Sunucular"
+    },
+    "importJson": "JSON İçe Aktar",
+    "addServer": "Sunucu ekle",
+    "refresh": "Yenile",
+    "toolCount": "{{count}} araç",
+    "empty": {
+      "title": "Henüz MCP sunucusu yok",
+      "description": "Başlamak için bir sunucu ekleyin veya kopyalanmış bir mcpServers JSON parçasını içe aktarın."
+    },
+    "actions": {
+      "authenticate": "Kimlik doğrula",
+      "connect": "Bağlan",
+      "disconnect": "Bağlantıyı kes",
+      "settings": "Ayarlar"
+    },
+    "status": {
+      "disabled": "Devre dışı",
+      "connected": "Bağlandı",
+      "connecting": "Bağlanıyor",
+      "authRequired": "Kimlik doğrulaması gerekli",
+      "error": "Hata",
+      "notConnected": "Bağlı değil"
+    },
+    "exposure": {
+      "deferred": "ertelenmiş",
+      "immediate": "hemen",
+      "disabled": "devre dışı"
+    },
+    "capabilities": {
+      "summary": "{{tools}} araç · {{resources}} kaynak · {{prompts}} istem",
+      "compactCounts": "{{tools}} araç · {{resources}} kaynak · {{prompts}} istem",
+      "search": "Yetenekleri ara",
+      "refresh": "Yetenekleri yenile",
+      "loadFailed": "MCP yetenekleri yüklenemedi",
+      "tabs": {
+        "tools": "Araçlar",
+        "resources": "Kaynaklar",
+        "prompts": "İstemler"
+      },
+      "noSelectionTitle": "Bir MCP sunucusu seçin",
+      "noSelectionDescription": "Araçlarını, kaynaklarını ve istem şablonlarını incelemek için soldaki bir sunucuyu seçin.",
+      "disabledTitle": "Sunucu devre dışı",
+      "disabledDescription": "Yeteneklerini yüklemeden önce bu sunucuyu etkinleştirin.",
+      "hiddenTitle": "Yetenekler devre dışı",
+      "hiddenDescription": "Bu sunucunun exposing'i devre dışı, bu yüzden yetenekler yüklenmedi.",
+      "authTitle": "Kimlik doğrulaması gerekli",
+      "authDescription": "Bu sunucudan araçları, kaynakları ve istemleri okumadan önce kimlik doğrulayın.",
+      "loadingTitle": "Yetenekler yükleniyor",
+      "loadingDescription": "MCP sunucusundan araçlar, kaynaklar ve istemler okunuyor.",
+      "errorTitle": "Yetenekler yüklenemedi",
+      "emptyToolsTitle": "Araç yok",
+      "emptyToolsDescription": "Bu sunucu şu anda araç sunmuyor.",
+      "emptyResourcesTitle": "Kaynak yok",
+      "emptyResourcesDescription": "Bu sunucu şu anda kaynak sunmuyor.",
+      "emptyPromptsTitle": "İstem yok",
+      "emptyPromptsDescription": "Bu sunucu şu anda istem şablonu sunmuyor.",
+      "emptySearch": "Geçerli aramayla eşleşen yetenek yok."
+    },
+    "fields": {
+      "name": "Ad",
+      "transport": "Aktarım",
+      "command": "Komut",
+      "args": "Argümanlar",
+      "cwd": "Çalışma dizini",
+      "url": "URL",
+      "timeoutMs": "Zaman aşımı ms",
+      "exposure": "Exposure",
+      "headers": "Üst bilgiler",
+      "env": "Ortam",
+      "envHeaders": "Ortam üst bilgileri",
+      "readOnlyTools": "Salt okunur araçlar",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Kapsamlar",
+      "redirectUrl": "Yönlendirme URL'si",
+      "authUrl": "Yetki URL'si",
+      "tokenUrl": "Token URL'si"
+    },
+    "placeholders": {
+      "clientId": "DCR desteklendiğinde isteğe bağlı",
+      "clientSecret": "Genel istemci için boş bırakın",
+      "redirectUrl": "otomatik geri döngü geri çağırması",
+      "discoveryOverride": "isteğe bağlı discovery override"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Korumalı uzak MCP sunucuları için PKCE tarayıcı kimlik doğrulaması kullanın."
+    },
+    "editor": {
+      "addTitle": "MCP sunucusu ekle",
+      "editTitle": "{{name}} düzenle",
+      "serverFallback": "sunucu",
+      "description": "Tek bir MCP sunucusu için aktarım ve exposure yapılandırın.",
+      "enabled": "Etkin",
+      "trustReadOnlyHint": "readOnlyHint'e güven",
+      "delete": "Sil",
+      "logout": "Çıkış yap",
+      "cancel": "İptal",
+      "saving": "Kaydediliyor...",
+      "saveServer": "Sunucuyu kaydet"
+    },
+    "import": {
+      "title": "MCP JSON İçe Aktar",
+      "description": "Kopyalanmış bir mcpServers nesnesini yapıştırın. JSONC yorumları ve sondaki virgüller kabul edilir.",
+      "ready": "{{count}} sunucu içe aktarmaya hazır: {{names}}",
+      "previewEmpty": "İçe aktarılan sunucuları önizlemek için bir JSON nesnesi yapıştırın.",
+      "exampleComment": "// Örnek:",
+      "clear": "Temizle",
+      "trustHint": "Yalnızca güvendiğiniz kaynaklardan gelen JSON'ı kaydedin. Kaydetme, Kaydet ve Bağlan'ı seçmediğiniz sürece stdio komutlarını çalıştırmaz.",
+      "cancel": "İptal",
+      "save": "Kaydet",
+      "saveAndConnect": "Kaydet ve Bağlan",
+      "errors": {
+        "invalidJson": "Geçersiz MCP JSON",
+        "pasteFirst": "Önce bir mcpServers JSON nesnesi yapıştırın.",
+        "importFailed": "MCP JSON içe aktarılamadı",
+        "nameRequired": "İçe aktarılan her MCP sunucusunun bir adı olmalıdır.",
+        "saveServerFailed": "{{name}} MCP sunucusu kaydedilemedi",
+        "connectServerFailed": "{{name}} MCP sunucusuna bağlanılamadı",
+        "configObject": "MCP yapılandırması bir JSON nesnesi olmalıdır.",
+        "missingServers": "mcpServers bulunamadı. { \"mcpServers\": { \"ad\": { ... } } } gibi bir JSON yapıştırın.",
+        "serverObject": "{{name}} sunucusu bir JSON nesnesi olmalıdır.",
+        "emptyServers": "mcpServers boş.",
+        "stdioNeedsCommand": "{{name}} sunucusu stdio kullanıyor ve bir komut gerektiriyor.",
+        "remoteNeedsUrl": "{{name}} sunucusu {{type}} kullanıyor ve bir URL gerektiriyor."
+      }
+    },
+    "validation": {
+      "nameRequired": "Sunucu adı gerekli"
+    },
+    "toast": {
+      "loadFailed": "MCP sunucuları yüklenemedi",
+      "saveFailed": "MCP sunucusu kaydedilemedi",
+      "saved": "MCP sunucusu kaydedildi",
+      "deleteFailed": "MCP sunucusu silinemedi",
+      "deleted": "MCP sunucusu silindi",
+      "connectFailed": "MCP sunucusuna bağlanılamadı",
+      "disconnectFailed": "MCP sunucusu bağlantısı kesilemedi",
+      "updateFailed": "MCP sunucusu güncellenemedi",
+      "enabledConnectFailed": "MCP sunucusu etkinleştirildi, ancak bağlantı başarısız oldu",
+      "disabledDisconnectFailed": "MCP sunucusu devre dışı bırakıldı, ancak bağlantı kesilemedi",
+      "authenticated": "MCP sunucusu kimlik doğrulandı",
+      "oauthStarted": "OAuth yetkilendirmesi başlatıldı",
+      "authStartFailed": "MCP kimlik doğrulaması başlatılamadı",
+      "loggedOut": "MCP sunucusundan çıkış yapıldı",
+      "logoutFailed": "MCP sunucusundan çıkış yapılamadı",
+      "importConnectFailed": "{{count}} MCP sunucusu kaydedildi, ancak bağlantı başarısız oldu: {{error}}",
+      "importedAndConnected": "{{count}} MCP sunucusu kaydedildi ve bağlandı",
+      "imported": "{{count}} MCP sunucusu içe aktarıldı"
+    }
+  },
+  "models": {
+    "title": "Sağlayıcılar",
+    "addCustom": "Özel ekle",
+    "addProvider": "Sağlayıcı ekle",
+    "addModel": "Model ekle",
+    "refresh": "Yenile",
+    "refreshHint": "Yeni modeller yayınlandığında, Karsa'ya senkronize etmek için sağdaki Yenile'ye tıklayın.",
+    "searchProviders": "Sağlayıcıları ara",
+    "searchModels": "Modelleri ara",
+    "modelCount_one": "{{count}} model",
+    "modelCount_other": "{{count}} model",
+    "modelStats": "{{usable}} / {{total}} kullanılabilir",
+    "modelsTitle": "{{provider}} Modelleri",
+    "default": "Varsayılan",
+    "use": "Varsayılan olarak ayarla",
+    "defaultModel": {
+      "label": "Varsayılan model",
+      "empty": "Varsayılan model seçilmedi"
+    },
+    "sections": {
+      "custom": "Özel",
+      "configured": "Yapılandırıldı",
+      "environment": "Ortam",
+      "available": "Kullanılabilir"
+    },
+    "empty": {
+      "noProvidersFound": "Sağlayıcı bulunamadı",
+      "noProvidersLoaded": "Sağlayıcı yüklenmedi",
+      "noModels": "Bu sağlayıcıda henüz model yok",
+      "noModelsFound": "Model bulunamadı"
+    },
+    "badges": {
+      "custom": "özel"
+    },
+    "capabilities": {
+      "tools": "araçlar",
+      "reasoning": "akıl yürütme",
+      "vision": "görme",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} bağlam",
+      "output": "{{value}} çıktı"
+    },
+    "toast": {
+      "providerConnected": "Sağlayıcı bağlandı",
+      "providerAuthFailed": "Sağlayıcı kimlik doğrulaması kaydedilemedi",
+      "providerDisconnected": "Sağlayıcı yapılandırması kaldırıldı",
+      "providerDisconnectFailed": "Sağlayıcı yapılandırması kaldırılamadı",
+      "catalogRefreshed": "Katalog yenilendi",
+      "catalogRefreshFailed": "Katalog yenilenemedi",
+      "defaultModelUpdated": "Varsayılan model güncellendi",
+      "defaultModelFailed": "Model değiştirilemedi",
+      "customModelSaved": "Özel model kaydedildi",
+      "customModelSaveFailed": "Özel model kaydedilemedi",
+      "customProviderSaved": "Özel sağlayıcı kaydedildi",
+      "customProviderSaveFailed": "Özel sağlayıcı kaydedilemedi",
+      "customProviderDeleted": "Özel sağlayıcı silindi",
+      "customProviderDeleteFailed": "Özel sağlayıcı silinemedi",
+      "customModelDeleted": "Özel model silindi",
+      "customModelDeleteFailed": "Özel model silinemedi"
+    },
+    "delete": {
+      "title": "Özel modeli sil",
+      "description": "{{provider}}/{{model}} silinsin mi? Bu yalnızca özel model girdinizi kaldırır.",
+      "confirm": "Sil"
+    },
+    "deleteProvider": {
+      "title": "Özel sağlayıcıyı sil",
+      "description": "{{provider}} silinsin mi? {{count}} özel modeli de kaldırılacak.",
+      "confirm": "Sağlayıcıyı sil"
+    },
+    "customDialog": {
+      "addTitle": "Özel model ekle",
+      "editTitle": "Özel modeli düzenle",
+      "description": "{{provider}} sağlayıcısına ekle",
+      "providerId": "Sağlayıcı ID",
+      "providerName": "Sağlayıcı adı",
+      "providerNamePlaceholder": "Özel",
+      "endpointUrl": "Endpoint URL",
+      "endpointUrlHint": "Model istekleri için temel URL. Karsa, önizlemede gösterilen protokol yolunu ekler.",
+      "modelId": "Model ID",
+      "displayName": "Görünen ad",
+      "displayNamePlaceholder": "Özel Modelim",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "API key girin",
+      "apiKeyHint": "Her özel model kendi gizli anahtarını saklar. Bunun yerine bir ortam değişkeni kullanabilirsiniz.",
+      "envVar": "Ortam değişkeni",
+      "envVarHint": "Çalışma zamanında okunan ortam değişkeni, örneğin CUSTOM_API_KEY.",
+      "contextTokens": "Bağlam token'ları",
+      "outputTokens": "Çıktı token'ları",
+      "cancel": "İptal",
+      "saving": "Kaydediliyor...",
+      "saveChanges": "Değişiklikleri kaydet",
+      "saveModel": "Modeli kaydet",
+      "requestPreviewLabel": "İstek URL önizlemesi",
+      "openaiOptions": {
+        "title": "OpenAI parametreleri",
+        "description": "Parametreler protokole göre dönüştürülür: Responses, reasoning/text kullanır; Chat Completions uyumlu, reasoning_effort/verbosity kullanır.",
+        "reasoningEffort": "Akıl yürütme çabası",
+        "reasoningEffortHint": "reasoning.effort / reasoning_effort kontrol eder. Varsayılan seçildiğinde Medium gönderilir.",
+        "reasoningSummary": "Akıl yürütme özeti",
+        "reasoningSummaryHint": "Responses API için reasoning.summary kontrol eder. Varsayılan seçildiğinde Auto gönderilir.",
+        "textVerbosity": "Metin ayrıntı düzeyi",
+        "textVerbosityHint": "text.verbosity / verbosity kontrol eder. Varsayılan seçildiğinde Medium gönderilir.",
+        "values": {
+          "default": "Varsayılan",
+          "none": "Yok",
+          "minimal": "En az",
+          "low": "Düşük",
+          "medium": "Orta",
+          "high": "Yüksek",
+          "xhigh": "Ekstra yüksek",
+          "auto": "Otomatik",
+          "detailed": "Ayrıntılı"
+        }
+      },
+      "anthropicOptions": {
+        "title": "Claude parametreleri",
+        "description": "Parametreler Anthropic Messages API thinking ve output_config ayarlarına dönüştürülür. Yeni Claude modelleri genellikle Adaptive ve Effort kullanır; eski thinking modelleri Enabled ve bir bütçe kullanabilir.",
+        "thinkingType": "Düşünme modu",
+        "thinkingTypeHint": "thinking.type kontrol eder. Varsayılan bırakılırsa ve akıl yürütme etkinse, Karsa Adaptive kullanır.",
+        "thinkingDisplay": "Düşünme görüntüsü",
+        "thinkingDisplayHint": "Adaptive düşünme için görüntü kontrol eder. Summarized, görünür akıl yürütme özetleri ister.",
+        "effort": "Çıktı çabası",
+        "effortHint": "output_config.effort kontrol eder. Varsayılan bırakılırsa ve akıl yürütme etkinse, Karsa Claude için High kullanır.",
+        "thinkingBudgetTokens": "Düşünme bütçesi",
+        "thinkingBudgetTokensHint": "Enabled düşünme için budget_tokens kontrol eder. Önerilen minimum değer 1024'tür.",
+        "values": {
+          "default": "Varsayılan",
+          "adaptive": "Adaptive",
+          "enabled": "Etkin",
+          "disabled": "Devre dışı",
+          "summarized": "Özetlenmiş",
+          "omitted": "Atlana",
+          "low": "Düşük",
+          "medium": "Orta",
+          "high": "Yüksek",
+          "xhigh": "Ekstra yüksek",
+          "max": "Maks"
+        }
+      },
+      "validation": {
+        "requiredFields": "* ile işaretli tüm zorunlu alanları doldurun ve bir API key veya ortam değişkeni sağlayın.",
+        "noProvider": "Önce bir özel sağlayıcı seçin."
+      },
+      "footerHint": "Özel modeller yalnızca yapılandırılmış protokol seçeneklerini kullanır. Karsa, bunları çalışma zamanında sağlayıcıya özel istek gövdesine dönüştürür.",
+      "providerAdapter": "Protokol bağdaştırıcısı",
+      "providerAdapterHint": "Karsa'nın kullanması gereken tam istek protokolünü seçin.",
+      "toggle": {
+        "on": "Açık",
+        "off": "Kapalı"
+      },
+      "googleOptions": {
+        "title": "Google parametreleri",
+        "description": "Parametreler Google generationConfig ayarlarına dönüştürülür.",
+        "thinkingLevel": "Düşünme düzeyi",
+        "thinkingLevelHint": "generationConfig.thinkingConfig.thinkingLevel kontrol eder.",
+        "includeThoughts": "Düşünceleri dahil et",
+        "includeThoughtsHint": "generationConfig.thinkingConfig.includeThoughts kontrol eder.",
+        "values": {
+          "default": "Varsayılan",
+          "low": "Düşük",
+          "medium": "Orta",
+          "high": "Yüksek"
+        }
+      },
+      "openrouterOptions": {
+        "title": "OpenRouter parametreleri",
+        "description": "Parametreler OpenRouter reasoning ayarlarına dönüştürülür.",
+        "reasoningEffort": "Akıl yürütme çabası",
+        "reasoningEffortHint": "reasoning.effort kontrol eder.",
+        "values": {
+          "default": "Varsayılan",
+          "low": "Düşük",
+          "medium": "Orta",
+          "high": "Yüksek"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "Özel sağlayıcı",
+      "summary": "Gizli anahtarlar model başına yapılandırılır, {{usable}} / {{total}} kullanılabilir"
+    },
+    "customProviderDialog": {
+      "title": "Özel sağlayıcı ekle",
+      "description": "Burada yalnızca sağlayıcı ID ve adı kaydedilir. Model yapılandırması sonradan gelir.",
+      "providerId": "Sağlayıcı ID",
+      "providerName": "Sağlayıcı adı",
+      "providerNamePlaceholder": "Sağlayıcım",
+      "save": "Sağlayıcıyı kaydet",
+      "validation": {
+        "requiredFields": "Sağlayıcı ID ve adını doldurun."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "Özel sağlayıcı seçenekleri destekleniyor",
+      "oauthLater": "Daha sonra OAuth",
+      "usingEnv": "Ortam değişkeni kullanılıyor",
+      "usingEnvName": "{{env}} kullanılıyor",
+      "connected": "Bağlandı",
+      "missingKey": "Anahtar eksik",
+      "loadingSavedKey": "Kaydedilen anahtar yükleniyor...",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key veya {{env}} kullan",
+      "showKey": "Anahtarı göster",
+      "hideKey": "Anahtarı gizle",
+      "change": "Değiştir",
+      "save": "Kaydet",
+      "disconnect": "Bağlantıyı kes",
+      "disconnectTitle": "Sağlayıcı yapılandırmasını kaldır",
+      "disconnectDescription": "{{provider}} için yerel olarak kaydedilen API key kaldırılsın mı? Bu, sağlayıcıyı veya modellerini silmez. Eşleşen bir ortam değişkeni hala mevcutsa, kullanılabilir olarak görünmeye devam eder.",
+      "disconnectConfirm": "Kaldır"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (OpenAI uyumlu)",
+        "hint": "Üçüncü taraf OpenAI uyumlu ağ geçitleri için. messages, max_tokens, reasoning_effort ve verbosity ile <baseURL>/chat/completions isteği gönderir."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Claude / Anthropic Messages API için. messages, max_tokens, thinking ve output_config ile <baseURL>/messages isteği gönderir."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "Resmi OpenAI Responses API için. input, max_output_tokens, reasoning ve text ile <baseURL>/responses isteği gönderir."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Google Generative AI için. contents ve generationConfig.thinkingConfig ile <baseURL>/models/{model}:streamGenerateContent isteği gönderir."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "OpenRouter için. messages, max_tokens ve reasoning ile <baseURL>/chat/completions isteği gönderir."
+      }
+    }
+  },
+  "personalization": {
+    "title": "Kişiselleştirme",
+    "description": "Karsa'nın kişiselleştirme tercihlerini ve çalışmalarınız genelinde kullandığı bağlamı yönetin."
+  },
+  "instructions": {
+    "title": "Özel Talimatlar",
+    "description": "Her sohbet ve proje için Karsa'ya ek talimatlar ve bağlam verin.",
+    "loading": "Talimatlar yükleniyor...",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor...",
+    "saved": "Özel talimatlar kaydedildi",
+    "pathTooltip": "Talimatlar dosya yolunu göster",
+    "loadFailed": "Özel talimatlar yüklenemedi",
+    "saveFailed": "Özel talimatlar kaydedilemedi"
+  }
+}

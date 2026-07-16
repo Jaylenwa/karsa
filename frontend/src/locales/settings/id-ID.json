@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "Umum",
+    "description": "Konfigurasi pengaturan dasar aplikasi"
+  },
+  "menu": {
+    "general": "Umum",
+    "models": "Model",
+    "mcp": "MCP",
+    "personalization": "Personalisasi",
+    "connectPhone": "Hubungkan Telepon",
+    "archive": "Arsip"
+  },
+  "connectPhone": {
+    "title": "Hubungkan Telepon",
+    "description": "Kendalikan Karsa dari telepon Anda melalui Lark.",
+    "feishu": {
+      "title": "Aplikasi Lark",
+      "description": "Kredensial dari aplikasi Lark buatan sendiri (dengan izin bot + im:message long-connection)."
+    },
+    "wechat": {
+      "title": "Bot WeChat",
+      "description": "Masuk dengan memindai QR menggunakan Tencent iLink untuk mendapatkan token bot yang bertahan lama (disimpan terenkripsi di mesin ini).",
+      "enabledLabel": "Aktifkan WeChat",
+      "enabledDescription": "Hubungkan ke WeChat dan terima pesan dari pengguna yang dipasangkan.",
+      "pairingDescription": "Buat kode pasangan sekali pakai, lalu kirim ke bot di WeChat untuk menambahkan diri Anda ke daftar yang diizinkan.",
+      "qr": {
+        "generate": "Buat kode QR",
+        "generating": "Membuat…",
+        "scan": "Pindai QR dengan WeChat dan konfirmasi login.",
+        "waiting": "Menunggu konfirmasi pindaian…",
+        "expired": "Kode QR kedaluwarsa — silakan buat ulang.",
+        "regenerate": "Buat ulang"
+      },
+      "bound": "Terikat",
+      "unbind": {
+        "button": "Lepaskan WeChat",
+        "title": "Lepaskan WeChat",
+        "description": "Lepaskan kanal WeChat? Ini akan menghapus token bot yang tersimpan dan memutus koneksi."
+      },
+      "toast": {
+        "bound": "WeChat terikat",
+        "loginFailed": "Login QR gagal"
+      }
+    },
+    "telegram": {
+      "title": "Bot Telegram",
+      "description": "Tempel Bot Token dari @BotFather; Karsa menerima pesan melalui polling panjang Telegram Bot API.",
+      "enabledLabel": "Aktifkan Telegram",
+      "enabledDescription": "Hubungkan ke Telegram dan terima pesan dari pengguna yang dipasangkan.",
+      "pairingDescription": "Buat kode pasangan sekali pakai, lalu kirim ke bot di Telegram untuk menambahkan diri Anda ke daftar yang diizinkan.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Masukkan Bot Token",
+        "placeholderSet": "Sudah diatur — biarkan kosong untuk menyimpan",
+        "help": "Buat bot dengan Telegram @BotFather dan tempel token-nya di sini."
+      },
+      "unbind": {
+        "button": "Lepaskan Telegram",
+        "title": "Lepaskan Telegram",
+        "description": "Lepaskan kanal Telegram? Ini akan menghapus Bot Token yang tersimpan dan memutus koneksi."
+      }
+    },
+    "enabled": {
+      "label": "Aktifkan Lark",
+      "description": "Hubungkan ke Lark dan terima pesan dari pengguna yang dipasangkan."
+    },
+    "appId": {
+      "label": "App ID"
+    },
+    "appSecret": {
+      "label": "App Secret",
+      "placeholder": "App secret",
+      "placeholderSet": "Sudah diatur — biarkan kosong untuk menyimpan"
+    },
+    "save": "Simpan & hubungkan",
+    "saving": "Menyimpan…",
+    "status": {
+      "idle": "Belum terhubung",
+      "connecting": "Menghubungkan…",
+      "connected": "Terhubung",
+      "reconnecting": "Menghubungkan ulang…",
+      "disconnected": "Terputus",
+      "error": "Error"
+    },
+    "pairing": {
+      "title": "Kode Pasangan",
+      "description": "Buat kode sekali pakai, lalu kirim ke bot dari Lark untuk menambahkan diri Anda ke daftar yang diizinkan.",
+      "generate": "Buat kode",
+      "generating": "Membuat…",
+      "hint": "Berlaku selama 5 menit, sekali pakai.",
+      "copy": "Salin",
+      "copied": "Disalin"
+    },
+    "allowlist": {
+      "title": "Pengguna Terpasang",
+      "description": "Pengguna yang diizinkan mengendalikan Karsa. Tambahkan melalui kode pasangan; cabut di sini.",
+      "empty": "Belum ada pengguna terpasang. Buat kode pasangan untuk menambahkan.",
+      "refresh": "Segarkan",
+      "revoke": "Cabut"
+    },
+    "unbind": {
+      "button": "Lepaskan Lark",
+      "title": "Lepaskan Lark",
+      "description": "Lepaskan kanal Lark? Ini akan menghapus App ID dan secret yang tersimpan dan memutus koneksi."
+    },
+    "toast": {
+      "saved": "Tersimpan",
+      "saveFailed": "Gagal menyimpan",
+      "codeFailed": "Gagal membuat kode",
+      "revoked": "Dicabut",
+      "revokeFailed": "Gagal mencabut",
+      "unbound": "Dilepaskan",
+      "unbindFailed": "Gagal melepaskan"
+    }
+  },
+  "channels": {
+    "title": "Kanal",
+    "subtitle": "Hubungkan platform chat untuk mengendalikan Karsa dari telepon Anda.",
+    "back": "Kembali",
+    "configure": "Konfigurasi",
+    "bind": "Ikat",
+    "comingSoon": "Segera hadir",
+    "status": {
+      "none": "Belum terhubung",
+      "unpaired": "Perlu pemasangan",
+      "ready": "Siap",
+      "connecting": "Menghubungkan…",
+      "error": "Gagal"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "Chat Diarsipkan",
+    "description": "Lihat chat yang diarsipkan. Mengarsipkan tidak menghapus konten, dan chat dapat dipulihkan kapan saja.",
+    "deleteAll": "Hapus Semua",
+    "unarchive": "Batal Arsip",
+    "delete": "Hapus",
+    "chat": "Chat",
+    "project": "Proyek",
+    "untitled": "Tanpa Judul",
+    "emptyTitle": "Tidak ada chat diarsipkan",
+    "emptyDescription": "Chat yang Anda arsipkan dari menu sesi akan muncul di sini.",
+    "deleteTitle": "Hapus chat yang diarsipkan",
+    "deleteDescription": "Hapus permanen “{{title}}”? Ini tidak dapat dibatalkan.",
+    "deleteConfirm": "Hapus",
+    "deleteAllTitle": "Hapus semua chat yang diarsipkan",
+    "deleteAllDescription": "Hapus permanen {{count}} chat yang diarsipkan? Ini tidak dapat dibatalkan.",
+    "deleteAllConfirm": "Hapus Semua"
+  },
+  "common": {
+    "return": "Kembali ke Chat",
+    "saved": "Pengaturan tersimpan",
+    "saveFailed": "Gagal menyimpan pengaturan",
+    "networkError": "Kesalahan jaringan"
+  },
+  "language": {
+    "label": "Bahasa",
+    "description": "Bahasa Antarmuka Aplikasi",
+    "autoDetect": "Deteksi otomatis"
+  },
+  "permissionProfile": {
+    "label": "Profil Izin",
+    "description": "Pilih profil akses untuk pemanggilan alat",
+    "tooltip": "Izin Default: alat bawaan dapat membuat, mengedit, dan menghapus di dalam ruang kerja; perintah shell dapat menjalankan operasi hanya-baca, sementara perubahan file shell dan kasus batas meminta konfirmasi terlebih dahulu. Tinjau otomatis: aturan yang sama, tetapi permintaan persetujuan biasa ditinjau oleh model terlebih dahulu. Akses Penuh: menghapus pembatasan sistem sementara aturan penolakan eksplisit tetap memblokir.",
+    "default": "Izin Default",
+    "autoReview": "Tinjau otomatis",
+    "fullAccess": "Akses Penuh"
+  },
+  "memory": {
+    "title": "Memori",
+    "description": "Konfigurasi bagaimana Karsa mengumpulkan, menyimpan, dan mengintegrasikan memori.",
+    "autoExtract": {
+      "label": "Ekstraksi Memori Otomatis",
+      "description": "Setelah setiap balasan, panggil model untuk memutuskan apakah akan menyimpan memori jangka panjang. Nonaktif secara default untuk menghemat token.",
+      "tooltip": "Saat nonaktif, Karsa melewatkan panggilan ekstraksi latar tambahan. Selama percakapan, model masih dapat mengikuti aturan memori jangka panjang dan menyimpan informasi penting melalui alat memori."
+    },
+    "reset": {
+      "label": "Reset Memori",
+      "description": "Hapus semua memori Karsa, termasuk memori global dan proyek.",
+      "button": "Reset",
+      "resetting": "Meriset...",
+      "confirmTitle": "Reset semua memori",
+      "confirmDescription": "Hapus semua memori global dan proyek? Ini tidak dapat dibatalkan.",
+      "confirmButton": "Reset",
+      "success": "Memori direset",
+      "failed": "Gagal mereset memori"
+    }
+  },
+  "outputTokens": {
+    "label": "Anggaran Output Diminta",
+    "description": "Mengontrol token maksimum per permintaan. Auto menaikkan anggaran untuk pembuatan file besar dan menjaga sesuai batas model.",
+    "auto": "Auto",
+    "fixed": "Tetap",
+    "modelMax": "Maks model",
+    "capPlaceholder": "batas opsional"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "Ringkasan Gambar Latar",
+      "description": "Saat diaktifkan, Karsa meringkas lampiran gambar baru di latar belakang sehingga model hanya-teks dapat menggunakan konteks gambar nanti. Nonaktif secara default."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Abaikan Jurnal Ruang Kerja",
+      "description": "Satu pola per baris. Path ini dilewati saat membuat checkpoint rollback ruang kerja.",
+      "save": "Simpan"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "Hubungkan alat dan sumber data eksternal.",
+    "servers": {
+      "title": "Server"
+    },
+    "importJson": "Impor JSON",
+    "addServer": "Tambah server",
+    "refresh": "Segarkan",
+    "toolCount": "{{count}} alat",
+    "empty": {
+      "title": "Belum ada server MCP",
+      "description": "Tambahkan server atau impor cuplikan JSON mcpServers yang disalin untuk memulai."
+    },
+    "actions": {
+      "authenticate": "Otentikasi",
+      "connect": "Hubungkan",
+      "disconnect": "Putuskan",
+      "settings": "Pengaturan"
+    },
+    "status": {
+      "disabled": "Dinonaktifkan",
+      "connected": "Terhubung",
+      "connecting": "Menghubungkan",
+      "authRequired": "Otentikasi diperlukan",
+      "error": "Error",
+      "notConnected": "Belum terhubung"
+    },
+    "exposure": {
+      "deferred": "ditangguhkan",
+      "immediate": "segera",
+      "disabled": "dinonaktifkan"
+    },
+    "capabilities": {
+      "summary": "{{tools}} alat · {{resources}} sumber daya · {{prompts}} prompt",
+      "compactCounts": "{{tools}} alat · {{resources}} sumber daya · {{prompts}} prompt",
+      "search": "Cari kapabilitas",
+      "refresh": "Segarkan kapabilitas",
+      "loadFailed": "Gagal memuat kapabilitas MCP",
+      "tabs": {
+        "tools": "Alat",
+        "resources": "Sumber Daya",
+        "prompts": "Prompt"
+      },
+      "noSelectionTitle": "Pilih server MCP",
+      "noSelectionDescription": "Pilih server di sebelah kiri untuk memeriksa alat, sumber daya, dan templat prompt-nya.",
+      "disabledTitle": "Server dinonaktifkan",
+      "disabledDescription": "Aktifkan server ini sebelum memuat kapabilitasnya.",
+      "hiddenTitle": "Kapabilitas dinonaktifkan",
+      "hiddenDescription": "Server ini telah menonaktifkan eksposur, sehingga kapabilitas tidak dimuat.",
+      "authTitle": "Otentikasi diperlukan",
+      "authDescription": "Otentikasi sebelum membaca alat, sumber daya, dan prompt dari server ini.",
+      "loadingTitle": "Memuat kapabilitas",
+      "loadingDescription": "Membaca alat, sumber daya, dan prompt dari server MCP.",
+      "errorTitle": "Gagal memuat kapabilitas",
+      "emptyToolsTitle": "Tidak ada alat",
+      "emptyToolsDescription": "Server ini sedang tidak mengekspos alat.",
+      "emptyResourcesTitle": "Tidak ada sumber daya",
+      "emptyResourcesDescription": "Server ini sedang tidak mengekspos sumber daya.",
+      "emptyPromptsTitle": "Tidak ada prompt",
+      "emptyPromptsDescription": "Server ini sedang tidak mengekspos templat prompt.",
+      "emptySearch": "Tidak ada kapabilitas yang cocok dengan pencarian saat ini."
+    },
+    "fields": {
+      "name": "Nama",
+      "transport": "Transport",
+      "command": "Perintah",
+      "args": "Argumen",
+      "cwd": "Direktori kerja",
+      "url": "URL",
+      "timeoutMs": "Timeout (ms)",
+      "exposure": "Eksposur",
+      "headers": "Header",
+      "env": "Env",
+      "envHeaders": "Env header",
+      "readOnlyTools": "Alat hanya-baca",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "Redirect URL",
+      "authUrl": "Auth URL",
+      "tokenUrl": "Token URL"
+    },
+    "placeholders": {
+      "clientId": "opsional jika DCR didukung",
+      "clientSecret": "biarkan kosong untuk client publik",
+      "redirectUrl": "callback loopback otomatis",
+      "discoveryOverride": "override discovery opsional"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Gunakan otentikasi browser PKCE untuk server MCP jarak jauh yang dilindungi."
+    },
+    "editor": {
+      "addTitle": "Tambah server MCP",
+      "editTitle": "Edit {{name}}",
+      "serverFallback": "server",
+      "description": "Konfigurasi transport dan eksposur untuk satu server MCP.",
+      "enabled": "Diaktifkan",
+      "trustReadOnlyHint": "Percayai readOnlyHint",
+      "delete": "Hapus",
+      "logout": "Keluar",
+      "cancel": "Batal",
+      "saving": "Menyimpan...",
+      "saveServer": "Simpan server"
+    },
+    "import": {
+      "title": "Impor JSON MCP",
+      "description": "Tempel objek mcpServers yang disalin. Komentar JSONC dan koma tambahan di akhir diterima.",
+      "ready": "Siap mengimpor {{count}} server: {{names}}",
+      "previewEmpty": "Tempel objek JSON untuk melihat pratinjau server yang diimpor.",
+      "exampleComment": "// Contoh:",
+      "clear": "Bersihkan",
+      "trustHint": "Hanya simpan JSON dari sumber yang Anda percayai. Menyimpan tidak menjalankan perintah stdio kecuali Anda memilih Simpan & Hubungkan.",
+      "cancel": "Batal",
+      "save": "Simpan",
+      "saveAndConnect": "Simpan & Hubungkan",
+      "errors": {
+        "invalidJson": "JSON MCP tidak valid",
+        "pasteFirst": "Tempel objek JSON mcpServers terlebih dahulu.",
+        "importFailed": "Gagal mengimpor JSON MCP",
+        "nameRequired": "Setiap server MCP yang diimpor memerlukan nama.",
+        "saveServerFailed": "Gagal menyimpan server MCP {{name}}",
+        "connectServerFailed": "Gagal menghubungkan server MCP {{name}}",
+        "configObject": "Konfigurasi MCP harus berupa objek JSON.",
+        "missingServers": "Tidak dapat menemukan mcpServers. Tempel JSON seperti { \"mcpServers\": { \"name\": { ... } } }.",
+        "serverObject": "Server {{name}} harus berupa objek JSON.",
+        "emptyServers": "mcpServers kosong.",
+        "stdioNeedsCommand": "Server {{name}} menggunakan stdio dan memerlukan perintah.",
+        "remoteNeedsUrl": "Server {{name}} menggunakan {{type}} dan memerlukan url."
+      }
+    },
+    "validation": {
+      "nameRequired": "Nama server wajib diisi"
+    },
+    "toast": {
+      "loadFailed": "Gagal memuat server MCP",
+      "saveFailed": "Gagal menyimpan server MCP",
+      "saved": "Server MCP tersimpan",
+      "deleteFailed": "Gagal menghapus server MCP",
+      "deleted": "Server MCP dihapus",
+      "connectFailed": "Gagal menghubungkan server MCP",
+      "disconnectFailed": "Gagal memutuskan server MCP",
+      "updateFailed": "Gagal memperbarui server MCP",
+      "enabledConnectFailed": "Server MCP diaktifkan, tetapi gagal menghubungkan",
+      "disabledDisconnectFailed": "Server MCP dinonaktifkan, tetapi gagal memutuskan",
+      "authenticated": "Server MCP terotentikasi",
+      "oauthStarted": "Otorisasi OAuth dimulai",
+      "authStartFailed": "Gagal memulai otentikasi MCP",
+      "loggedOut": "Server MCP keluar",
+      "logoutFailed": "Gagal keluar dari server MCP",
+      "importConnectFailed": "Tersimpan {{count}} server MCP, tetapi gagal menghubungkan: {{error}}",
+      "importedAndConnected": "Tersimpan dan terhubung {{count}} server MCP",
+      "imported": "Terimpor {{count}} server MCP"
+    }
+  },
+  "models": {
+    "title": "Provider",
+    "addCustom": "Tambah kustom",
+    "addProvider": "Tambah provider",
+    "addModel": "Tambah model",
+    "refresh": "Segarkan",
+    "refreshHint": "Saat model baru dirilis, klik Segarkan di sebelah kanan untuk menyinkronkannya ke Karsa.",
+    "searchProviders": "Cari provider",
+    "searchModels": "Cari model",
+    "modelCount_one": "{{count}} model",
+    "modelCount_other": "{{count}} model",
+    "modelStats": "{{usable}} / {{total}} dapat digunakan",
+    "modelsTitle": "Model {{provider}}",
+    "default": "Default",
+    "use": "Setel default",
+    "defaultModel": {
+      "label": "Model default",
+      "empty": "Tidak ada model default dipilih"
+    },
+    "sections": {
+      "custom": "Kustom",
+      "configured": "Terkonfigurasi",
+      "environment": "Lingkungan",
+      "available": "Tersedia"
+    },
+    "empty": {
+      "noProvidersFound": "Tidak ada provider ditemukan",
+      "noProvidersLoaded": "Tidak ada provider dimuat",
+      "noModels": "Belum ada model di provider ini",
+      "noModelsFound": "Tidak ada model ditemukan"
+    },
+    "badges": {
+      "custom": "kustom"
+    },
+    "capabilities": {
+      "tools": "alat",
+      "reasoning": "penalaran",
+      "vision": "visi",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} ctx",
+      "output": "{{value}} keluar"
+    },
+    "toast": {
+      "providerConnected": "Provider terhubung",
+      "providerAuthFailed": "Gagal menyimpan otentikasi provider",
+      "providerDisconnected": "Konfigurasi provider dihapus",
+      "providerDisconnectFailed": "Gagal menghapus konfigurasi provider",
+      "catalogRefreshed": "Katalog disegarkan",
+      "catalogRefreshFailed": "Gagal menyegarkan katalog",
+      "defaultModelUpdated": "Model default diperbarui",
+      "defaultModelFailed": "Gagal mengganti model",
+      "customModelSaved": "Model kustom tersimpan",
+      "customModelSaveFailed": "Gagal menyimpan model kustom",
+      "customProviderSaved": "Provider kustom tersimpan",
+      "customProviderSaveFailed": "Gagal menyimpan provider kustom",
+      "customProviderDeleted": "Provider kustom dihapus",
+      "customProviderDeleteFailed": "Gagal menghapus provider kustom",
+      "customModelDeleted": "Model kustom dihapus",
+      "customModelDeleteFailed": "Gagal menghapus model kustom"
+    },
+    "delete": {
+      "title": "Hapus model kustom",
+      "description": "Hapus {{provider}}/{{model}}? Ini hanya menghapus entri model kustom Anda.",
+      "confirm": "Hapus"
+    },
+    "deleteProvider": {
+      "title": "Hapus provider kustom",
+      "description": "Hapus {{provider}}? {{count}} model kustom miliknya juga akan dihapus.",
+      "confirm": "Hapus provider"
+    },
+    "customDialog": {
+      "addTitle": "Tambah model kustom",
+      "editTitle": "Edit model kustom",
+      "description": "Tambahkan ke {{provider}}",
+      "providerId": "ID Provider",
+      "providerName": "Nama provider",
+      "providerNamePlaceholder": "Kustom",
+      "endpointUrl": "URL Endpoint",
+      "endpointUrlHint": "URL dasar untuk permintaan model. Karsa menambahkan path protokol yang ditampilkan di pratinjau.",
+      "modelId": "ID Model",
+      "displayName": "Nama tampilan",
+      "displayNamePlaceholder": "Model Kustom Saya",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "Masukkan API key",
+      "apiKeyHint": "Setiap model kustom menyimpan secret-nya sendiri. Anda dapat menggunakan variabel lingkungan sebagai gantinya.",
+      "envVar": "Env var",
+      "envVarHint": "Variabel lingkungan yang dibaca saat runtime, misalnya CUSTOM_API_KEY.",
+      "contextTokens": "Token konteks",
+      "outputTokens": "Token output",
+      "cancel": "Batal",
+      "saving": "Menyimpan...",
+      "saveChanges": "Simpan perubahan",
+      "saveModel": "Simpan model",
+      "requestPreviewLabel": "Pratinjau URL permintaan",
+      "openaiOptions": {
+        "title": "Parameter OpenAI",
+        "description": "Parameter dikonversi berdasarkan protokol: Responses menggunakan reasoning/text; Chat Completions yang kompatibel menggunakan reasoning_effort/verbosity.",
+        "reasoningEffort": "Tingkat penalaran",
+        "reasoningEffortHint": "Mengontrol reasoning.effort / reasoning_effort. Memilih Default mengirim Medium.",
+        "reasoningSummary": "Ringkasan penalaran",
+        "reasoningSummaryHint": "Mengontrol reasoning.summary untuk API Responses. Memilih Default mengirim Auto.",
+        "textVerbosity": "Tingkat verbose teks",
+        "textVerbosityHint": "Mengontrol text.verbosity / verbosity. Memilih Default mengirim Medium.",
+        "values": {
+          "default": "Default",
+          "none": "Tidak ada",
+          "minimal": "Minimal",
+          "low": "Rendah",
+          "medium": "Sedang",
+          "high": "Tinggi",
+          "xhigh": "Sangat tinggi",
+          "auto": "Auto",
+          "detailed": "Detail"
+        }
+      },
+      "anthropicOptions": {
+        "title": "Parameter Claude",
+        "description": "Parameter dikonversi ke pengaturan thinking dan output_config Anthropic Messages API. Model Claude baru biasanya menggunakan Adaptive plus Effort; model thinking lama dapat menggunakan Enabled plus anggaran.",
+        "thinkingType": "Mode thinking",
+        "thinkingTypeHint": "Mengontrol thinking.type. Jika dibiarkan default dan penalaran diaktifkan, Karsa menggunakan Adaptive.",
+        "thinkingDisplay": "Tampilan thinking",
+        "thinkingDisplayHint": "Mengontrol tampilan untuk thinking adaptif. Summarized meminta ringkasan penalaran yang terlihat.",
+        "effort": "Effort output",
+        "effortHint": "Mengontrol output_config.effort. Jika dibiarkan default dan penalaran diaktifkan, Karsa menggunakan High untuk Claude.",
+        "thinkingBudgetTokens": "Anggaran thinking",
+        "thinkingBudgetTokensHint": "Mengontrol budget_tokens untuk thinking yang diaktifkan. Nilai minimum yang direkomendasikan adalah 1024.",
+        "values": {
+          "default": "Default",
+          "adaptive": "Adaptif",
+          "enabled": "Diaktifkan",
+          "disabled": "Dinonaktifkan",
+          "summarized": "Diringkas",
+          "omitted": "Ditiadakan",
+          "low": "Rendah",
+          "medium": "Sedang",
+          "high": "Tinggi",
+          "xhigh": "Sangat tinggi",
+          "max": "Maks"
+        }
+      },
+      "validation": {
+        "requiredFields": "Isi setiap kolom wajib yang ditandai dengan *, dan berikan API key atau env var.",
+        "noProvider": "Pilih provider kustom terlebih dahulu."
+      },
+      "footerHint": "Model kustom hanya menggunakan opsi protokol terstruktur. Karsa mengonversinya menjadi body permintaan spesifik provider saat runtime.",
+      "providerAdapter": "Adapter protokol",
+      "providerAdapterHint": "Pilih protokol permintaan yang tepat yang harus digunakan Karsa.",
+      "toggle": {
+        "on": "Aktif",
+        "off": "Nonaktif"
+      },
+      "googleOptions": {
+        "title": "Parameter Google",
+        "description": "Parameter dikonversi ke pengaturan generationConfig Google.",
+        "thinkingLevel": "Tingkat thinking",
+        "thinkingLevelHint": "Mengontrol generationConfig.thinkingConfig.thinkingLevel.",
+        "includeThoughts": "Sertakan pikiran",
+        "includeThoughtsHint": "Mengontrol generationConfig.thinkingConfig.includeThoughts.",
+        "values": {
+          "default": "Default",
+          "low": "Rendah",
+          "medium": "Sedang",
+          "high": "Tinggi"
+        }
+      },
+      "openrouterOptions": {
+        "title": "Parameter OpenRouter",
+        "description": "Parameter dikonversi ke pengaturan reasoning OpenRouter.",
+        "reasoningEffort": "Tingkat penalaran",
+        "reasoningEffortHint": "Mengontrol reasoning.effort.",
+        "values": {
+          "default": "Default",
+          "low": "Rendah",
+          "medium": "Sedang",
+          "high": "Tinggi"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "Provider kustom",
+      "summary": "Secret dikonfigurasi per model, {{usable}} / {{total}} dapat digunakan"
+    },
+    "customProviderDialog": {
+      "title": "Tambah provider kustom",
+      "description": "Hanya ID provider dan nama yang disimpan di sini. Konfigurasi model menyusul.",
+      "providerId": "ID Provider",
+      "providerName": "Nama provider",
+      "providerNamePlaceholder": "Provider saya",
+      "save": "Simpan provider",
+      "validation": {
+        "requiredFields": "Isi ID provider dan nama."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "Opsi provider kustom didukung",
+      "oauthLater": "OAuth nanti",
+      "usingEnv": "Menggunakan env",
+      "usingEnvName": "Menggunakan {{env}}",
+      "connected": "Terhubung",
+      "missingKey": "Kunci hilang",
+      "loadingSavedKey": "Memuat kunci tersimpan...",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key atau gunakan {{env}}",
+      "showKey": "Tampilkan kunci",
+      "hideKey": "Sembunyikan kunci",
+      "change": "Ubah",
+      "save": "Simpan",
+      "disconnect": "Putuskan",
+      "disconnectTitle": "Hapus konfigurasi provider",
+      "disconnectDescription": "Hapus API key yang tersimpan secara lokal untuk {{provider}}? Ini tidak akan menghapus provider atau modelnya. Jika variabel lingkungan yang cocok masih ada, provider akan tetap terlihat tersedia.",
+      "disconnectConfirm": "Hapus"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (kompatibel OpenAI)",
+        "hint": "Untuk gateway pihak ketiga yang kompatibel dengan OpenAI. Meminta <baseURL>/chat/completions dengan messages, max_tokens, reasoning_effort, dan verbosity."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Untuk API Claude / Anthropic Messages. Meminta <baseURL>/messages dengan messages, max_tokens, thinking, dan output_config."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "Untuk API OpenAI Responses resmi. Meminta <baseURL>/responses dengan input, max_output_tokens, reasoning, dan text."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Untuk Google Generative AI. Meminta <baseURL>/models/{model}:streamGenerateContent dengan contents dan generationConfig.thinkingConfig."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "Untuk OpenRouter. Meminta <baseURL>/chat/completions dengan messages, max_tokens, dan reasoning."
+      }
+    }
+  },
+  "personalization": {
+    "title": "Personalisasi",
+    "description": "Kelola preferensi personalisasi Karsa dan konteks yang digunakan di seluruh pekerjaan Anda."
+  },
+  "instructions": {
+    "title": "Instruksi Kustom",
+    "description": "Beri Karsa instruksi dan konteks tambahan untuk setiap chat dan proyek.",
+    "loading": "Memuat instruksi...",
+    "save": "Simpan",
+    "saving": "Menyimpan...",
+    "saved": "Instruksi kustom tersimpan",
+    "pathTooltip": "Tampilkan path file instruksi",
+    "loadFailed": "Gagal memuat instruksi kustom",
+    "saveFailed": "Gagal menyimpan instruksi kustom"
+  }
+}

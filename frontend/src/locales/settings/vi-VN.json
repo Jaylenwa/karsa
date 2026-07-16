@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "Chung",
+    "description": "Cấu hình cài đặt ứng dụng cơ bản"
+  },
+  "menu": {
+    "general": "Chung",
+    "models": "Mô hình",
+    "mcp": "MCP",
+    "personalization": "Cá nhân hóa",
+    "connectPhone": "Kết nối điện thoại",
+    "archive": "Lưu trữ"
+  },
+  "connectPhone": {
+    "title": "Kết nối điện thoại",
+    "description": "Điều khiển Karsa từ điện thoại qua Lark.",
+    "feishu": {
+      "title": "Ứng dụng Lark",
+      "description": "Thông tin xác thực từ ứng dụng Lark tự xây (cần quyền bot + im:message kết nối dài)."
+    },
+    "wechat": {
+      "title": "Bot WeChat",
+      "description": "Đăng nhập bằng cách quét mã QR với Tencent iLink để lấy bot token lâu dài (được lưu mã hóa trên máy này).",
+      "enabledLabel": "Bật WeChat",
+      "enabledDescription": "Kết nối với WeChat và nhận tin nhắn từ người dùng đã ghép.",
+      "pairingDescription": "Tạo mã ghép một lần, sau đó gửi cho bot trên WeChat để thêm mình vào danh sách cho phép.",
+      "qr": {
+        "generate": "Tạo mã QR",
+        "generating": "Đang tạo…",
+        "scan": "Quét mã QR bằng WeChat và xác nhận đăng nhập.",
+        "waiting": "Đang chờ xác nhận quét…",
+        "expired": "Mã QR đã hết hạn — vui lòng tạo lại.",
+        "regenerate": "Tạo lại"
+      },
+      "bound": "Đã liên kết",
+      "unbind": {
+        "button": "Hủy liên kết WeChat",
+        "title": "Hủy liên kết WeChat",
+        "description": "Hủy liên kết kênh WeChat? Thao tác này sẽ xóa bot token đã lưu và ngắt kết nối."
+      },
+      "toast": {
+        "bound": "WeChat đã liên kết",
+        "loginFailed": "Đăng nhập QR thất bại"
+      }
+    },
+    "telegram": {
+      "title": "Bot Telegram",
+      "description": "Dán Bot Token từ @BotFather; Karsa nhận tin nhắn qua Telegram Bot API long polling.",
+      "enabledLabel": "Bật Telegram",
+      "enabledDescription": "Kết nối với Telegram và nhận tin nhắn từ người dùng đã ghép.",
+      "pairingDescription": "Tạo mã ghép một lần, sau đó gửi cho bot trên Telegram để thêm mình vào danh sách cho phép.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Nhập Bot Token",
+        "placeholderSet": "Đã được đặt — để trống để giữ nguyên",
+        "help": "Tạo bot với Telegram @BotFather và dán token vào đây."
+      },
+      "unbind": {
+        "button": "Hủy liên kết Telegram",
+        "title": "Hủy liên kết Telegram",
+        "description": "Hủy liên kết kênh Telegram? Thao tác này sẽ xóa Bot Token đã lưu và ngắt kết nối."
+      }
+    },
+    "enabled": {
+      "label": "Bật Lark",
+      "description": "Kết nối với Lark và nhận tin nhắn từ người dùng đã ghép."
+    },
+    "appId": {
+      "label": "App ID"
+    },
+    "appSecret": {
+      "label": "App Secret",
+      "placeholder": "App secret",
+      "placeholderSet": "Đã được đặt — để trống để giữ nguyên"
+    },
+    "save": "Lưu & kết nối",
+    "saving": "Đang lưu…",
+    "status": {
+      "idle": "Chưa kết nối",
+      "connecting": "Đang kết nối…",
+      "connected": "Đã kết nối",
+      "reconnecting": "Đang kết nối lại…",
+      "disconnected": "Đã ngắt kết nối",
+      "error": "Lỗi"
+    },
+    "pairing": {
+      "title": "Mã ghép",
+      "description": "Tạo mã một lần, sau đó gửi cho bot từ Lark để thêm mình vào danh sách cho phép.",
+      "generate": "Tạo mã",
+      "generating": "Đang tạo…",
+      "hint": "Có hiệu lực trong 5 phút, dùng một lần.",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép"
+    },
+    "allowlist": {
+      "title": "Người dùng đã ghép",
+      "description": "Người dùng được phép điều khiển Karsa. Thêm qua mã ghép; thu hồi tại đây.",
+      "empty": "Chưa có người dùng đã ghép. Tạo mã ghép để thêm.",
+      "refresh": "Làm mới",
+      "revoke": "Thu hồi"
+    },
+    "unbind": {
+      "button": "Hủy liên kết Lark",
+      "title": "Hủy liên kết Lark",
+      "description": "Hủy liên kết kênh Lark? Thao tác này sẽ xóa App ID và secret đã lưu và ngắt kết nối."
+    },
+    "toast": {
+      "saved": "Đã lưu",
+      "saveFailed": "Lưu thất bại",
+      "codeFailed": "Tạo mã thất bại",
+      "revoked": "Đã thu hồi",
+      "revokeFailed": "Thu hồi thất bại",
+      "unbound": "Đã hủy liên kết",
+      "unbindFailed": "Hủy liên kết thất bại"
+    }
+  },
+  "channels": {
+    "title": "Kênh",
+    "subtitle": "Kết nối nền tảng chat để điều khiển Karsa từ điện thoại.",
+    "back": "Quay lại",
+    "configure": "Cấu hình",
+    "bind": "Liên kết",
+    "comingSoon": "Sắp ra mắt",
+    "status": {
+      "none": "Chưa kết nối",
+      "unpaired": "Cần ghép",
+      "ready": "Sẵn sàng",
+      "connecting": "Đang kết nối…",
+      "error": "Thất bại"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "Chat đã lưu trữ",
+    "description": "Xem các chat đã lưu trữ. Lưu trữ không xóa nội dung, và chat có thể được khôi phục bất cứ lúc nào.",
+    "deleteAll": "Xóa tất cả",
+    "unarchive": "Bỏ lưu trữ",
+    "delete": "Xóa",
+    "chat": "Chat",
+    "project": "Dự án",
+    "untitled": "Không tiêu đề",
+    "emptyTitle": "Không có chat đã lưu trữ",
+    "emptyDescription": "Các chat bạn lưu trữ từ menu phiên sẽ xuất hiện tại đây.",
+    "deleteTitle": "Xóa chat đã lưu trữ",
+    "deleteDescription": "Xóa vĩnh viễn \"{{title}}\"? Không thể hoàn tác.",
+    "deleteConfirm": "Xóa",
+    "deleteAllTitle": "Xóa tất cả chat đã lưu trữ",
+    "deleteAllDescription": "Xóa vĩnh viễn {{count}} chat đã lưu trữ? Không thể hoàn tác.",
+    "deleteAllConfirm": "Xóa tất cả"
+  },
+  "common": {
+    "return": "Quay lại Chat",
+    "saved": "Đã lưu cài đặt",
+    "saveFailed": "Lưu cài đặt thất bại",
+    "networkError": "Lỗi mạng"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "description": "Ngôn ngữ giao diện ứng dụng",
+    "autoDetect": "Tự động phát hiện"
+  },
+  "permissionProfile": {
+    "label": "Hồ sơ quyền",
+    "description": "Chọn hồ sơ truy cập cho lệnh gọi công cụ",
+    "tooltip": "Quyền mặc định: công cụ tệp tích hợp có thể tạo, chỉnh sửa và xóa trong không gian làm việc; lệnh shell có thể chạy thao tác chỉ đọc, trong khi thay đổi tệp shell và trường hợp biên sẽ hỏi trước. Tự động xem xét: cùng quy tắc, nhưng lời nhắc phê duyệt thông thường sẽ được mô hình xem xét trước. Toàn quyền: bỏ các hạn chế hệ thống trong khi các quy tắc từ chối rõ ràng vẫn chặn.",
+    "default": "Quyền mặc định",
+    "autoReview": "Tự động xem xét",
+    "fullAccess": "Toàn quyền"
+  },
+  "memory": {
+    "title": "Bộ nhớ",
+    "description": "Cấu hình cách Karsa thu thập, lưu giữ và tích hợp bộ nhớ.",
+    "autoExtract": {
+      "label": "Trích xuất bộ nhớ tự động",
+      "description": "Sau mỗi phản hồi, gọi mô hình để quyết định có lưu bộ nhớ dài hạn hay không. Mặc định tắt để tiết kiệm token.",
+      "tooltip": "Khi tắt, Karsa bỏ qua lệnh trích xuất nền. Trong cuộc trò chuyện, mô hình vẫn có thể tuân theo quy tắc bộ nhớ dài hạn và lưu thông tin quan trọng qua công cụ bộ nhớ."
+    },
+    "reset": {
+      "label": "Đặt lại bộ nhớ",
+      "description": "Xóa tất cả bộ nhớ Karsa, bao gồm bộ nhớ toàn cục và dự án.",
+      "button": "Đặt lại",
+      "resetting": "Đang đặt lại...",
+      "confirmTitle": "Đặt lại toàn bộ bộ nhớ",
+      "confirmDescription": "Xóa tất cả bộ nhớ toàn cục và dự án? Không thể hoàn tác.",
+      "confirmButton": "Đặt lại",
+      "success": "Bộ nhớ đã được đặt lại",
+      "failed": "Đặt lại bộ nhớ thất bại"
+    }
+  },
+  "outputTokens": {
+    "label": "Ngân sách đầu ra yêu cầu",
+    "description": "Điều khiển số token tối đa mỗi yêu cầu. Tự động tăng ngân sách khi tạo tệp lớn và giới hạn theo mô hình.",
+    "auto": "Tự động",
+    "fixed": "Cố định",
+    "modelMax": "Tối đa theo mô hình",
+    "capPlaceholder": "giới hạn tùy chọn"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "Tóm tắt hình ảnh nền",
+      "description": "Khi bật, Karsa tóm tắt hình ảnh đính kèm mới trong nền để các mô hình chỉ văn bản có thể sử dụng ngữ cảnh hình ảnh sau này. Mặc định tắt."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Bỏ qua nhật ký không gian làm việc",
+      "description": "Mỗi dòng một mẫu. Các đường dẫn này bị bỏ qua khi tạo điểm khôi phục không gian làm việc.",
+      "save": "Lưu"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "Kết nối công cụ và nguồn dữ liệu bên ngoài.",
+    "servers": {
+      "title": "Máy chủ"
+    },
+    "importJson": "Nhập JSON",
+    "addServer": "Thêm máy chủ",
+    "refresh": "Làm mới",
+    "toolCount": "{{count}} công cụ",
+    "empty": {
+      "title": "Chưa có máy chủ MCP",
+      "description": "Thêm máy chủ hoặc nhập đoạn JSON mcpServers đã sao chép để bắt đầu."
+    },
+    "actions": {
+      "authenticate": "Xác thực",
+      "connect": "Kết nối",
+      "disconnect": "Ngắt kết nối",
+      "settings": "Cài đặt"
+    },
+    "status": {
+      "disabled": "Đã tắt",
+      "connected": "Đã kết nối",
+      "connecting": "Đang kết nối",
+      "authRequired": "Cần xác thực",
+      "error": "Lỗi",
+      "notConnected": "Chưa kết nối"
+    },
+    "exposure": {
+      "deferred": "trì hoãn",
+      "immediate": "ngay lập tức",
+      "disabled": "đã tắt"
+    },
+    "capabilities": {
+      "summary": "{{tools}} công cụ · {{resources}} tài nguyên · {{prompts}} prompt",
+      "compactCounts": "{{tools}} công cụ · {{resources}} tài nguyên · {{prompts}} prompt",
+      "search": "Tìm kiếm khả năng",
+      "refresh": "Làm mới khả năng",
+      "loadFailed": "Tải khả năng MCP thất bại",
+      "tabs": {
+        "tools": "Công cụ",
+        "resources": "Tài nguyên",
+        "prompts": "Prompt"
+      },
+      "noSelectionTitle": "Chọn máy chủ MCP",
+      "noSelectionDescription": "Chọn máy chủ bên trái để xem công cụ, tài nguyên và mẫu prompt của nó.",
+      "disabledTitle": "Máy chủ đã tắt",
+      "disabledDescription": "Bật máy chủ này trước khi tải khả năng của nó.",
+      "hiddenTitle": "Khả năng đã tắt",
+      "hiddenDescription": "Máy chủ này đã tắt hiển thị, nên khả năng không được tải.",
+      "authTitle": "Cần xác thực",
+      "authDescription": "Xác thực trước khi đọc công cụ, tài nguyên và prompt từ máy chủ này.",
+      "loadingTitle": "Đang tải khả năng",
+      "loadingDescription": "Đang đọc công cụ, tài nguyên và prompt từ máy chủ MCP.",
+      "errorTitle": "Tải khả năng thất bại",
+      "emptyToolsTitle": "Không có công cụ",
+      "emptyToolsDescription": "Máy chủ này hiện không cung cấp công cụ nào.",
+      "emptyResourcesTitle": "Không có tài nguyên",
+      "emptyResourcesDescription": "Máy chủ này hiện không cung cấp tài nguyên nào.",
+      "emptyPromptsTitle": "Không có prompt",
+      "emptyPromptsDescription": "Máy chủ này hiện không cung cấp mẫu prompt nào.",
+      "emptySearch": "Không có khả năng nào khớp với tìm kiếm hiện tại."
+    },
+    "fields": {
+      "name": "Tên",
+      "transport": "Giao thức truyền",
+      "command": "Lệnh",
+      "args": "Tham số",
+      "cwd": "Thư mục làm việc",
+      "url": "URL",
+      "timeoutMs": "Timeout ms",
+      "exposure": "Hiển thị",
+      "headers": "Tiêu đề",
+      "env": "Biến môi trường",
+      "envHeaders": "Tiêu đề môi trường",
+      "readOnlyTools": "Công cụ chỉ đọc",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Scopes",
+      "redirectUrl": "URL chuyển hướng",
+      "authUrl": "Auth URL",
+      "tokenUrl": "Token URL"
+    },
+    "placeholders": {
+      "clientId": "tùy chọn khi DCR được hỗ trợ",
+      "clientSecret": "để trống cho public client",
+      "redirectUrl": "tự động gọi lại loopback",
+      "discoveryOverride": "ghi đè discovery tùy chọn"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Sử dụng xác thực trình duyệt PKCE cho máy chủ MCP từ xa được bảo vệ."
+    },
+    "editor": {
+      "addTitle": "Thêm máy chủ MCP",
+      "editTitle": "Chỉnh sửa {{name}}",
+      "serverFallback": "máy chủ",
+      "description": "Cấu hình giao thức truyền và hiển thị cho một máy chủ MCP đơn lẻ.",
+      "enabled": "Đã bật",
+      "trustReadOnlyHint": "Trust readOnlyHint",
+      "delete": "Xóa",
+      "logout": "Đăng xuất",
+      "cancel": "Hủy",
+      "saving": "Đang lưu...",
+      "saveServer": "Lưu máy chủ"
+    },
+    "import": {
+      "title": "Nhập MCP JSON",
+      "description": "Dán một đối tượng mcpServers đã sao chép. Bình luận JSONC và dấu phẩy cuối dòng được chấp nhận.",
+      "ready": "Sẵn sàng nhập {{count}} máy chủ: {{names}}",
+      "previewEmpty": "Dán một đối tượng JSON để xem trước các máy chủ đã nhập.",
+      "exampleComment": "// Ví dụ:",
+      "clear": "Xóa",
+      "trustHint": "Chỉ lưu JSON từ các nguồn bạn tin cậy. Lưu không chạy lệnh stdio trừ khi bạn chọn Lưu & Kết nối.",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "saveAndConnect": "Lưu & Kết nối",
+      "errors": {
+        "invalidJson": "MCP JSON không hợp lệ",
+        "pasteFirst": "Dán một đối tượng JSON mcpServers trước.",
+        "importFailed": "Nhập MCP JSON thất bại",
+        "nameRequired": "Mọi máy chủ MCP được nhập cần một tên.",
+        "saveServerFailed": "Lưu máy chủ MCP {{name}} thất bại",
+        "connectServerFailed": "Kết nối máy chủ MCP {{name}} thất bại",
+        "configObject": "Cấu hình MCP phải là một đối tượng JSON.",
+        "missingServers": "Không tìm thấy mcpServers. Dán JSON dạng { \"mcpServers\": { \"name\": { ... } } }.",
+        "serverObject": "Máy chủ {{name}} phải là một đối tượng JSON.",
+        "emptyServers": "mcpServers trống.",
+        "stdioNeedsCommand": "Máy chủ {{name}} dùng stdio và cần một lệnh.",
+        "remoteNeedsUrl": "Máy chủ {{name}} dùng {{type}} và cần một url."
+      }
+    },
+    "validation": {
+      "nameRequired": "Tên máy chủ là bắt buộc"
+    },
+    "toast": {
+      "loadFailed": "Tải máy chủ MCP thất bại",
+      "saveFailed": "Lưu máy chủ MCP thất bại",
+      "saved": "Đã lưu máy chủ MCP",
+      "deleteFailed": "Xóa máy chủ MCP thất bại",
+      "deleted": "Đã xóa máy chủ MCP",
+      "connectFailed": "Kết nối máy chủ MCP thất bại",
+      "disconnectFailed": "Ngắt kết nối máy chủ MCP thất bại",
+      "updateFailed": "Cập nhật máy chủ MCP thất bại",
+      "enabledConnectFailed": "Máy chủ MCP đã bật, nhưng kết nối thất bại",
+      "disabledDisconnectFailed": "Máy chủ MCP đã tắt, nhưng ngắt kết nối thất bại",
+      "authenticated": "Máy chủ MCP đã xác thực",
+      "oauthStarted": "Đã bắt đầu ủy quyền OAuth",
+      "authStartFailed": "Bắt đầu xác thực MCP thất bại",
+      "loggedOut": "Máy chủ MCP đã đăng xuất",
+      "logoutFailed": "Đăng xuất máy chủ MCP thất bại",
+      "importConnectFailed": "Đã lưu {{count}} máy chủ MCP, nhưng kết nối thất bại: {{error}}",
+      "importedAndConnected": "Đã lưu và kết nối {{count}} máy chủ MCP",
+      "imported": "Đã nhập {{count}} máy chủ MCP"
+    }
+  },
+  "models": {
+    "title": "Nhà cung cấp",
+    "addCustom": "Thêm tùy chỉnh",
+    "addProvider": "Thêm nhà cung cấp",
+    "addModel": "Thêm mô hình",
+    "refresh": "Làm mới",
+    "refreshHint": "Khi có mô hình mới được phát hành, nhấn Làm mới bên phải để đồng bộ với Karsa.",
+    "searchProviders": "Tìm nhà cung cấp",
+    "searchModels": "Tìm mô hình",
+    "modelCount_one": "{{count}} mô hình",
+    "modelCount_other": "{{count}} mô hình",
+    "modelStats": "{{usable}} / {{total}} khả dụng",
+    "modelsTitle": "Mô hình {{provider}}",
+    "default": "Mặc định",
+    "use": "Đặt mặc định",
+    "defaultModel": {
+      "label": "Mô hình mặc định",
+      "empty": "Chưa chọn mô hình mặc định"
+    },
+    "sections": {
+      "custom": "Tùy chỉnh",
+      "configured": "Đã cấu hình",
+      "environment": "Môi trường",
+      "available": "Khả dụng"
+    },
+    "empty": {
+      "noProvidersFound": "Không tìm thấy nhà cung cấp",
+      "noProvidersLoaded": "Chưa tải nhà cung cấp",
+      "noModels": "Chưa có mô hình trong nhà cung cấp này",
+      "noModelsFound": "Không tìm thấy mô hình"
+    },
+    "badges": {
+      "custom": "tùy chỉnh"
+    },
+    "capabilities": {
+      "tools": "công cụ",
+      "reasoning": "suy luận",
+      "vision": "thị giác",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} ctx",
+      "output": "{{value}} ra"
+    },
+    "toast": {
+      "providerConnected": "Nhà cung cấp đã kết nối",
+      "providerAuthFailed": "Lưu xác thực nhà cung cấp thất bại",
+      "providerDisconnected": "Đã xóa cấu hình nhà cung cấp",
+      "providerDisconnectFailed": "Xóa cấu hình nhà cung cấp thất bại",
+      "catalogRefreshed": "Đã làm mới danh mục",
+      "catalogRefreshFailed": "Làm mới danh mục thất bại",
+      "defaultModelUpdated": "Đã cập nhật mô hình mặc định",
+      "defaultModelFailed": "Chuyển mô hình thất bại",
+      "customModelSaved": "Đã lưu mô hình tùy chỉnh",
+      "customModelSaveFailed": "Lưu mô hình tùy chỉnh thất bại",
+      "customProviderSaved": "Đã lưu nhà cung cấp tùy chỉnh",
+      "customProviderSaveFailed": "Lưu nhà cung cấp tùy chỉnh thất bại",
+      "customProviderDeleted": "Đã xóa nhà cung cấp tùy chỉnh",
+      "customProviderDeleteFailed": "Xóa nhà cung cấp tùy chỉnh thất bại",
+      "customModelDeleted": "Đã xóa mô hình tùy chỉnh",
+      "customModelDeleteFailed": "Xóa mô hình tùy chỉnh thất bại"
+    },
+    "delete": {
+      "title": "Xóa mô hình tùy chỉnh",
+      "description": "Xóa {{provider}}/{{model}}? Thao tác này chỉ xóa mục mô hình tùy chỉnh của bạn.",
+      "confirm": "Xóa"
+    },
+    "deleteProvider": {
+      "title": "Xóa nhà cung cấp tùy chỉnh",
+      "description": "Xóa {{provider}}? {{count}} mô hình tùy chỉnh của nó cũng sẽ bị xóa.",
+      "confirm": "Xóa nhà cung cấp"
+    },
+    "customDialog": {
+      "addTitle": "Thêm mô hình tùy chỉnh",
+      "editTitle": "Chỉnh sửa mô hình tùy chỉnh",
+      "description": "Thêm vào {{provider}}",
+      "providerId": "Provider ID",
+      "providerName": "Tên nhà cung cấp",
+      "providerNamePlaceholder": "Tùy chỉnh",
+      "endpointUrl": "Endpoint URL",
+      "endpointUrlHint": "URL cơ sở cho yêu cầu mô hình. Karsa thêm đường dẫn giao thức hiển thị trong xem trước.",
+      "modelId": "Model ID",
+      "displayName": "Tên hiển thị",
+      "displayNamePlaceholder": "Mô hình tùy chỉnh của tôi",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "Nhập API key",
+      "apiKeyHint": "Mỗi mô hình tùy chỉnh lưu secret riêng. Bạn có thể dùng biến môi trường thay thế.",
+      "envVar": "Biến môi trường",
+      "envVarHint": "Biến môi trường được đọc lúc chạy, ví dụ CUSTOM_API_KEY.",
+      "contextTokens": "Token ngữ cảnh",
+      "outputTokens": "Token đầu ra",
+      "cancel": "Hủy",
+      "saving": "Đang lưu...",
+      "saveChanges": "Lưu thay đổi",
+      "saveModel": "Lưu mô hình",
+      "requestPreviewLabel": "Xem trước URL yêu cầu",
+      "openaiOptions": {
+        "title": "Tham số OpenAI",
+        "description": "Tham số được chuyển đổi theo giao thức: Responses dùng reasoning/text; Chat Completions tương thích dùng reasoning_effort/verbosity.",
+        "reasoningEffort": "Mức suy luận",
+        "reasoningEffortHint": "Điều khiển reasoning.effort / reasoning_effort. Chọn Mặc định sẽ gửi Medium.",
+        "reasoningSummary": "Tóm tắt suy luận",
+        "reasoningSummaryHint": "Điều khiển reasoning.summary cho API Responses. Chọn Mặc định sẽ gửi Auto.",
+        "textVerbosity": "Độ chi tiết văn bản",
+        "textVerbosityHint": "Điều khiển text.verbosity / verbosity. Chọn Mặc định sẽ gửi Medium.",
+        "values": {
+          "default": "Mặc định",
+          "none": "Không",
+          "minimal": "Tối thiểu",
+          "low": "Thấp",
+          "medium": "Trung bình",
+          "high": "Cao",
+          "xhigh": "Rất cao",
+          "auto": "Tự động",
+          "detailed": "Chi tiết"
+        }
+      },
+      "anthropicOptions": {
+        "title": "Tham số Claude",
+        "description": "Tham số được chuyển đổi thành cài đặt thinking và output_config của Anthropic Messages API. Mô hình Claude mới thường dùng Adaptive và Effort; mô hình thinking cũ có thể dùng Enabled và budget.",
+        "thinkingType": "Chế độ thinking",
+        "thinkingTypeHint": "Điều khiển thinking.type. Nếu để mặc định và suy luận được bật, Karsa dùng Adaptive.",
+        "thinkingDisplay": "Hiển thị thinking",
+        "thinkingDisplayHint": "Điều khiển hiển thị cho thinking thích ứng. Summarized yêu cầu tóm tắt suy luận có thể nhìn thấy.",
+        "effort": "Mức đầu ra",
+        "effortHint": "Điều khiển output_config.effort. Nếu để mặc định và suy luận được bật, Karsa dùng High cho Claude.",
+        "thinkingBudgetTokens": "Ngân sách thinking",
+        "thinkingBudgetTokensHint": "Điều khiển budget_tokens cho thinking bật. Giá trị tối thiểu khuyến nghị là 1024.",
+        "values": {
+          "default": "Mặc định",
+          "adaptive": "Thích ứng",
+          "enabled": "Bật",
+          "disabled": "Tắt",
+          "summarized": "Tóm tắt",
+          "omitted": "Bỏ qua",
+          "low": "Thấp",
+          "medium": "Trung bình",
+          "high": "Cao",
+          "xhigh": "Rất cao",
+          "max": "Tối đa"
+        }
+      },
+      "validation": {
+        "requiredFields": "Điền mọi trường bắt buộc được đánh dấu *, và cung cấp API key hoặc biến môi trường.",
+        "noProvider": "Chọn nhà cung cấp tùy chỉnh trước."
+      },
+      "footerHint": "Mô hình tùy chỉnh chỉ dùng tùy chọn giao thức có cấu trúc. Karsa chuyển đổi chúng thành phần thân yêu cầu theo nhà cung cấp lúc chạy.",
+      "providerAdapter": "Bộ chuyển đổi giao thức",
+      "providerAdapterHint": "Chọn giao thức yêu cầu chính xác mà Karsa nên dùng.",
+      "toggle": {
+        "on": "Bật",
+        "off": "Tắt"
+      },
+      "googleOptions": {
+        "title": "Tham số Google",
+        "description": "Tham số được chuyển đổi thành cài đặt Google generationConfig.",
+        "thinkingLevel": "Mức thinking",
+        "thinkingLevelHint": "Điều khiển generationConfig.thinkingConfig.thinkingLevel.",
+        "includeThoughts": "Bao gồm thoughts",
+        "includeThoughtsHint": "Điều khiển generationConfig.thinkingConfig.includeThoughts.",
+        "values": {
+          "default": "Mặc định",
+          "low": "Thấp",
+          "medium": "Trung bình",
+          "high": "Cao"
+        }
+      },
+      "openrouterOptions": {
+        "title": "Tham số OpenRouter",
+        "description": "Tham số được chuyển đổi thành cài đặt reasoning của OpenRouter.",
+        "reasoningEffort": "Mức suy luận",
+        "reasoningEffortHint": "Điều khiển reasoning.effort.",
+        "values": {
+          "default": "Mặc định",
+          "low": "Thấp",
+          "medium": "Trung bình",
+          "high": "Cao"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "Nhà cung cấp tùy chỉnh",
+      "summary": "Secret được cấu hình theo mô hình, {{usable}} / {{total}} khả dụng"
+    },
+    "customProviderDialog": {
+      "title": "Thêm nhà cung cấp tùy chỉnh",
+      "description": "Chỉ provider ID và tên được lưu ở đây. Cấu hình mô hình ở bước tiếp theo.",
+      "providerId": "Provider ID",
+      "providerName": "Tên nhà cung cấp",
+      "providerNamePlaceholder": "Nhà cung cấp của tôi",
+      "save": "Lưu nhà cung cấp",
+      "validation": {
+        "requiredFields": "Điền provider ID và tên."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "Tùy chọn nhà cung cấp tùy chỉnh được hỗ trợ",
+      "oauthLater": "OAuth sau",
+      "usingEnv": "Đang dùng biến môi trường",
+      "usingEnvName": "Đang dùng {{env}}",
+      "connected": "Đã kết nối",
+      "missingKey": "Thiếu key",
+      "loadingSavedKey": "Đang tải key đã lưu...",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key hoặc dùng {{env}}",
+      "showKey": "Hiện key",
+      "hideKey": "Ẩn key",
+      "change": "Thay đổi",
+      "save": "Lưu",
+      "disconnect": "Ngắt kết nối",
+      "disconnectTitle": "Xóa cấu hình nhà cung cấp",
+      "disconnectDescription": "Xóa API key đã lưu cục bộ cho {{provider}}? Thao tác này sẽ không xóa nhà cung cấp hoặc mô hình của nó. Nếu biến môi trường khớp vẫn tồn tại, nó vẫn sẽ hiển thị là khả dụng.",
+      "disconnectConfirm": "Xóa"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (tương thích OpenAI)",
+        "hint": "Cho cổng bên thứ ba tương thích OpenAI. Yêu cầu <baseURL>/chat/completions với messages, max_tokens, reasoning_effort, và verbosity."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Cho Claude / Anthropic Messages API. Yêu cầu <baseURL>/messages với messages, max_tokens, thinking, và output_config."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "Cho API OpenAI Responses chính thức. Yêu cầu <baseURL>/responses với input, max_output_tokens, reasoning, và text."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Cho Google Generative AI. Yêu cầu <baseURL>/models/{model}:streamGenerateContent với contents và generationConfig.thinkingConfig."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "Cho OpenRouter. Yêu cầu <baseURL>/chat/completions với messages, max_tokens, và reasoning."
+      }
+    }
+  },
+  "personalization": {
+    "title": "Cá nhân hóa",
+    "description": "Quản lý tùy chọn cá nhân hóa của Karsa và ngữ cảnh nó sử dụng trong công việc của bạn."
+  },
+  "instructions": {
+    "title": "Hướng dẫn tùy chỉnh",
+    "description": "Cung cấp cho Karsa các hướng dẫn và ngữ cảnh bổ sung cho mỗi chat và dự án.",
+    "loading": "Đang tải hướng dẫn...",
+    "save": "Lưu",
+    "saving": "Đang lưu...",
+    "saved": "Đã lưu hướng dẫn tùy chỉnh",
+    "pathTooltip": "Hiện đường dẫn tệp hướng dẫn",
+    "loadFailed": "Tải hướng dẫn tùy chỉnh thất bại",
+    "saveFailed": "Lưu hướng dẫn tùy chỉnh thất bại"
+  }
+}

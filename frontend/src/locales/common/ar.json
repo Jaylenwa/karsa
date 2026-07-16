@@ -1,0 +1,24 @@
+{
+  "cancel": "إلغاء",
+  "confirm": "تأكيد",
+  "delete": "حذف",
+  "loading": "جارٍ التحميل...",
+  "irreversible": "لا يمكن التراجع عن هذا الإجراء",
+  "mcp": {
+    "serverFallback": "خادم MCP",
+    "authRequired": "يتطلب {{server}}{{host}} تفويض OAuth",
+    "resolveFailed": "تعذّر حل طلب MCP",
+    "requestFrom": "طلب MCP من {{server}}",
+    "needsInput": "يحتاج خادم MCP إلى إدخالك.",
+    "externalAuthorization": "تفويض خارجي",
+    "thisSite": "هذا الموقع",
+    "openSiteQuestion": "هل تريد فتح {{host}} في متصفحك؟",
+    "confirmRequest": "أكّد هذا الطلب للمتابعة.",
+    "decline": "رفض",
+    "openBrowser": "فتح المتصفح",
+    "submit": "إرسال",
+    "select": "تحديد",
+    "enabled": "مفعّل",
+    "disabled": "معطّل"
+  }
+}

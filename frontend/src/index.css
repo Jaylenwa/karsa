@@ -318,3 +318,16 @@
 .no-drag {
   --wails-draggable: no-drag;
 }
+
+/* ---- RTL (Arabic) support ---- */
+
+/* Force LTR for code blocks, terminals, diffs, and inline code */
+[dir="rtl"] .shiki-wrapper,
+[dir="rtl"] pre,
+[dir="rtl"] code,
+[dir="rtl"] .xterm,
+[dir="rtl"] .xterm-screen,
+[dir="rtl"] .font-mono {
+  direction: ltr;
+  text-align: left;
+}

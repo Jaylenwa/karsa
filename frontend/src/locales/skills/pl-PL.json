@@ -1,0 +1,20 @@
+{
+  "installed": "Zainstalowane",
+  "shared": "Udostępnione",
+  "createSkill": "Utwórz umiejętność",
+  "discoverTitle": "Odkryj umiejętności",
+  "discoverSubtitle": "Poznaj zaawansowane umiejętności, które zwiększą możliwości Karsy",
+  "searchPlaceholder": "Szukaj umiejętności…",
+  "skillCount": "Umiejętności: {{count}}",
+  "sectionInstalled": "Zainstalowane umiejętności",
+  "sectionShared": "Udostępnione umiejętności",
+  "sectionBuiltIn": "Wbudowane umiejętności",
+  "emptyTitle": "Brak umiejętności",
+  "emptySubtitle": "Wyszukaj inne słowa kluczowe lub prześlij nową umiejętność",
+  "uninstall": "Odinstaluj",
+  "install": "Zainstaluj",
+  "enableSkill": "Włącz umiejętność",
+  "disableSkill": "Wyłącz umiejętność",
+  "enabled": "Włączone",
+  "disabled": "Wyłączone"
+}

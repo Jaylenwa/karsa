@@ -124,7 +124,7 @@ function isMarkdownFile(filePath: string | null): boolean {
 
 function SourcePreview({ lines, highlighted }: { lines: string[]; highlighted: HighlightResult | null }) {
   return (
-    <div className="flex min-w-max py-3 font-mono text-[12px] leading-5 text-foreground">
+    <div dir="ltr" className="flex min-w-max py-3 font-mono text-[12px] leading-5 text-foreground">
       <div className="sticky left-0 z-10 w-10 shrink-0 select-none bg-[#ffffff] px-2 text-right text-muted-foreground/55 dark:bg-[#0d1117]">
         {lines.map((_, index) => (
           <div key={index} className="h-5">

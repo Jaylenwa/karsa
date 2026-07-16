@@ -1,0 +1,24 @@
+{
+  "cancel": "Hủy",
+  "confirm": "Xác nhận",
+  "delete": "Xóa",
+  "loading": "Đang tải...",
+  "irreversible": "Không thể hoàn tác thao tác này",
+  "mcp": {
+    "serverFallback": "Máy chủ MCP",
+    "authRequired": "{{server}}{{host}} cần được cấp quyền OAuth",
+    "resolveFailed": "Không thể xử lý yêu cầu MCP",
+    "requestFrom": "Yêu cầu MCP từ {{server}}",
+    "needsInput": "Máy chủ MCP cần thông tin từ bạn.",
+    "externalAuthorization": "Cấp quyền bên ngoài",
+    "thisSite": "trang web này",
+    "openSiteQuestion": "Mở {{host}} trong trình duyệt?",
+    "confirmRequest": "Xác nhận yêu cầu này để tiếp tục.",
+    "decline": "Từ chối",
+    "openBrowser": "Mở trình duyệt",
+    "submit": "Gửi",
+    "select": "Chọn",
+    "enabled": "Đã bật",
+    "disabled": "Đã tắt"
+  }
+}

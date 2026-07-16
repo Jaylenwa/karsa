@@ -1,0 +1,24 @@
+{
+  "cancel": "Batal",
+  "confirm": "Konfirmasi",
+  "delete": "Hapus",
+  "loading": "Memuat...",
+  "irreversible": "Tindakan ini tidak dapat dibatalkan",
+  "mcp": {
+    "serverFallback": "Server MCP",
+    "authRequired": "{{server}}{{host}} memerlukan otorisasi OAuth",
+    "resolveFailed": "Gagal menyelesaikan permintaan MCP",
+    "requestFrom": "Permintaan MCP dari {{server}}",
+    "needsInput": "Server MCP memerlukan masukan Anda.",
+    "externalAuthorization": "Otorisasi eksternal",
+    "thisSite": "situs ini",
+    "openSiteQuestion": "Buka {{host}} di browser?",
+    "confirmRequest": "Konfirmasikan permintaan ini untuk melanjutkan.",
+    "decline": "Tolak",
+    "openBrowser": "Buka Browser",
+    "submit": "Kirim",
+    "select": "Pilih",
+    "enabled": "Diaktifkan",
+    "disabled": "Dinonaktifkan"
+  }
+}

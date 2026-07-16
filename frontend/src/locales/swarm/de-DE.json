@@ -1,0 +1,10 @@
+{
+  "title": "Sub-Agenten",
+  "toggle": "Laufende Sub-Agenten anzeigen",
+  "running": "{{count}} aktiv",
+  "empty": "Keine laufenden Sub-Agenten",
+  "messagePlaceholder": "Nachricht senden …",
+  "send": "Nachricht senden",
+  "shutdown": "Beenden anfordern",
+  "shutdownReason": "Vom Benutzer im Sub-Agenten-Bereich angefordert"
+}

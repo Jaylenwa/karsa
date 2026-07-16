@@ -1,0 +1,20 @@
+{
+  "installed": "Instaladas",
+  "shared": "Compartidas",
+  "createSkill": "Crear habilidad",
+  "discoverTitle": "Descubrir habilidades",
+  "discoverSubtitle": "Explora habilidades potentes para hacer que Karsa sea más inteligente",
+  "searchPlaceholder": "Buscar habilidades…",
+  "skillCount": "{{count}} habilidades",
+  "sectionInstalled": "Habilidades instaladas",
+  "sectionShared": "Habilidades compartidas",
+  "sectionBuiltIn": "Habilidades integradas",
+  "emptyTitle": "Aún no hay habilidades",
+  "emptySubtitle": "Prueba con otras palabras clave o sube una habilidad nueva",
+  "uninstall": "Desinstalar",
+  "install": "Instalar",
+  "enableSkill": "Activar habilidad",
+  "disableSkill": "Desactivar habilidad",
+  "enabled": "Activada",
+  "disabled": "Desactivada"
+}

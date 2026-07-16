@@ -1,0 +1,20 @@
+{
+  "installed": "Terpasang",
+  "shared": "Dibagikan",
+  "createSkill": "Buat Skill",
+  "discoverTitle": "Temukan Skill",
+  "discoverSubtitle": "Jelajahi berbagai skill canggih untuk membuat Karsa makin pintar",
+  "searchPlaceholder": "Cari skill...",
+  "skillCount": "{{count}} skill",
+  "sectionInstalled": "Skill Terpasang",
+  "sectionShared": "Skill Bersama",
+  "sectionBuiltIn": "Skill Bawaan",
+  "emptyTitle": "Belum ada skill",
+  "emptySubtitle": "Coba cari kata kunci lain atau unggah skill baru",
+  "uninstall": "Copot",
+  "install": "Pasang",
+  "enableSkill": "Aktifkan skill",
+  "disableSkill": "Nonaktifkan skill",
+  "enabled": "Diaktifkan",
+  "disabled": "Dinonaktifkan"
+}

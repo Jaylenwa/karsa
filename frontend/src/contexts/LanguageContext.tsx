@@ -1,12 +1,10 @@
 import { createContext, useCallback, useContext, useEffect, useState, ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { getConfig, setSetting } from '@/services/api'
+import { languageDirection, supportedLanguageCodes, type SupportedLanguage } from '@/locales/config'
 
 const AUTO_LANGUAGE = 'auto'
 const FALLBACK_LANGUAGE = 'en-US'
-const supportedLanguages = ['zh-CN', 'zh-TW', 'en-US', 'ja-JP', 'ko-KR'] as const
-
-type SupportedLanguage = typeof supportedLanguages[number]
 type LanguagePreference = SupportedLanguage | typeof AUTO_LANGUAGE
 
 interface LanguageContextValue {
@@ -19,14 +17,14 @@ interface LanguageContextValue {
 const LanguageContext = createContext<LanguageContextValue | null>(null)
 
 function isSupportedLanguage(value?: string | null): value is SupportedLanguage {
-  return supportedLanguages.includes(value as SupportedLanguage)
+  return supportedLanguageCodes.includes(value as SupportedLanguage)
 }
 
 function mapLanguageTag(tag?: string | null): SupportedLanguage | null {
   if (!tag) return null
 
   const normalized = tag.replace(/_/g, '-').toLowerCase()
-  const direct = supportedLanguages.find((lang) => lang.toLowerCase() === normalized)
+  const direct = supportedLanguageCodes.find((lang) => lang.toLowerCase() === normalized)
   if (direct) return direct
 
   if (normalized.startsWith('zh')) {
@@ -38,6 +36,17 @@ function mapLanguageTag(tag?: string | null): SupportedLanguage | null {
   if (normalized.startsWith('en')) return 'en-US'
   if (normalized.startsWith('ja')) return 'ja-JP'
   if (normalized.startsWith('ko')) return 'ko-KR'
+  if (normalized.startsWith('de')) return 'de-DE'
+  if (normalized.startsWith('fr')) return 'fr-FR'
+  if (normalized.startsWith('pt')) return 'pt-BR'
+  if (normalized.startsWith('es')) return 'es-ES'
+  if (normalized.startsWith('pl')) return 'pl-PL'
+  if (normalized.startsWith('it')) return 'it-IT'
+  if (normalized.startsWith('id')) return 'id-ID'
+  if (normalized.startsWith('vi')) return 'vi-VN'
+  if (normalized.startsWith('tr')) return 'tr-TR'
+  if (normalized.startsWith('ru')) return 'ru-RU'
+  if (normalized.startsWith('ar')) return 'ar'
 
   return null
 }
@@ -78,6 +87,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     const resolved = resolveLanguagePreference(preference)
     setLanguage(preference)
     setResolvedLanguage(resolved)
+    document.documentElement.lang = resolved
+    document.documentElement.dir = languageDirection(resolved)
     await i18n.changeLanguage(resolved)
   }, [i18n])
 
@@ -102,6 +113,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     const handleLanguageChange = () => {
       const nextResolved = detectSystemLanguage()
       setResolvedLanguage(nextResolved)
+      document.documentElement.lang = nextResolved
+      document.documentElement.dir = languageDirection(nextResolved)
       void i18n.changeLanguage(nextResolved)
     }
 

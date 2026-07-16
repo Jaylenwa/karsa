@@ -1,0 +1,623 @@
+{
+  "general": {
+    "title": "Ogólne",
+    "description": "Skonfiguruj podstawowe ustawienia aplikacji"
+  },
+  "menu": {
+    "general": "Ogólne",
+    "models": "Modele",
+    "mcp": "MCP",
+    "personalization": "Personalizacja",
+    "connectPhone": "Połącz telefon",
+    "archive": "Archiwum"
+  },
+  "connectPhone": {
+    "title": "Połącz telefon",
+    "description": "Steruj Karsa z telefonu przez Lark.",
+    "feishu": {
+      "title": "Aplikacja Lark",
+      "description": "Dane uwierzytelniające z własnej aplikacji Lark (z uprawnieniami bot + im:message long-connection)."
+    },
+    "wechat": {
+      "title": "Bot WeChat",
+      "description": "Zaloguj się, skanując kod QR przez Tencent iLink, aby uzyskać długotrwały token bota (przechowywany zaszyfrowany na tym urządzeniu).",
+      "enabledLabel": "Włącz WeChat",
+      "enabledDescription": "Połącz się z WeChat i odbieraj wiadomości od sparowanych użytkowników.",
+      "pairingDescription": "Wygeneruj jednorazowy kod parowania, a następnie wyślij go do bota na WeChat, aby dodać się do listy dopuszczonych.",
+      "qr": {
+        "generate": "Wygeneruj kod QR",
+        "generating": "Generowanie…",
+        "scan": "Zeskanuj kod QR aplikacją WeChat i potwierdź logowanie.",
+        "waiting": "Oczekiwanie na potwierdzenie skanowania…",
+        "expired": "Kod QR wygasł — wygeneruj ponownie.",
+        "regenerate": "Wygeneruj ponownie"
+      },
+      "bound": "Powiązane",
+      "unbind": {
+        "button": "Odwiąż WeChat",
+        "title": "Odwiąż WeChat",
+        "description": "Odwiązać kanał WeChat? To wyczyści zapisany token bota i rozłączy."
+      },
+      "toast": {
+        "bound": "WeChat powiązane",
+        "loginFailed": "Logowanie przez QR nie powiodło się"
+      }
+    },
+    "telegram": {
+      "title": "Bot Telegram",
+      "description": "Wklej Bot Token z @BotFather; Karsa odbiera wiadomości przez długie odpytywanie Telegram Bot API.",
+      "enabledLabel": "Włącz Telegram",
+      "enabledDescription": "Połącz się z Telegram i odbieraj wiadomości od sparowanych użytkowników.",
+      "pairingDescription": "Wygeneruj jednorazowy kod parowania, a następnie wyślij go do bota na Telegram, aby dodać się do listy dopuszczonych.",
+      "botToken": {
+        "label": "Bot Token",
+        "placeholder": "Wprowadź Bot Token",
+        "placeholderSet": "Już ustawione — zostaw puste, aby zachować",
+        "help": "Utwórz bota z Telegram @BotFather i wklej jego token tutaj."
+      },
+      "unbind": {
+        "button": "Odwiąż Telegram",
+        "title": "Odwiąż Telegram",
+        "description": "Odwiązać kanał Telegram? To wyczyści zapisany Bot Token i rozłączy."
+      }
+    },
+    "enabled": {
+      "label": "Włącz Lark",
+      "description": "Połącz się z Lark i odbieraj wiadomości od sparowanych użytkowników."
+    },
+    "appId": {
+      "label": "App ID"
+    },
+    "appSecret": {
+      "label": "App Secret",
+      "placeholder": "App secret",
+      "placeholderSet": "Już ustawione — zostaw puste, aby zachować"
+    },
+    "save": "Zapisz i połącz",
+    "saving": "Zapisywanie…",
+    "status": {
+      "idle": "Nie połączono",
+      "connecting": "Łączenie…",
+      "connected": "Połączono",
+      "reconnecting": "Ponowne łączenie…",
+      "disconnected": "Rozłączono",
+      "error": "Błąd"
+    },
+    "pairing": {
+      "title": "Kod parowania",
+      "description": "Wygeneruj jednorazowy kod, a następnie wyślij go do bota z Lark, aby dodać się do listy dopuszczonych.",
+      "generate": "Wygeneruj kod",
+      "generating": "Generowanie…",
+      "hint": "Ważny przez 5 minut, jednorazowego użycia.",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano"
+    },
+    "allowlist": {
+      "title": "Sparowani użytkownicy",
+      "description": "Użytkownicy mogący sterować Karsa. Dodaj przez kod parowania; cofnij tutaj.",
+      "empty": "Brak sparowanych użytkowników. Wygeneruj kod parowania, aby dodać.",
+      "refresh": "Odśwież",
+      "revoke": "Cofnij"
+    },
+    "unbind": {
+      "button": "Odwiąż Lark",
+      "title": "Odwiąż Lark",
+      "description": "Odwiązać kanał Lark? To wyczyści zapisane App ID i secret oraz rozłączy."
+    },
+    "toast": {
+      "saved": "Zapisano",
+      "saveFailed": "Zapis nie powiódł się",
+      "codeFailed": "Nie udało się wygenerować kodu",
+      "revoked": "Cofnięto",
+      "revokeFailed": "Nie udało się cofnąć",
+      "unbound": "Odwiązano",
+      "unbindFailed": "Nie udało się odwiązać"
+    }
+  },
+  "channels": {
+    "title": "Kanały",
+    "subtitle": "Połącz platformę czatu, aby sterować Karsa z telefonu.",
+    "back": "Wstecz",
+    "configure": "Konfiguruj",
+    "bind": "Powiąż",
+    "comingSoon": "Wkrótce",
+    "status": {
+      "none": "Nie połączono",
+      "unpaired": "Wymagane parowanie",
+      "ready": "Gotowe",
+      "connecting": "Łączenie…",
+      "error": "Błąd"
+    },
+    "platforms": {
+      "feishu": "Lark",
+      "wechat": "WeChat",
+      "telegram": "Telegram"
+    }
+  },
+  "archive": {
+    "title": "Zarchiwizowane czaty",
+    "description": "Wyświetl zarchiwizowane czaty. Archiwizacja nie usuwa treści, a czaty można w każdej chwili przywrócić.",
+    "deleteAll": "Usuń wszystkie",
+    "unarchive": "Cofnij archiwizację",
+    "delete": "Usuń",
+    "chat": "Czat",
+    "project": "Projekt",
+    "untitled": "Bez tytułu",
+    "emptyTitle": "Brak zarchiwizowanych czatów",
+    "emptyDescription": "Czaty zarchiwizowane z menu sesji pojawią się tutaj.",
+    "deleteTitle": "Usuń zarchiwizowany czat",
+    "deleteDescription": "Trwale usunąć „{{title}}\"? Tej operacji nie można cofnąć.",
+    "deleteConfirm": "Usuń",
+    "deleteAllTitle": "Usuń wszystkie zarchiwizowane czaty",
+    "deleteAllDescription": "Trwale usunąć {{count}} zarchiwizowanych czatów? Tej operacji nie można cofnąć.",
+    "deleteAllConfirm": "Usuń wszystkie"
+  },
+  "common": {
+    "return": "Wróć do czatu",
+    "saved": "Ustawienia zapisane",
+    "saveFailed": "Nie udało się zapisać ustawień",
+    "networkError": "Błąd sieci"
+  },
+  "language": {
+    "label": "Język",
+    "description": "Język interfejsu aplikacji",
+    "autoDetect": "Wykryj automatycznie"
+  },
+  "permissionProfile": {
+    "label": "Profil uprawnień",
+    "description": "Wybierz profil dostępu dla wywołań narzędzi",
+    "tooltip": "Uprawnienia domyślne: wbudowane narzędzia plików mogą tworzyć, edytować i usuwać wewnątrz obszaru roboczego; polecenia powłoki mogą wykonywać operacje tylko do odczytu, natomiast zmiany plików w powłoce i przypadki brzegowe wymagają potwierdzenia. Auto-przegląd: te same zasady, ale zwykłe monity o zatwierdzenie są najpierw przeglądane przez model. Pełny dostęp: usuwa ograniczenia systemowe, podczas gdy reguły jawnego blokowania nadal obowiązują.",
+    "default": "Uprawnienia domyślne",
+    "autoReview": "Auto-przegląd",
+    "fullAccess": "Pełny dostęp"
+  },
+  "memory": {
+    "title": "Pamięć",
+    "description": "Skonfiguruj, jak Karsa gromadzi, przechowuje i integruje wspomnienia.",
+    "autoExtract": {
+      "label": "Automatyczna ekstrakcja wspomnień",
+      "description": "Po każdej odpowiedzi wywołaj model, aby zdecydować, czy zapisać długoterminowe wspomnienia. Domyślnie wyłączone, aby oszczędzać tokeny.",
+      "tooltip": "Gdy wyłączone, Karsa pomija dodatkowe wywołanie ekstrakcji w tle. Podczas rozmowy model nadal może przestrzegać reguł długoterminowej pamięci i zapisywać ważne informacje przez narzędzia pamięci."
+    },
+    "reset": {
+      "label": "Resetuj pamięć",
+      "description": "Usuń wszystkie wspomnienia Karsa, w tym globalne i projektowe.",
+      "button": "Resetuj",
+      "resetting": "Resetowanie...",
+      "confirmTitle": "Resetuj całą pamięć",
+      "confirmDescription": "Usunąć wszystkie globalne i projektowe wspomnienia? Tej operacji nie można cofnąć.",
+      "confirmButton": "Resetuj",
+      "success": "Pamięć zresetowana",
+      "failed": "Nie udało się zresetować pamięci"
+    }
+  },
+  "outputTokens": {
+    "label": "Budżet tokenów wyjściowych",
+    "description": "Kontroluje maksymalną liczbę tokenów na żądanie. Auto zwiększa budżet przy generowaniu dużych plików i ogranicza do limitu modelu.",
+    "auto": "Auto",
+    "fixed": "Stały",
+    "modelMax": "Maks. modelu",
+    "capPlaceholder": "opcjonalny limit"
+  },
+  "imageSummary": {
+    "autoGenerate": {
+      "label": "Podsumowania obrazów w tle",
+      "description": "Gdy włączone, Karsa podsumowuje nowe załączniki obrazów w tle, aby modele tekstowe mogły później wykorzystać kontekst obrazu. Domyślnie wyłączone."
+    }
+  },
+  "workspaceJournal": {
+    "ignore": {
+      "label": "Ignorowanie dziennika obszaru roboczego",
+      "description": "Jeden wzorzec na linię. Te ścieżki są pomijane przy tworzeniu punktów kontrolnych wycofania obszaru roboczego.",
+      "save": "Zapisz"
+    }
+  },
+  "mcp": {
+    "title": "MCP",
+    "description": "Podłącz zewnętrzne narzędzia i źródła danych.",
+    "servers": {
+      "title": "Serwery"
+    },
+    "importJson": "Importuj JSON",
+    "addServer": "Dodaj serwer",
+    "refresh": "Odśwież",
+    "toolCount": "{{count}} narzędzie(ń)",
+    "empty": {
+      "title": "Brak serwerów MCP",
+      "description": "Dodaj serwer lub zaimportuj skopiowany fragment JSON mcpServers, aby rozpocząć."
+    },
+    "actions": {
+      "authenticate": "Uwierzytelnij",
+      "connect": "Połącz",
+      "disconnect": "Rozłącz",
+      "settings": "Ustawienia"
+    },
+    "status": {
+      "disabled": "Wyłączone",
+      "connected": "Połączono",
+      "connecting": "Łączenie",
+      "authRequired": "Wymagana autoryzacja",
+      "error": "Błąd",
+      "notConnected": "Nie połączono"
+    },
+    "exposure": {
+      "deferred": "odroczone",
+      "immediate": "natychmiastowe",
+      "disabled": "wyłączone"
+    },
+    "capabilities": {
+      "summary": "{{tools}} narzędzia · {{resources}} zasoby · {{prompts}} prompty",
+      "compactCounts": "{{tools}} narzędzia · {{resources}} zasoby · {{prompts}} prompty",
+      "search": "Szukaj możliwości",
+      "refresh": "Odśwież możliwości",
+      "loadFailed": "Nie udało się załadować możliwości MCP",
+      "tabs": {
+        "tools": "Narzędzia",
+        "resources": "Zasoby",
+        "prompts": "Prompty"
+      },
+      "noSelectionTitle": "Wybierz serwer MCP",
+      "noSelectionDescription": "Wybierz serwer po lewej, aby przejrzeć jego narzędzia, zasoby i szablony promptów.",
+      "disabledTitle": "Serwer wyłączony",
+      "disabledDescription": "Włącz ten serwer przed załadowaniem jego możliwości.",
+      "hiddenTitle": "Możliwości wyłączone",
+      "hiddenDescription": "Ten serwer ma wyłączone udostępnianie, więc możliwości nie zostały załadowane.",
+      "authTitle": "Wymagane uwierzytelnienie",
+      "authDescription": "Uwierzytelnij się przed odczytaniem narzędzi, zasobów i promptów z tego serwera.",
+      "loadingTitle": "Ładowanie możliwości",
+      "loadingDescription": "Odczytywanie narzędzi, zasobów i promptów z serwera MCP.",
+      "errorTitle": "Nie udało się załadować możliwości",
+      "emptyToolsTitle": "Brak narzędzi",
+      "emptyToolsDescription": "Ten serwer obecnie nie udostępnia narzędzi.",
+      "emptyResourcesTitle": "Brak zasobów",
+      "emptyResourcesDescription": "Ten serwer obecnie nie udostępnia zasobów.",
+      "emptyPromptsTitle": "Brak promptów",
+      "emptyPromptsDescription": "Ten serwer obecnie nie udostępnia szablonów promptów.",
+      "emptySearch": "Brak możliwości pasujących do bieżącego wyszukiwania."
+    },
+    "fields": {
+      "name": "Nazwa",
+      "transport": "Transport",
+      "command": "Polecenie",
+      "args": "Argumenty",
+      "cwd": "Katalog roboczy",
+      "url": "URL",
+      "timeoutMs": "Limit czasu (ms)",
+      "exposure": "Ekspozycja",
+      "headers": "Nagłówki",
+      "env": "Zmienne środowiskowe",
+      "envHeaders": "Nagłówki env",
+      "readOnlyTools": "Narzędzia tylko do odczytu",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "scopes": "Zakresy",
+      "redirectUrl": "URL przekierowania",
+      "authUrl": "URL autoryzacji",
+      "tokenUrl": "URL tokena"
+    },
+    "placeholders": {
+      "clientId": "opcjonalne, gdy obsługiwane DCR",
+      "clientSecret": "pozostaw puste dla klienta publicznego",
+      "redirectUrl": "automatyczne wywołanie zwrotne loopback",
+      "discoveryOverride": "opcjonalne nadpisanie wykrywania"
+    },
+    "oauth": {
+      "title": "OAuth",
+      "description": "Użyj uwierzytelniania przeglądarki PKCE dla chronionych zdalnych serwerów MCP."
+    },
+    "editor": {
+      "addTitle": "Dodaj serwer MCP",
+      "editTitle": "Edytuj {{name}}",
+      "serverFallback": "serwer",
+      "description": "Skonfiguruj transport i ekspozycję dla pojedynczego serwera MCP.",
+      "enabled": "Włączone",
+      "trustReadOnlyHint": "Zaufaj readOnlyHint",
+      "delete": "Usuń",
+      "logout": "Wyloguj",
+      "cancel": "Anuluj",
+      "saving": "Zapisywanie...",
+      "saveServer": "Zapisz serwer"
+    },
+    "import": {
+      "title": "Importuj JSON MCP",
+      "description": "Wklej skopiowany obiekt mcpServers. Komentarze JSONC i końcowe przecinki są akceptowane.",
+      "ready": "Gotowe do zaimportowania {{count}} serwera(ów): {{names}}",
+      "previewEmpty": "Wklej obiekt JSON, aby zobaczyć podgląd importowanych serwerów.",
+      "exampleComment": "// Przykład:",
+      "clear": "Wyczyść",
+      "trustHint": "Zapisuj tylko JSON z zaufanych źródeł. Zapisanie nie uruchamia poleceń stdio, chyba że wybierzesz Zapisz i połącz.",
+      "cancel": "Anuluj",
+      "save": "Zapisz",
+      "saveAndConnect": "Zapisz i połącz",
+      "errors": {
+        "invalidJson": "Nieprawidłowy JSON MCP",
+        "pasteFirst": "Najpierw wklej obiekt JSON mcpServers.",
+        "importFailed": "Nie udało się zaimportować JSON MCP",
+        "nameRequired": "Każdy importowany serwer MCP wymaga nazwy.",
+        "saveServerFailed": "Nie udało się zapisać serwera MCP {{name}}",
+        "connectServerFailed": "Nie udało się połączyć z serwerem MCP {{name}}",
+        "configObject": "Konfiguracja MCP musi być obiektem JSON.",
+        "missingServers": "Nie znaleziono mcpServers. Wklej JSON w formacie { \"mcpServers\": { \"name\": { ... } } }.",
+        "serverObject": "Serwer {{name}} musi być obiektem JSON.",
+        "emptyServers": "mcpServers jest puste.",
+        "stdioNeedsCommand": "Serwer {{name}} używa stdio i wymaga polecenia.",
+        "remoteNeedsUrl": "Serwer {{name}} używa {{type}} i wymaga url."
+      }
+    },
+    "validation": {
+      "nameRequired": "Nazwa serwera jest wymagana"
+    },
+    "toast": {
+      "loadFailed": "Nie udało się załadować serwerów MCP",
+      "saveFailed": "Nie udało się zapisać serwera MCP",
+      "saved": "Serwer MCP zapisany",
+      "deleteFailed": "Nie udało się usunąć serwera MCP",
+      "deleted": "Serwer MCP usunięty",
+      "connectFailed": "Nie udało się połączyć z serwerem MCP",
+      "disconnectFailed": "Nie udało się rozłączyć serwera MCP",
+      "updateFailed": "Nie udało się zaktualizować serwera MCP",
+      "enabledConnectFailed": "Serwer MCP włączony, ale połączenie nie powiodło się",
+      "disabledDisconnectFailed": "Serwer MCP wyłączony, ale rozłączenie nie powiodło się",
+      "authenticated": "Serwer MCP uwierzytelniony",
+      "oauthStarted": "Rozpoczęto autoryzację OAuth",
+      "authStartFailed": "Nie udało się rozpocząć uwierzytelniania MCP",
+      "loggedOut": "Wylogowano z serwera MCP",
+      "logoutFailed": "Nie udało się wylogować z serwera MCP",
+      "importConnectFailed": "Zapisano {{count}} serwerów MCP, ale połączenie nie powiodło się: {{error}}",
+      "importedAndConnected": "Zapisano i połączono {{count}} serwerów MCP",
+      "imported": "Zaimportowano {{count}} serwerów MCP"
+    }
+  },
+  "models": {
+    "title": "Dostawcy",
+    "addCustom": "Dodaj niestandardowy",
+    "addProvider": "Dodaj dostawcę",
+    "addModel": "Dodaj model",
+    "refresh": "Odśwież",
+    "refreshHint": "Gdy zostaną wydane nowe modele, kliknij Odśwież po prawej, aby zsynchronizować je z Karsa.",
+    "searchProviders": "Szukaj dostawców",
+    "searchModels": "Szukaj modeli",
+    "modelCount_one": "{{count}} model",
+    "modelCount_other": "{{count}} modeli",
+    "modelStats": "{{usable}} / {{total}} użytecznych",
+    "modelsTitle": "Modele {{provider}}",
+    "default": "Domyślny",
+    "use": "Ustaw domyślny",
+    "defaultModel": {
+      "label": "Domyślny model",
+      "empty": "Nie wybrano domyślnego modelu"
+    },
+    "sections": {
+      "custom": "Niestandardowe",
+      "configured": "Skonfigurowane",
+      "environment": "Środowisko",
+      "available": "Dostępne"
+    },
+    "empty": {
+      "noProvidersFound": "Nie znaleziono dostawców",
+      "noProvidersLoaded": "Brak załadowanych dostawców",
+      "noModels": "Brak modeli u tego dostawcy",
+      "noModelsFound": "Nie znaleziono modeli"
+    },
+    "badges": {
+      "custom": "niestandardowy"
+    },
+    "capabilities": {
+      "tools": "narzędzia",
+      "reasoning": "wnioskowanie",
+      "vision": "wizja",
+      "pdf": "pdf"
+    },
+    "tokens": {
+      "context": "{{value}} ctx",
+      "output": "{{value}} wyj."
+    },
+    "toast": {
+      "providerConnected": "Dostawca połączony",
+      "providerAuthFailed": "Nie udało się zapisać uwierzytelnienia dostawcy",
+      "providerDisconnected": "Konfiguracja dostawcy usunięta",
+      "providerDisconnectFailed": "Nie udało się usunąć konfiguracji dostawcy",
+      "catalogRefreshed": "Katalog odświeżony",
+      "catalogRefreshFailed": "Nie udało się odświeżyć katalogu",
+      "defaultModelUpdated": "Domyślny model zaktualizowany",
+      "defaultModelFailed": "Nie udało się przełączyć modelu",
+      "customModelSaved": "Model niestandardowy zapisany",
+      "customModelSaveFailed": "Nie udało się zapisać modelu niestandardowego",
+      "customProviderSaved": "Dostawca niestandardowy zapisany",
+      "customProviderSaveFailed": "Nie udało się zapisać dostawcy niestandardowego",
+      "customProviderDeleted": "Dostawca niestandardowy usunięty",
+      "customProviderDeleteFailed": "Nie udało się usunąć dostawcy niestandardowego",
+      "customModelDeleted": "Model niestandardowy usunięty",
+      "customModelDeleteFailed": "Nie udało się usunąć modelu niestandardowego"
+    },
+    "delete": {
+      "title": "Usuń model niestandardowy",
+      "description": "Usunąć {{provider}}/{{model}}? To usuwa tylko Twój niestandardowy wpis modelu.",
+      "confirm": "Usuń"
+    },
+    "deleteProvider": {
+      "title": "Usuń dostawcę niestandardowego",
+      "description": "Usunąć {{provider}}? Jego {{count}} niestandardowych modeli również zostanie usuniętych.",
+      "confirm": "Usuń dostawcę"
+    },
+    "customDialog": {
+      "addTitle": "Dodaj model niestandardowy",
+      "editTitle": "Edytuj model niestandardowy",
+      "description": "Dodaj do {{provider}}",
+      "providerId": "ID dostawcy",
+      "providerName": "Nazwa dostawcy",
+      "providerNamePlaceholder": "Niestandardowy",
+      "endpointUrl": "URL endpointu",
+      "endpointUrlHint": "Bazowy URL dla żądań modelu. Karsa dodaje ścieżkę protokołu pokazaną w podglądzie.",
+      "modelId": "ID modelu",
+      "displayName": "Nazwa wyświetlana",
+      "displayNamePlaceholder": "Mój niestandardowy model",
+      "apiKey": "API key",
+      "apiKeyPlaceholder": "Wprowadź API key",
+      "apiKeyHint": "Każdy model niestandardowy przechowuje własny sekret. Możesz użyć zmiennej środowiskowej zamiast tego.",
+      "envVar": "Zmienna env",
+      "envVarHint": "Zmienna środowiskowa odczytywana w czasie wykonania, np. CUSTOM_API_KEY.",
+      "contextTokens": "Tokeny kontekstu",
+      "outputTokens": "Tokeny wyjściowe",
+      "cancel": "Anuluj",
+      "saving": "Zapisywanie...",
+      "saveChanges": "Zapisz zmiany",
+      "saveModel": "Zapisz model",
+      "requestPreviewLabel": "Podgląd URL żądania",
+      "openaiOptions": {
+        "title": "Parametry OpenAI",
+        "description": "Parametry są konwertowane wg protokołu: Responses używa reasoning/text; kompatybilne Chat Completions używa reasoning_effort/verbosity.",
+        "reasoningEffort": "Wysiłek wnioskowania",
+        "reasoningEffortHint": "Kontroluje reasoning.effort / reasoning_effort. Wybranie Domyślny wysyła Medium.",
+        "reasoningSummary": "Podsumowanie wnioskowania",
+        "reasoningSummaryHint": "Kontroluje reasoning.summary dla API Responses. Wybranie Domyślny wysyła Auto.",
+        "textVerbosity": "Szczegółowość tekstu",
+        "textVerbosityHint": "Kontroluje text.verbosity / verbosity. Wybranie Domyślny wysyła Medium.",
+        "values": {
+          "default": "Domyślny",
+          "none": "Brak",
+          "minimal": "Minimalny",
+          "low": "Niski",
+          "medium": "Średni",
+          "high": "Wysoki",
+          "xhigh": "Bardzo wysoki",
+          "auto": "Auto",
+          "detailed": "Szczegółowy"
+        }
+      },
+      "anthropicOptions": {
+        "title": "Parametry Claude",
+        "description": "Parametry są konwertowane na ustawienia thinking i output_config API Anthropic Messages. Nowe modele Claude zwykle używają Adaptive plus Effort; starsze modele myślące mogą używać Enabled plus budżetu.",
+        "thinkingType": "Tryb myślenia",
+        "thinkingTypeHint": "Kontroluje thinking.type. Jeśli domyślny i wnioskowanie jest włączone, Karsa używa Adaptive.",
+        "thinkingDisplay": "Wyświetlanie myślenia",
+        "thinkingDisplayHint": "Kontroluje wyświetlanie dla myślenia adaptacyjnego. Summarized prosi o widoczne podsumowania wnioskowania.",
+        "effort": "Wysiłek wyjściowy",
+        "effortHint": "Kontroluje output_config.effort. Jeśli domyślny i wnioskowanie jest włączone, Karsa używa High dla Claude.",
+        "thinkingBudgetTokens": "Budżet myślenia",
+        "thinkingBudgetTokensHint": "Kontroluje budget_tokens dla włączonego myślenia. Minimalna zalecana wartość to 1024.",
+        "values": {
+          "default": "Domyślny",
+          "adaptive": "Adaptacyjny",
+          "enabled": "Włączony",
+          "disabled": "Wyłączony",
+          "summarized": "Podsumowany",
+          "omitted": "Pominięty",
+          "low": "Niski",
+          "medium": "Średni",
+          "high": "Wysoki",
+          "xhigh": "Bardzo wysoki",
+          "max": "Maks."
+        }
+      },
+      "validation": {
+        "requiredFields": "Wypełnij wszystkie wymagane pola oznaczone *, podaj API key lub zmienną env.",
+        "noProvider": "Najpierw wybierz dostawcę niestandardowego."
+      },
+      "footerHint": "Modele niestandardowe używają tylko ustrukturyzowanych opcji protokołu. Karsa konwertuje je na treść żądania specyficzną dla dostawcy w czasie wykonania.",
+      "providerAdapter": "Adapter protokołu",
+      "providerAdapterHint": "Wybierz dokładny protokół żądania, którego Karsa ma używać.",
+      "toggle": {
+        "on": "Wł.",
+        "off": "Wył."
+      },
+      "googleOptions": {
+        "title": "Parametry Google",
+        "description": "Parametry są konwertowane na ustawienia Google generationConfig.",
+        "thinkingLevel": "Poziom myślenia",
+        "thinkingLevelHint": "Kontroluje generationConfig.thinkingConfig.thinkingLevel.",
+        "includeThoughts": "Uwzględnij myśli",
+        "includeThoughtsHint": "Kontroluje generationConfig.thinkingConfig.includeThoughts.",
+        "values": {
+          "default": "Domyślny",
+          "low": "Niski",
+          "medium": "Średni",
+          "high": "Wysoki"
+        }
+      },
+      "openrouterOptions": {
+        "title": "Parametry OpenRouter",
+        "description": "Parametry są konwertowane na ustawienia wnioskowania OpenRouter.",
+        "reasoningEffort": "Wysiłek wnioskowania",
+        "reasoningEffortHint": "Kontroluje reasoning.effort.",
+        "values": {
+          "default": "Domyślny",
+          "low": "Niski",
+          "medium": "Średni",
+          "high": "Wysoki"
+        }
+      }
+    },
+    "customProviderStrip": {
+      "label": "Dostawca niestandardowy",
+      "summary": "Sekrety konfigurowane per model, {{usable}} / {{total}} użytecznych"
+    },
+    "customProviderDialog": {
+      "title": "Dodaj dostawcę niestandardowego",
+      "description": "Tutaj zapisywane są tylko ID i nazwa dostawcy. Konfiguracja modelu następuje w kolejnym kroku.",
+      "providerId": "ID dostawcy",
+      "providerName": "Nazwa dostawcy",
+      "providerNamePlaceholder": "Mój dostawca",
+      "save": "Zapisz dostawcę",
+      "validation": {
+        "requiredFields": "Wypełnij ID i nazwę dostawcy."
+      }
+    },
+    "auth": {
+      "customProviderOptions": "Obsługiwane opcje dostawcy niestandardowego",
+      "oauthLater": "OAuth później",
+      "usingEnv": "Używa env",
+      "usingEnvName": "Używa {{env}}",
+      "connected": "Połączono",
+      "missingKey": "Brak klucza",
+      "loadingSavedKey": "Ładowanie zapisanego klucza...",
+      "apiKey": "API key",
+      "apiKeyOrUseEnv": "API key lub użyj {{env}}",
+      "showKey": "Pokaż klucz",
+      "hideKey": "Ukryj klucz",
+      "change": "Zmień",
+      "save": "Zapisz",
+      "disconnect": "Rozłącz",
+      "disconnectTitle": "Usuń konfigurację dostawcy",
+      "disconnectDescription": "Usunąć lokalnie zapisany API key dla {{provider}}? To nie usunie dostawcy ani jego modeli. Jeśli zgodna zmienna środowiskowa nadal istnieje, dostawca nadal będzie widoczny jako dostępny.",
+      "disconnectConfirm": "Usuń"
+    },
+    "providerAdapters": {
+      "openaiChatCompletions": {
+        "label": "Chat Completions (kompatybilny z OpenAI)",
+        "hint": "Dla bramek stron trzecich kompatybilnych z OpenAI. Żądania do <baseURL>/chat/completions z messages, max_tokens, reasoning_effort i verbosity."
+      },
+      "anthropicMessages": {
+        "label": "Claude Messages (Anthropic)",
+        "hint": "Dla API Claude / Anthropic Messages. Żądania do <baseURL>/messages z messages, max_tokens, thinking i output_config."
+      },
+      "openaiResponses": {
+        "label": "OpenAI Responses",
+        "hint": "Dla oficjalnego API OpenAI Responses. Żądania do <baseURL>/responses z input, max_output_tokens, reasoning i text."
+      },
+      "googleGemini": {
+        "label": "Google Gemini GenerateContent",
+        "hint": "Dla Google Generative AI. Żądania do <baseURL>/models/{model}:streamGenerateContent z contents i generationConfig.thinkingConfig."
+      },
+      "openrouterChat": {
+        "label": "OpenRouter Chat Completions",
+        "hint": "Dla OpenRouter. Żądania do <baseURL>/chat/completions z messages, max_tokens i reasoning."
+      }
+    }
+  },
+  "personalization": {
+    "title": "Personalizacja",
+    "description": "Zarządzaj preferencjami personalizacji Karsa i kontekstem używanym w Twojej pracy."
+  },
+  "instructions": {
+    "title": "Niestandardowe instrukcje",
+    "description": "Podaj Karsa dodatkowe instrukcje i kontekst dla każdego czatu i projektu.",
+    "loading": "Ładowanie instrukcji...",
+    "save": "Zapisz",
+    "saving": "Zapisywanie...",
+    "saved": "Niestandardowe instrukcje zapisane",
+    "pathTooltip": "Pokaż ścieżkę pliku instrukcji",
+    "loadFailed": "Nie udało się załadować niestandardowych instrukcji",
+    "saveFailed": "Nie udało się zapisać niestandardowych instrukcji"
+  }
+}

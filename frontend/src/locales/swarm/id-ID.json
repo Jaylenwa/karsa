@@ -1,0 +1,10 @@
+{
+  "title": "Subagen",
+  "toggle": "Lihat subagen yang sedang berjalan",
+  "running": "{{count}} berjalan",
+  "empty": "Tidak ada subagen yang berjalan",
+  "messagePlaceholder": "Kirim pesan…",
+  "send": "Kirim pesan",
+  "shutdown": "Minta penghentian",
+  "shutdownReason": "Diminta pengguna dari panel subagen"
+}

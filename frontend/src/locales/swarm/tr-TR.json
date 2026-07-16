@@ -1,0 +1,10 @@
+{
+  "title": "Alt ajanlar",
+  "toggle": "Çalışan alt ajanları görüntüle",
+  "running": "{{count}} çalışıyor",
+  "empty": "Çalışan alt ajan yok",
+  "messagePlaceholder": "Mesaj gönder…",
+  "send": "Mesaj gönder",
+  "shutdown": "Kapatma iste",
+  "shutdownReason": "Kullanıcı tarafından alt ajan panelinden istendi"
+}

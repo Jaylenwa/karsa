@@ -1,0 +1,10 @@
+{
+  "title": "Tác tử phụ",
+  "toggle": "Xem các tác tử phụ đang chạy",
+  "running": "{{count}} đang chạy",
+  "empty": "Không có tác tử phụ nào đang chạy",
+  "messagePlaceholder": "Gửi tin nhắn…",
+  "send": "Gửi tin nhắn",
+  "shutdown": "Yêu cầu dừng",
+  "shutdownReason": "Người dùng yêu cầu từ bảng tác tử phụ"
+}

@@ -1,0 +1,24 @@
+{
+  "cancel": "Annulla",
+  "confirm": "Conferma",
+  "delete": "Elimina",
+  "loading": "Caricamento…",
+  "irreversible": "Questa azione non può essere annullata",
+  "mcp": {
+    "serverFallback": "Server MCP",
+    "authRequired": "{{server}}{{host}} richiede l'autorizzazione OAuth",
+    "resolveFailed": "Impossibile risolvere la richiesta MCP",
+    "requestFrom": "Richiesta MCP da {{server}}",
+    "needsInput": "Il server MCP richiede un tuo input.",
+    "externalAuthorization": "Autorizzazione esterna",
+    "thisSite": "questo sito",
+    "openSiteQuestion": "Aprire {{host}} nel browser?",
+    "confirmRequest": "Conferma questa richiesta per continuare.",
+    "decline": "Rifiuta",
+    "openBrowser": "Apri browser",
+    "submit": "Invia",
+    "select": "Seleziona",
+    "enabled": "Attivato",
+    "disabled": "Disattivato"
+  }
+}

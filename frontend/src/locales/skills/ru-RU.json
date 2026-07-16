@@ -1,0 +1,20 @@
+{
+  "installed": "Установленные",
+  "shared": "Общие",
+  "createSkill": "Создать навык",
+  "discoverTitle": "Поиск навыков",
+  "discoverSubtitle": "Найдите полезные навыки, которые расширят возможности Karsa",
+  "searchPlaceholder": "Поиск навыков…",
+  "skillCount": "Навыков: {{count}}",
+  "sectionInstalled": "Установленные навыки",
+  "sectionShared": "Общие навыки",
+  "sectionBuiltIn": "Встроенные навыки",
+  "emptyTitle": "Навыков пока нет",
+  "emptySubtitle": "Попробуйте другие ключевые слова или загрузите новый навык",
+  "uninstall": "Удалить",
+  "install": "Установить",
+  "enableSkill": "Включить навык",
+  "disableSkill": "Отключить навык",
+  "enabled": "Включено",
+  "disabled": "Отключено"
+}

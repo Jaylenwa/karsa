@@ -1,0 +1,20 @@
+{
+  "installed": "Installé",
+  "shared": "Partagé",
+  "createSkill": "Créer une compétence",
+  "discoverTitle": "Découvrir les compétences",
+  "discoverSubtitle": "Explorez des compétences puissantes pour rendre Karsa plus intelligent",
+  "searchPlaceholder": "Rechercher des compétences…",
+  "skillCount": "{{count}} compétences",
+  "sectionInstalled": "Compétences installées",
+  "sectionShared": "Compétences partagées",
+  "sectionBuiltIn": "Compétences intégrées",
+  "emptyTitle": "Aucune compétence",
+  "emptySubtitle": "Essayez d'autres mots-clés ou importez une nouvelle compétence",
+  "uninstall": "Désinstaller",
+  "install": "Installer",
+  "enableSkill": "Activer la compétence",
+  "disableSkill": "Désactiver la compétence",
+  "enabled": "Activé",
+  "disabled": "Désactivé"
+}

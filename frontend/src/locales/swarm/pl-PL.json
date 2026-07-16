@@ -1,0 +1,10 @@
+{
+  "title": "Podagenci",
+  "toggle": "Wyświetl działających podagentów",
+  "running": "Aktywni: {{count}}",
+  "empty": "Brak działających podagentów",
+  "messagePlaceholder": "Wyślij wiadomość…",
+  "send": "Wyślij wiadomość",
+  "shutdown": "Poproś o wyłączenie",
+  "shutdownReason": "Żądanie użytkownika z panelu podagentów"
+}

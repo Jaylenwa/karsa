@@ -1,0 +1,20 @@
+{
+  "installed": "Installiert",
+  "shared": "Geteilt",
+  "createSkill": "Skill erstellen",
+  "discoverTitle": "Skills entdecken",
+  "discoverSubtitle": "Entdecken Sie leistungsstarke Skills, die Karsa intelligenter machen",
+  "searchPlaceholder": "Skills suchen …",
+  "skillCount": "{{count}} Skills",
+  "sectionInstalled": "Installierte Skills",
+  "sectionShared": "Geteilte Skills",
+  "sectionBuiltIn": "Integrierte Skills",
+  "emptyTitle": "Noch keine Skills",
+  "emptySubtitle": "Suchen Sie nach anderen Begriffen oder laden Sie einen neuen Skill hoch",
+  "uninstall": "Deinstallieren",
+  "install": "Installieren",
+  "enableSkill": "Skill aktivieren",
+  "disableSkill": "Skill deaktivieren",
+  "enabled": "Aktiviert",
+  "disabled": "Deaktiviert"
+}

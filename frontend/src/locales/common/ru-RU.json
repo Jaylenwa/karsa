@@ -1,0 +1,24 @@
+{
+  "cancel": "Отмена",
+  "confirm": "Подтвердить",
+  "delete": "Удалить",
+  "loading": "Загрузка…",
+  "irreversible": "Это действие нельзя отменить",
+  "mcp": {
+    "serverFallback": "Сервер MCP",
+    "authRequired": "{{server}}{{host}} требуется авторизация OAuth",
+    "resolveFailed": "Не удалось обработать запрос MCP",
+    "requestFrom": "Запрос MCP от {{server}}",
+    "needsInput": "Серверу MCP нужны ваши данные.",
+    "externalAuthorization": "Внешняя авторизация",
+    "thisSite": "этот сайт",
+    "openSiteQuestion": "Открыть {{host}} в браузере?",
+    "confirmRequest": "Подтвердите запрос, чтобы продолжить.",
+    "decline": "Отклонить",
+    "openBrowser": "Открыть браузер",
+    "submit": "Отправить",
+    "select": "Выбрать",
+    "enabled": "Включено",
+    "disabled": "Отключено"
+  }
+}

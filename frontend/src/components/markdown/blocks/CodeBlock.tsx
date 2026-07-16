@@ -54,7 +54,7 @@ export function CodeBlock({
   const lines = codeString.split('\n')
 
   return (
-    <div className={cn("not-prose group relative my-3 max-w-full min-w-0 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] text-card-foreground", className)}>
+    <div dir="ltr" className={cn("not-prose group relative my-3 max-w-full min-w-0 overflow-hidden rounded-lg border border-border/45 bg-muted/[0.18] text-card-foreground", className)}>
       <div className="flex h-8 items-center justify-between gap-2.5 px-3">
         <div className="flex min-w-0 items-center gap-2">
           <Code2 className="h-3.5 w-3.5 flex-shrink-0 text-muted-foreground" />
