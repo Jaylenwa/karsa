@@ -12,7 +12,8 @@
 #      the full runtime (node/npm/npx) so the app is self-contained.
 #   3. Builds Karsa.app via Wails.
 #   4. Bundles the sidecar runtime + node into the .app's Resources.
-#   5. Packages it into build/bin/Karsa-<arch>.dmg with hdiutil (no Finder/AppleScript
+#   5. Signs and verifies the completed app bundle (ad-hoc by default).
+#   6. Packages it into build/bin/Karsa-<arch>.dmg with hdiutil (no Finder/AppleScript
 #      window styling, so it works headless in CI).
 #
 # Prerequisites: Go 1.25+, Node.js (for npm), the Wails CLI, Xcode command line tools.
@@ -106,7 +107,11 @@ mkdir -p "$RESOURCES/rg/bin"
 cp "$RG_TMP/rg" "$RESOURCES/rg/bin/rg"
 chmod +x "$RESOURCES/rg/bin/rg"
 
-# --- 5. Package the dmg (headless-safe: plain hdiutil) -----------------------
+# --- 5. Sign the completed application bundle -------------------------------
+step "Signing and verifying Karsa.app"
+"$REPO_ROOT/scripts/sign-macos.sh" "$APP"
+
+# --- 6. Package the dmg (headless-safe: plain hdiutil) -----------------------
 step "Packaging dmg"
 rm -rf "$DMG_TEMP"
 mkdir -p "$DMG_TEMP"

@@ -182,6 +182,38 @@ pwsh scripts/build-windows.ps1   # 在 Windows 上运行
 
 原生安装包需要在目标平台构建，因为 webview 层很难可靠交叉编译。
 
+### 打开 macOS 版本
+
+目前社区版 macOS 构建没有 Apple Developer ID，也没有经过 Apple 公证。构建流程会
+对完整 App Bundle 执行并校验 **ad-hoc 签名**，因此应用及其资源具有完整的签名封装，
+但 Gatekeeper 无法识别发布者。这不等同于经过 Apple 公证的正式发行版。
+
+把 `Karsa.app` 拖入 `/Applications` 后，请按顺序尝试：
+
+1. 按住 Control 点击 `Karsa.app`，选择**打开**，然后再次确认。如果仍被拦截，进入
+   **系统设置 → 隐私与安全性**，在 Karsa 的提示处选择**仍要打开**。
+2. 如果 macOS 仍提示应用“已损坏”，并且你确认它来自 Karsa 官方 Release 页面且信任
+   该下载，可只移除 Karsa 的隔离属性，然后再次打开：
+
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Karsa.app
+   open /Applications/Karsa.app
+   ```
+
+移除隔离属性只会绕过 Gatekeeper 对下载文件的首次检查；它不会添加可信签名，也不能
+证明文件的发布者身份。请勿对来源不可信的应用执行此命令。
+
+本地执行 `make build`、`make dmg`、`make dmg-ci` 或
+`scripts/build-macos.sh` 时，会在所有资源复制完成后对整个 App Bundle 签名，默认使用
+ad-hoc 签名。以后取得 Developer ID 证书后，无需修改构建脚本，只需设置：
+
+```bash
+MACOS_SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" \
+  scripts/build-macos.sh arm64
+```
+
+使用 Developer ID 构建后，公开分发前仍需提交 Apple 公证。
+
 ## 项目结构
 
 ```text

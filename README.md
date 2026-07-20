@@ -197,6 +197,45 @@ pwsh scripts/build-windows.ps1   # on Windows
 Native packages must be built on their target OS because the webview layer is not
 cross-compiled reliably.
 
+### Opening the macOS Build
+
+The current community macOS builds do not have an Apple Developer ID or Apple
+notarization. The build process applies and verifies a complete **ad-hoc
+signature**, so the application bundle and its resources are sealed correctly,
+but Gatekeeper cannot identify the publisher. This is not equivalent to an
+Apple-notarized release.
+
+After dragging `Karsa.app` to `/Applications`, try these steps in order:
+
+1. Control-click `Karsa.app`, choose **Open**, then confirm **Open**. If macOS
+   blocks it, open **System Settings → Privacy & Security** and choose
+   **Open Anyway** for Karsa.
+2. If macOS still reports that the app is damaged, and you downloaded it from
+   the official Karsa release page and trust that download, remove only its
+   quarantine attribute and open it again:
+
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Karsa.app
+   open /Applications/Karsa.app
+   ```
+
+Removing quarantine bypasses Gatekeeper's first-download check; it does not add
+a trusted signature or verify who published the file. Do not run this command
+on an app obtained from an untrusted source.
+
+For local builds, `make build`, `make dmg`, `make dmg-ci`, and
+`scripts/build-macos.sh` sign the completed bundle after all resources are
+copied. The default is ad-hoc signing. A Developer ID certificate can be used
+later without changing the build scripts:
+
+```bash
+MACOS_SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" \
+  scripts/build-macos.sh arm64
+```
+
+Developer ID builds must still be submitted to Apple's notarization service
+before public distribution.
+
 ## Project Layout
 
 ```text

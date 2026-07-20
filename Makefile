@@ -1,4 +1,4 @@
-.PHONY: build dev dmg dmg-ci clean commit install frontend-install sidecar-install bundle-sidecar bundle-rg build-windows build-linux
+.PHONY: build dev dmg dmg-ci clean commit install frontend-install sidecar-install bundle-sidecar bundle-rg sign-macos build-windows build-linux
 
 APP_NAME := Karsa
 BUILD_DIR := build/bin
@@ -20,6 +20,10 @@ build: install ## Build macOS .app
 	wails build
 	$(MAKE) bundle-sidecar
 	$(MAKE) bundle-rg
+	$(MAKE) sign-macos
+
+sign-macos: ## Sign and verify the completed macOS app (ad-hoc unless MACOS_SIGN_IDENTITY is set)
+	@./scripts/sign-macos.sh "$(BUILD_DIR)/$(APP_NAME).app"
 
 bundle-sidecar: ## Copy the LLM sidecar and Node runtime into the macOS app bundle
 	@mkdir -p $(APP_RESOURCES)/sidecar
